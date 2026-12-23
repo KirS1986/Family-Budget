@@ -9,8 +9,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=w5Z-lHRiUbqLsbyKZB6vaiIiAVCAS8t_fHBPkvwIBU9e7UFPEMrGD6rEi5QGSAbw5dZmZ2Tchyb7kPZzeb0GbObyWJzAb_OalSOT1cyIgpC3TKtol6T5DwKj-upD4M1nSHDntfU79UaXWwBoOnayU2KVpjVb4_aU4yrYXwqh3AEV2Cl1phTGGaWFO3lhqt2ifoC71PCYt0EZ8B1yvLD0RdK3jG72KkMN2UoIpFJxFu8Yz2wZITtjv9CEJ58y7cgX5JvraaNNw2HXl4-D6AT1vIZbnxSzM2VGR3JcmAofXuuLRqQSe9c9hewBBZjxTgDZmnj4R4Db7ME4Nh8Ab_NjTm_6uZapHaykzQe0eLaGg0xBsLHewR72fQUuqau-A3Tgwf07NlL1S8ozl1dykMdBrEgwBO4wA0DOqUZjh9YM0fDxO0tGCvkPcLu5NIrwWUwRow7Y-hwCS-1wTFFGXb87rs5sCkF_yuJojVFKgAaBr0bwMyX9x_fOiqK21sETOZPA7w66n_iHQQXWJfksAZTAUfkA1Fu0Rl13SYWKr02jhY1zHKjEff8GjnUvk7f2ZQRZ7_ymFvXPysJl8rgnhv-6hw" charset="UTF-8"></script><style>
-/* 1. Base style (:root = Warm Home Light by default) */
+
+<script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=Ca31n4wbW2By88XTlmvqG1Xcbvk_jao1wC6_AWe_XcN7sV_tuozOyZ1KUXzCnSbc-Mz4PgCGahWbSIhyFAeEFgXi2B82C3HHZdOIhy0hsM9yvh9KZCJUio7m_CQ6ZK4gdUAWrydeNSAJXySIimJBR9wCeagAkbYkNLBARbB5LMp2jNnwf9t--3i5JCq4jxriw2uruhchnrJ5VSn0MUl_bkOOpWV0Yq_K6RiWI0HxTAuUbT6QdRZZqM470FXJ8_mGfk2U8kNVAB3O8LDvG_BPE8PhVYbIzr6VY9Ul_3RKQA_GhM_osqUQdqRbFF8OohkJzocHhGrOzwXR-8yhqiZ_taoj_cd5Yf6y6V3t0KoZaVGkIqQokIRCRLoicYezpNQ2aVAhis-R8bC3PKwcQd3EF9EUaz7poWUV24DHjEJtLFV-6joId4m8jaZCn-PC9foS1IO6tQWQlnOerv8My0TzC_qpVz_yAzIqRPeaEqOUF--SJn55MNxPUExlPvXj5jKLvD1gZoR9faIhiGjSk8PukQ" charset="UTF-8"></script><style>
+/* 1. Base style (:root = Haven / Warm Home Light by default) */
 :root {
   color-scheme: light;
   --background: #faf6ef;
@@ -25,6 +26,7 @@
   --on-primary: #ffffff;
   --primary-container: #fae8df;
   --on-primary-container: #7d2e12;
+
   --secondary: #366948;
   --secondary-container: #e0efe5;
   --on-secondary-container: #1f4d30;
@@ -91,6 +93,7 @@
   --on-surface-variant: #bfb3a6;
   --outline: #6e6156;
   --outline-variant: #3e342c;
+
   --primary: #e27c55;
   --on-primary: #1b1714;
   --primary-container: #4a281c;
@@ -126,6 +129,7 @@
   --surface-container-high: #d7e2e0;
   --on-surface: #1d262b;
   --on-surface-variant: #526066;
+
   --outline: #b4c2c5;
   --outline-variant: #dce3e5;
   --primary: #0f7c8a;
@@ -161,6 +165,7 @@
   --surface-container-low: #192228;
   --surface-container: #212d35;
   --surface-container-high: #2a3942;
+
   --on-surface: #e6eff2;
   --on-surface-variant: #a3b5bc;
   --outline: #485b63;
@@ -178,6 +183,7 @@
   --error-container: #4c1d1a;
   --positive: #68c493;
   --warning: #e0a94f;
+
   --scrim: rgba(6, 10, 13, 0.68);
   --data-1: #4fb8c6;
   --data-2: #68c493;
@@ -207,6 +213,7 @@ html, body {
 header { position: static !important; }
 button, input, select, textarea { font-family: inherit; }
 
+/* Focus rings */
 :focus-visible {
   outline: 2px solid var(--focus);
   outline-offset: 2px;
@@ -316,7 +323,7 @@ button, input, select, textarea { font-family: inherit; }
 }
 .is-hidden { display: none !important; }
 
-/* Cards & Panels */
+/* Cards & Panels (Haven hairline panel) */
 .panel {
   background-color: var(--surface-container-low);
   border: var(--hairline);
@@ -394,8 +401,9 @@ button, input, select, textarea { font-family: inherit; }
   background-color: var(--primary);
   transition: width var(--dur-long) var(--ease-out);
 }
-.progress-fill.is-complete { background-color: var(--positive); }
-
+.progress-fill.is-complete {
+  background-color: var(--positive);
+}
 .mini-balances-row {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -438,7 +446,7 @@ button, input, select, textarea { font-family: inherit; }
   font-size: var(--subhead-size);
   font-weight: 600;
   text-align: center;
-  transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out), opacity var(--dur-micro) var(--ease-out);
+  transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
 }
 .action-tile-btn:active { transform: scale(0.985); }
 .action-tile-btn.is-income {
@@ -498,17 +506,13 @@ button, input, select, textarea { font-family: inherit; }
   color: var(--on-primary);
 }
 .btn-primary:hover { background-color: var(--primary); opacity: 0.92; }
+
 .btn-secondary {
   background-color: var(--surface-container);
   border-color: var(--outline-variant);
   color: var(--on-surface);
 }
 .btn-secondary:hover { background-color: var(--surface-container-high); }
-.btn-sm {
-  min-height: 36px;
-  padding: var(--space-xs) var(--space-sm);
-  font-size: 0.8125rem;
-}
 
 /* Segmented controls */
 .segmented {
@@ -575,7 +579,9 @@ button, input, select, textarea { font-family: inherit; }
   transition: transform var(--dur-long) var(--ease-out);
   border-right: var(--hairline);
 }
-.drawer-panel.is-open { transform: translateX(0); }
+.drawer-panel.is-open {
+  transform: translateX(0);
+}
 .drawer-top {
   display: flex;
   flex-direction: column;
@@ -753,20 +759,22 @@ button, input, select, textarea { font-family: inherit; }
   font-size: var(--body-size);
   transition: border-color var(--dur-micro) var(--ease-out);
 }
+select.text-input {
+  padding-right: 2rem;
+}
 .text-input:focus {
   border-color: var(--primary);
   outline: 2px solid var(--focus);
   outline-offset: 1px;
 }
-select.text-input { padding-right: var(--space-xl); }
 .form-error {
   font-size: 0.875rem;
   color: var(--error);
   font-weight: 500;
 }
 
-/* Slider + Quick Presets for Salary Base Allocation */
-.salary-base-box {
+/* Salary base slider panel */
+.base-slider-box {
   background-color: var(--surface-container);
   border: var(--hairline);
   border-radius: var(--rounded-lg);
@@ -775,22 +783,56 @@ select.text-input { padding-right: var(--space-xl); }
   flex-direction: column;
   gap: var(--space-sm);
 }
-.slider-input {
+.base-slider-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}
+.base-slider-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 140px;
+  gap: var(--space-sm);
+  align-items: end;
+}
+.range-input {
   width: 100%;
   height: 36px;
   accent-color: var(--primary);
   cursor: pointer;
 }
-.quick-presets-row {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+.preset-row {
+  display: flex;
+  flex-wrap: wrap;
   gap: var(--space-xs);
 }
-.check-row {
+.preset-chip {
+  min-height: 36px;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--rounded-full);
+  border: var(--hairline-control);
+  background-color: var(--surface-container-low);
+  color: var(--on-surface);
+  font-family: var(--font-label);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color var(--dur-micro) var(--ease-out);
+}
+.preset-chip:hover { background-color: var(--surface-container-high); }
+.preset-chip.is-active {
+  background-color: var(--primary-container);
+  color: var(--on-primary-container);
+  border-color: var(--primary);
+}
+
+/* Checkbox confirmation card */
+.confirm-check-label {
   display: flex;
   align-items: center;
   gap: var(--space-sm);
-  min-height: 44px;
+  min-height: 48px;
   padding: var(--space-sm) var(--space-md);
   border-radius: var(--rounded);
   border: var(--hairline-control);
@@ -798,7 +840,7 @@ select.text-input { padding-right: var(--space-xl); }
   cursor: pointer;
   font-weight: 600;
 }
-.check-row input[type="checkbox"] {
+.confirm-check-label input[type="checkbox"] {
   width: 20px;
   height: 20px;
   accent-color: var(--primary);
@@ -942,7 +984,7 @@ select.text-input { padding-right: var(--space-xl); }
 
 /* Horizontal Bars & Charts */
 .chart-box {
-  min-height: 160px;
+  min-height: 220px;
   width: 100%;
   display: flex;
   flex-direction: column;
@@ -1001,17 +1043,17 @@ select.text-input { padding-right: var(--space-xl); }
   text-align: right;
   font-family: var(--font-mono);
 }
+.data-table tr.is-current-month {
+  background-color: var(--primary-container);
+  color: var(--on-primary-container);
+  font-weight: 600;
+}
 .data-table tr.is-clickable {
   cursor: pointer;
   transition: background-color var(--dur-micro) var(--ease-out);
 }
 .data-table tr.is-clickable:hover {
   background-color: var(--surface-container);
-}
-.data-table tr.is-current-month {
-  background-color: var(--primary-container);
-  color: var(--on-primary-container);
-  font-weight: 600;
 }
 
 /* History list */
@@ -1144,8 +1186,12 @@ select.text-input { padding-right: var(--space-xl); }
     padding: var(--space-sm);
     gap: var(--space-md);
   }
-  .panel { padding: var(--space-md); }
-  .metric-grid-2 { grid-template-columns: 1fr; }
+  .panel {
+    padding: var(--space-md);
+  }
+  .metric-grid-2 {
+    grid-template-columns: 1fr;
+  }
   .mini-balances-row {
     grid-template-columns: 1fr;
     gap: var(--space-xs);
@@ -1155,7 +1201,9 @@ select.text-input { padding-right: var(--space-xl); }
     justify-content: space-between;
     align-items: center;
   }
-  .quick-presets-row { grid-template-columns: 1fr; }
+  .base-slider-row {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1219,7 +1267,7 @@ select.text-input { padding-right: var(--space-xl); }
           <span class="mini-bal-val" id="home-savings-balance">0,00 ₽</span>
         </div>
         <div class="mini-bal-item">
-          <span class="label-text">Налоговый резерв</span>
+          <span class="label-text">Налоги</span>
           <span class="mini-bal-val" id="home-tax-balance">0,00 ₽</span>
         </div>
       </div>
@@ -1260,13 +1308,14 @@ select.text-input { padding-right: var(--space-xl); }
       <h1 class="wizard-title" id="wizard-title">Поступление средств</h1>
       <span class="label-text" id="wizard-step-label">Шаг 1 из 3</span>
     </div>
+
     <div class="wizard-progress" aria-label="Прогресс заполнения">
       <div class="wizard-bar is-done" id="wizard-bar-1"></div>
       <div class="wizard-bar" id="wizard-bar-2"></div>
       <div class="wizard-bar" id="wizard-bar-3"></div>
     </div>
 
-    <!-- Шаг 1: Выбор категории / источника (без описаний, мгновенный переход на Шаг 2) -->
+    <!-- Шаг 1: Выбор категории / источника (мгновенный переход на Шаг 2) -->
     <div id="wizard-step-1" class="panel">
       <span class="label-text" id="wizard-step1-prompt">Выберите источник поступления</span>
       <div class="choice-grid" id="wizard-choices"></div>
@@ -1278,59 +1327,62 @@ select.text-input { padding-right: var(--space-xl); }
         <span class="strategy-tag" id="wizard-selected-tag">Категория</span>
         <span class="label-text" id="wizard-step2-profile">Профиль: Муж</span>
       </div>
+
       <div class="info-callout" id="wizard-category-desc"></div>
 
       <div class="field-group">
         <label class="field-label" for="wizard-amount">Сумма (₽, до копеек)</label>
         <input type="text" inputmode="decimal" id="wizard-amount" class="text-input" placeholder="Например: 12500.50" oninput="onWizardAmountOrDateChange()">
       </div>
+
       <div class="field-group">
         <label class="field-label" for="wizard-date">Дата операции</label>
         <input type="date" id="wizard-date" class="text-input" onchange="onWizardAmountOrDateChange()">
       </div>
 
-      <!-- Отпускные: режим выплаты -->
+      <!-- Режим отпускных (только для Отпускных) -->
       <div id="wizard-vacation-params" class="field-group is-hidden">
-        <span class="field-label">Тип отпускных</span>
-        <div class="segmented" role="group" aria-label="Тип отпускных">
+        <span class="field-label">Режим отпускных</span>
+        <div class="segmented" role="group" aria-label="Режим учёта отпускных">
           <button type="button" class="seg-btn is-active" id="vac-btn-salary" onclick="setWizardVacationMode('salary')">Замена зарплаты</button>
           <button type="button" class="seg-btn" id="vac-btn-extra" onclick="setWizardVacationMode('extra')">Дополнительная выплата</button>
         </div>
       </div>
 
-      <!-- Поэтапное пополнение базы 70 000 ₽ (для Зарплаты и Отпускных в режиме замены зарплаты) -->
-      <div id="wizard-salary-base-box" class="salary-base-box is-hidden">
-        <div class="panel-header">
-          <span class="field-label">Перевод в базу месяца прямо сейчас (₽)</span>
-          <span class="label-text" id="wizard-base-remaining-hint">Осталось до 70 000 ₽: 70 000,00 ₽</span>
-        </div>
-        <div id="wizard-salary-slider-controls" class="field-group">
-          <div class="quick-presets-row">
-            <button type="button" class="btn btn-secondary btn-sm" onclick="applyBasePreset('all')">Всё доступное в базу</button>
-            <button type="button" class="btn btn-secondary btn-sm" onclick="applyBasePreset('half')">Половину (50%)</button>
-            <button type="button" class="btn btn-secondary btn-sm" onclick="applyBasePreset('custom')">Своя сумма</button>
-          </div>
-          <input type="range" id="wizard-base-slider" class="slider-input" min="0" max="7000000" step="100" value="0" oninput="syncBaseFromSlider(this.value)">
-          <div class="field-group">
-            <label class="field-label" for="wizard-base-input">Сумма перевода в базу (₽, до копеек)</label>
-            <input type="text" inputmode="decimal" id="wizard-base-input" class="text-input" value="0.00" oninput="syncBaseFromInput(this.value)">
-          </div>
-        </div>
-        <div id="wizard-salary-base-closed-note" class="label-text is-hidden">
-          База месяца 70 000,00 ₽ уже закрыта — сумма распределяется по правилам сверх базы.
-        </div>
-      </div>
-
-      <!-- Налог с поступления (Репетиторство / Подработка) -->
+      <!-- Налог с поступления (только для Подработки и Репетиторства) -->
       <div id="wizard-income-params" class="field-group is-hidden">
-        <span class="field-label">Налог с поступления (в налоговый резерв)</span>
+        <span class="field-label">Налог с поступления</span>
         <div class="segmented" role="group" aria-label="Налоговая ставка">
           <button type="button" class="seg-btn is-active" id="tax-btn-0" onclick="setWizardTax(0)">0% (без налога)</button>
           <button type="button" class="seg-btn" id="tax-btn-6" onclick="setWizardTax(6)">6% (НПД / налог)</button>
         </div>
       </div>
 
-      <!-- Счёт оплаты для общих трат -->
+      <!-- Ползунок перевода в базу (только для Зарплаты и Отпускных в режиме «Замена зарплаты») -->
+      <div id="wizard-salary-base-panel" class="base-slider-box is-hidden">
+        <div class="base-slider-head">
+          <span class="field-label">Перевод в базу месяца сейчас</span>
+          <span class="label-text" id="wizard-base-remaining-hint">Осталось до 70 000 ₽: 70 000,00 ₽</span>
+        </div>
+        <div class="base-slider-row">
+          <div class="field-group">
+            <label class="field-label" for="wizard-base-slider">Ползунок суммы в базу</label>
+            <input type="range" id="wizard-base-slider" class="range-input" min="0" max="0" step="0.01" value="0" oninput="onBaseSliderInput(this.value)">
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="wizard-base-input">Сумма в базу (₽)</label>
+            <input type="number" id="wizard-base-input" class="text-input" min="0" step="0.01" value="0" oninput="onBaseNumberInput(this.value)">
+          </div>
+        </div>
+        <div class="preset-row" id="wizard-base-presets">
+          <button type="button" class="preset-chip" id="preset-base-all" onclick="applyBasePreset('all')">Всё доступное в базу</button>
+          <button type="button" class="preset-chip" id="preset-base-half" onclick="applyBasePreset('half')">Половину (50%)</button>
+          <button type="button" class="preset-chip" id="preset-base-custom" onclick="applyBasePreset('custom')">Своя сумма</button>
+        </div>
+        <div class="label-text" id="wizard-base-excess-hint"></div>
+      </div>
+
+      <!-- Счёт оплаты (для Питания, Медицины, ЖКХ) -->
       <div id="wizard-expense-params" class="field-group is-hidden">
         <span class="field-label">Счёт оплаты</span>
         <div class="segmented" role="group" aria-label="Выбор счёта">
@@ -1338,16 +1390,15 @@ select.text-input { padding-right: var(--space-xl); }
           <button type="button" class="seg-btn" id="acc-btn-personal" onclick="setWizardAccount('personal')">Личная карта</button>
         </div>
         <div class="info-callout is-hidden" id="wizard-offset-note">
-          Единый авто-взаимозачёт: база месяца увеличится на сумму траты (+сумма), общий счёт получит +сумму и −сумму (баланс общего счёта не изменится), а с вашего личного счёта спишется −сумма.
+          Авто-взаимозачёт: при оплате общей траты с личной карты база месяца увеличится на сумму траты (+сумма), общий счёт получит +сумму и −сумму (баланс сохранится), а с вашего личного счёта спишется −сумма.
         </div>
       </div>
 
       <!-- Подтверждение для траты из копилки -->
       <div id="wizard-savings-confirm-wrap" class="field-group is-hidden">
-        <span class="field-label">Списание с Общей копилки</span>
-        <label class="check-row" for="wizard-savings-agree">
-          <input type="checkbox" id="wizard-savings-agree">
-          <span>Согласовано вдвоём?</span>
+        <label class="confirm-check-label" for="wizard-savings-confirm">
+          <input type="checkbox" id="wizard-savings-confirm">
+          <span>Согласовано вдвоём? (списание с общей копилки)</span>
         </label>
       </div>
 
@@ -1355,7 +1406,9 @@ select.text-input { padding-right: var(--space-xl); }
         <label class="field-label" for="wizard-note">Комментарий (необязательно)</label>
         <input type="text" id="wizard-note" class="text-input" placeholder="Короткая пометка">
       </div>
+
       <div class="form-error is-hidden" id="wizard-step2-error" role="alert"></div>
+
       <div class="btn-row">
         <button type="button" class="btn btn-secondary" onclick="goWizardStep(1)">К категориям</button>
         <button type="button" class="btn btn-primary" onclick="proceedToStep3()">Далее к расчёту</button>
@@ -1365,7 +1418,7 @@ select.text-input { padding-right: var(--space-xl); }
     <!-- Шаг 3: Предпросмотр расчёта и сохранение -->
     <div id="wizard-step-3" class="panel is-hidden">
       <div class="panel-header">
-        <span class="label-text">Предпросмотр распределения по контурам</span>
+        <span class="label-text">Куда и сколько перевести</span>
         <span class="strategy-tag" id="wizard-step3-date-badge">Дата</span>
       </div>
       <div class="summary-rows" id="wizard-step3-summary"></div>
@@ -1425,6 +1478,7 @@ select.text-input { padding-right: var(--space-xl); }
         <button type="button" class="seg-btn is-active" id="personal-period-month" onclick="setPersonalPeriodMode('month')">Месяц</button>
         <button type="button" class="seg-btn" id="personal-period-year" onclick="setPersonalPeriodMode('year')">Год</button>
       </div>
+
       <div class="period-nav">
         <button type="button" class="icon-btn" onclick="shiftPersonalPeriod(-1)" aria-label="Предыдущий период">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
@@ -1435,24 +1489,10 @@ select.text-input { padding-right: var(--space-xl); }
         </button>
       </div>
 
-      <!-- Сводка личного счёта за период -->
       <div class="panel">
         <span class="label-text" id="personal-stats-total-label">Личные траты за период</span>
         <div class="metric-value" id="personal-stats-total">0,00 ₽</div>
-        <div id="personal-month-account-summary" class="mini-balances-row">
-          <div class="mini-bal-item">
-            <span class="label-text">Перенос с прошл. мес.</span>
-            <span class="mini-bal-val" id="personal-stats-open">0,00 ₽</span>
-          </div>
-          <div class="mini-bal-item">
-            <span class="label-text">Поступления</span>
-            <span class="mini-bal-val" id="personal-stats-inflow">0,00 ₽</span>
-          </div>
-          <div class="mini-bal-item">
-            <span class="label-text">Итоговый остаток</span>
-            <span class="mini-bal-val" id="personal-stats-end">0,00 ₽</span>
-          </div>
-        </div>
+        <div class="metric-sub" id="personal-stats-flow-sub"></div>
         <div id="personal-cat-bars" class="chart-box" style="min-height: 140px;"></div>
       </div>
 
@@ -1464,8 +1504,7 @@ select.text-input { padding-right: var(--space-xl); }
             <thead>
               <tr>
                 <th>Месяц</th>
-                <th class="is-num">Поступления</th>
-                <th class="is-num">Траты</th>
+                <th class="is-num">Сумма</th>
                 <th class="is-num">Операций</th>
               </tr>
             </thead>
@@ -1527,9 +1566,6 @@ select.text-input { padding-right: var(--space-xl); }
           <div class="metric-sub" id="an-base-sub">0% от цели месяца</div>
         </div>
       </div>
-      <div id="an-base-bar-wrap" class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
-        <div class="progress-fill" id="an-base-bar-fill" style="width: 0%;"></div>
-      </div>
       <div class="mini-balances-row">
         <div class="mini-bal-item">
           <span class="label-text">Личный счёт: Муж</span>
@@ -1540,7 +1576,7 @@ select.text-input { padding-right: var(--space-xl); }
           <span class="mini-bal-val" id="an-bal-wife">0,00 ₽</span>
         </div>
         <div class="mini-bal-item">
-          <span class="label-text">Копилка / Налог. резерв</span>
+          <span class="label-text">Копилка / Налоги</span>
           <span class="mini-bal-val" id="an-bal-savtax">0,00 / 0,00 ₽</span>
         </div>
       </div>
@@ -1548,37 +1584,18 @@ select.text-input { padding-right: var(--space-xl); }
 
     <!-- Сводка потоков за период -->
     <div class="panel">
-      <span class="label-text" id="an-flows-heading">Поступления и общие траты за период</span>
+      <span class="label-text" id="an-flows-heading">Поступления и общие траты</span>
       <div class="metric-grid-2">
         <div class="metric-block">
           <span class="label-text">Поступления (брутто)</span>
           <div class="metric-value is-positive" id="an-income-total">0,00 ₽</div>
-          <div class="metric-sub" id="an-income-sub">Прирост копилки: 0,00 ₽ · Налог: 0,00 ₽</div>
+          <div class="metric-sub" id="an-income-sub">Прирост копилки: 0,00 ₽</div>
         </div>
         <div class="metric-block">
           <span class="label-text">Общие траты</span>
           <div class="metric-value" id="an-expense-total">0,00 ₽</div>
           <div class="metric-sub" id="an-expense-sub">Из них авто-взаимозачёт: 0,00 ₽</div>
         </div>
-      </div>
-    </div>
-
-    <!-- Месячные ориентиры трат (Питание 40 000 ₽, Медицина 30 000 ₽) -->
-    <div id="an-guides-panel" class="panel">
-      <span class="label-text">Месячные ориентиры общих трат</span>
-      <div class="bar-row">
-        <div class="bar-row-head">
-          <span>Питание и быт (ориентир 40 000,00 ₽)</span>
-          <span id="an-guide-food-val" style="font-family: var(--font-mono); font-weight: 600;">0,00 ₽</span>
-        </div>
-        <div class="bar-track"><div class="bar-fill" id="an-guide-food-bar" style="width: 0%; background-color: var(--data-1);"></div></div>
-      </div>
-      <div class="bar-row">
-        <div class="bar-row-head">
-          <span>Лечение и медицина (ориентир 30 000,00 ₽)</span>
-          <span id="an-guide-med-val" style="font-family: var(--font-mono); font-weight: 600;">0,00 ₽</span>
-        </div>
-        <div class="bar-track"><div class="bar-fill" id="an-guide-med-bar" style="width: 0%; background-color: var(--data-2);"></div></div>
       </div>
     </div>
 
@@ -1672,6 +1689,7 @@ select.text-input { padding-right: var(--space-xl); }
         </svg>
       </button>
     </div>
+
     <nav class="nav-list" aria-label="Основные разделы">
       <button type="button" class="nav-item-btn is-active" id="nav-operations" onclick="menuNavigate('operations')">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
@@ -1763,10 +1781,10 @@ select.text-input { padding-right: var(--space-xl); }
 <api-shim></api-shim>
 <script>
 (function () {
-  const MONTHLY_BASE_TARGET_KOP = 7000000; // 70 000,00 ₽
-  const SALARY_PERSONAL_CAP_KOP = 1500000; // 15 000,00 ₽ на каждого партнёра в Стратегии 1
-  const GUIDE_FOOD_KOP = 4000000;          // 40 000,00 ₽ ориентир питание и быт
-  const GUIDE_MED_KOP = 3000000;           // 30 000,00 ₽ ориентир лечение и медицина
+  const MONTHLY_BASE_TARGET_KOP = 7000000; // 70 000.00 ₽
+  const PERSONAL_POST_BASE_CAP_KOP = 1500000; // 15 000.00 ₽ в Стратегии 1 сверх закрытой базы
+  const FOOD_BENCHMARK_KOP = 4000000; // 40 000.00 ₽ ориентир на питание и быт
+  const MED_BENCHMARK_KOP = 3000000; // 30 000.00 ₽ ориентир на лечение и медицину
 
   const MONTHS_RU = [
     `Январь`, `Февраль`, `Март`, `Апрель`, `Май`, `Июнь`,
@@ -1781,50 +1799,50 @@ select.text-input { padding-right: var(--space-xl); }
     {
       id: `salary`,
       name: `Зарплата`,
-      desc: `Регулярный доход «на руки» (налог 0%). Поэтапное пополнение базы месяца 70 000 ₽ с ползунком. В Стратегии 1 после закрытия базы выделяется по 15 000 ₽ на личные счета, остаток — в Общую копилку; в Стратегии 2 остаток у мужа делится 50% в копилку и 50% на личный счёт.`
+      desc: `Официальная зарплата или аванс (сумма «на руки», налог 0%). Единственный регулярный источник для пополнения базы месяца 70 000 ₽ с выбором суммы ползунком. Сверх закрытой базы: в Стратегии 1 — по 15 000 ₽ на личный счёт, остаток в Общую копилку; в Стратегии 2 (Муж) — 50% в Общую копилку и 50% на Личный счёт.`
     },
     {
       id: `bonus`,
       name: `Премия`,
-      desc: `Дополнительная выплата «на руки» (налог 0%). Распределяется 50% в Общую копилку и 50% на Личный счёт.`
+      desc: `Премия или бонус (сумма «на руки», налог 0%). Строго 50% направляется в Общую копилку и 50% на ваш Личный счёт. На общий счёт и в базу 70 000 ₽ направляется 0 ₽, даже если база ещё не закрыта.`
     },
     {
       id: `vacation`,
       name: `Отпускные`,
-      desc: `Отпускная выплата «на руки» (налог 0%). Выберите сценарий: «Замена зарплаты» (по правилам Зарплаты и пополнения базы месяца) или «Дополнительная выплата» (50% в Общую копилку / 50% на Личный счёт).`
+      desc: `Выплата отпускных (сумма «на руки», налог 0%). Выберите режим: «Замена зарплаты» (пополняет базу 70 000 ₽ с ползунком по правилам Зарплаты) или «Дополнительная выплата» (строго 50% в Общую копилку / 50% на Личный счёт, 0 ₽ в базу).`
     },
     {
       id: `sidejob`,
       name: `Подработка`,
-      desc: `Разовые заказы или дополнительный заработок с выбором налога (0% или 6%). В Стратегии 2 для профиля «Жена» после налога 50% всегда идёт в базу на Общий счёт и 50% на Личный счёт (в копилку 0 ₽). В остальных случаях чистая сумма делится 50% в Общую копилку и 50% на Личный счёт.`
+      desc: `Разовые заказы и подработки (налог 0% или 6%). В Стратегии 1 и для Мужа в Стратегии 2 чистая сумма строго делится 50% в Общую копилку / 50% на Личный счёт (0 ₽ в базу). В Стратегии 2 для Жены — 50% на Общий счёт (в базу) / 50% на Личный счёт Жены, 0 ₽ в копилку.`
     },
     {
       id: `tutoring`,
       name: `Репетиторство`,
-      desc: `Занятия с учениками (переключатель налога 0% или 6%). У Жены в Стратегии 2 чистая сумма всегда делится 50% на Общий счёт (в базу) и 50% на Личный счёт (в копилку 0 ₽). В Стратегии 1 у Жены до закрытия базы 70 000 ₽ — 50% в базу / 50% на Личный счёт, после закрытия — 50% в копилку / 50% на Личный счёт. У Мужа всегда 50% в копилку / 50% на Личный счёт.`
+      desc: `Занятия с учениками (налог 0% или 6%, по умолчанию 6% для Жены и 0% для Мужа). В Стратегии 1 и для Мужа в Стратегии 2 чистая сумма строго делится 50% в Общую копилку / 50% на Личный счёт (0 ₽ в базу, даже если база не заполнена). В Стратегии 2 для Жены — основной доход: 50% на Общий счёт (в базу) / 50% на Личный счёт Жены, 0 ₽ в копилку.`
     }
   ];
 
   const EXPENSE_CATEGORIES = [
     {
-      id: `groceries`,
+      id: `food`,
       name: `Питание и быт`,
-      desc: `Продукты питания, вода, бытовая химия, товары для дома и повседневные хозяйственные покупки (месячный ориентир — 40 000 ₽). Безусловно считается общей тратой. При оплате с Личной карты срабатывает единый авто-взаимозачёт с базой 70 000 ₽.`
+      desc: `Продукты домой, вода, бытовая химия, товары для дома и повседневные хозяйственные покупки. Месячный ориентир — 40 000 ₽ (обновляется 1-го числа). Безусловно считается общей тратой: при оплате с личной карты срабатывает единый авто-взаимозачёт с базой месяца.`
     },
     {
-      id: `health`,
+      id: `medicine`,
       name: `Лечение и медицина`,
-      desc: `Приёмы врачей, анализы, лекарства, аптека и регулярное лечение (месячный ориентир — 30 000 ₽). Безусловно считается общей тратой. При оплате с Личной карты срабатывает единый авто-взаимозачёт с базой 70 000 ₽.`
+      desc: `Приёмы врачей, обследования, анализы, аптека и регулярная терапия. Месячный ориентир — 30 000 ₽ (обновляется 1-го числа). Безусловно считается общей тратой: при оплате с личной карты автоматически пополняет базу месяца и списывается по общему контуру.`
     },
     {
       id: `utilities`,
       name: `ЖКХ, интернет и прочее`,
-      desc: `Коммунальные услуги и дом, связь и семейные подписки, содержание и мелкий ремонт жилья, общие обязательные платежи, совместная логистика вдвоём. Важно: траты на личный проезд не являются общими и не требуют учёта.`
+      desc: `Коммунальные услуги и дом, домашний интернет, связь и семейные подписки, содержание и мелкий ремонт жилья, общие обязательные платежи, совместная логистика вдвоём. Важно: траты на личный проезд (метро, автобус, личное такси) не являются общими и не требуют учёта.`
     },
     {
       id: `savings_spend`,
       name: `Трата из копилки`,
-      desc: `Крупная согласованная покупка или целевое списание из Общей копилки семьи. Не уменьшает баланс общего счёта и не влияет на счётчик базы месяца.`
+      desc: `Крупная согласованная покупка, ремонт, техника или отдых, оплачиваемые напрямую из Общей копилки семьи. Требует подтверждения «Согласовано вдвоём?» и уменьшает баланс копилки без изменения базы месяца и общего счёта.`
     }
   ];
 
@@ -1837,7 +1855,7 @@ select.text-input { padding-right: var(--space-xl); }
     `var(--data-5)`, `var(--data-6)`, `var(--data-7)`
   ];
 
-  const STORAGE_KEY = `family_budget_v11_state`;
+  const STORAGE_KEY = `family_budget_v14_state`;
 
   const appState = {
     profile: `Муж`,
@@ -1863,7 +1881,7 @@ select.text-input { padding-right: var(--space-xl); }
     wizardTax: 0,
     wizardVacationMode: `salary`,
     wizardBaseKop: 0,
-    wizardBaseManual: false,
+    wizardBaseTouched: false,
     wizardAccount: `shared`,
     pendingStrategy: null,
     personalTab: `new`,
@@ -1911,10 +1929,11 @@ select.text-input { padding-right: var(--space-xl); }
     return Math.round(num * 100);
   }
 
-  function parseRubAllowZeroKopecks(raw) {
+  function parseNonNegRubToKopecks(raw) {
     if (typeof raw !== `string` && typeof raw !== `number`) return NaN;
     const cleaned = String(raw).trim().replace(/\s+/g, ``).replace(/,/g, `.`);
-    if (!cleaned || !/^\d+(?:\.\d{1,2})?$/.test(cleaned)) return NaN;
+    if (!cleaned) return 0;
+    if (!/^\d+(?:\.\d{1,2})?$/.test(cleaned)) return NaN;
     const num = Number(cleaned);
     if (!Number.isFinite(num) || num < 0) return NaN;
     return Math.round(num * 100);
@@ -1959,7 +1978,7 @@ select.text-input { padding-right: var(--space-xl); }
       .replace(/"/g, `&quot;`);
   }
 
-  /* ---------- Storage (notebookAppApi + browser storage cache) ---------- */
+  /* ---------- Storage (notebookAppApi + standalone browser cache) ---------- */
   function getBrowserStore() {
     try {
       const prop = `local` + `Storage`;
@@ -2038,38 +2057,23 @@ select.text-input { padding-right: var(--space-xl); }
   function normalizeSharedOp(op) {
     const dateStr = String(op.date || getTodayDateStr()).slice(0, 10);
     const type = op.type === `expense` ? `expense` : `income`;
-    const prof = op.profile === `Жена` ? `Жена` : `Муж`;
     const amountKop = op.amountKop !== undefined ? Math.round(Number(op.amountKop)) : toKopecks(op.amount || 0);
     const taxKop = op.taxKop !== undefined ? Math.round(Number(op.taxKop)) : toKopecks(op.taxAmount || 0);
-    const sharedKop = op.sharedKop !== undefined ? Math.round(Number(op.sharedKop)) : toKopecks(op.toShared !== undefined ? op.toShared : (op.toJoint !== undefined ? op.toJoint : (op.sharedAmount || 0)));
-    const baseKop = op.baseKop !== undefined ? Math.round(Number(op.baseKop)) : toKopecks(op.toBase !== undefined ? op.toBase : (op.baseAmount !== undefined ? op.baseAmount : (type === `income` ? (op.toShared || op.toJoint || 0) : (op.account === `personal` ? (op.amount || 0) : 0))));
-    const savingsKop = op.savingsKop !== undefined ? Math.round(Number(op.savingsKop)) : toKopecks(op.toSavings !== undefined ? op.toSavings : (op.savingsAmount || 0));
-    const personalKop = op.personalKop !== undefined ? Math.round(Number(op.personalKop)) : toKopecks(op.toPersonal !== undefined ? op.toPersonal : (op.personalAmount || 0));
-
-    let personalHusbandKop;
-    let personalWifeKop;
-    if (op.personalHusbandKop !== undefined || op.personalWifeKop !== undefined) {
-      personalHusbandKop = Math.round(Number(op.personalHusbandKop || 0));
-      personalWifeKop = Math.round(Number(op.personalWifeKop || 0));
-    } else if (op.toPersonalHusband !== undefined || op.toPersonalWife !== undefined) {
-      personalHusbandKop = toKopecks(op.toPersonalHusband || 0);
-      personalWifeKop = toKopecks(op.toPersonalWife || 0);
-    } else {
-      personalHusbandKop = prof === `Муж` ? personalKop : 0;
-      personalWifeKop = prof === `Жена` ? personalKop : 0;
-    }
-
-    const account = op.account === `personal` ? `personal` : (op.account === `savings` ? `savings` : `shared`);
+    const sharedKop = op.sharedKop !== undefined ? Math.round(Number(op.sharedKop)) : toKopecks(op.toShared || op.toJoint || op.sharedAmount || 0);
+    const baseKop = op.baseKop !== undefined ? Math.round(Number(op.baseKop)) : toKopecks(op.toBase || op.baseAmount || (type === `income` ? (op.toShared || op.toJoint || 0) : (op.account === `personal` ? (op.amount || 0) : 0)));
+    const savingsKop = op.savingsKop !== undefined ? Math.round(Number(op.savingsKop)) : toKopecks(op.toSavings || op.savingsAmount || 0);
+    const personalKop = op.personalKop !== undefined ? Math.round(Number(op.personalKop)) : toKopecks(op.toPersonal || op.personalAmount || 0);
+    const acc = op.account === `personal` ? `personal` : (op.account === `savings` || op.categoryId === `savings_spend` ? `savings` : `shared`);
 
     return {
       id: op.id || makeId(),
       type: type,
-      profile: prof,
+      profile: op.profile === `Жена` ? `Жена` : `Муж`,
       strategy: String(op.strategy || appState.strategy) === `2` ? `2` : `1`,
       date: dateStr,
       categoryId: op.categoryId || ``,
       categoryName: op.categoryName || op.category || op.source || `Операция`,
-      vacationMode: op.vacationMode || ``,
+      vacationMode: op.vacationMode === `extra` ? `extra` : (op.vacationMode === `salary` ? `salary` : ``),
       amountKop: amountKop,
       taxRate: Number(op.taxRate || 0),
       taxKop: taxKop,
@@ -2077,9 +2081,7 @@ select.text-input { padding-right: var(--space-xl); }
       sharedKop: sharedKop,
       savingsKop: savingsKop,
       personalKop: personalKop,
-      personalHusbandKop: personalHusbandKop,
-      personalWifeKop: personalWifeKop,
-      account: account,
+      account: acc,
       note: String(op.note || ``)
     };
   }
@@ -2097,139 +2099,86 @@ select.text-input { padding-right: var(--space-xl); }
     };
   }
 
-  /* ---------- Exact Financial Formula Engine (to 0.01 ₽) ---------- */
-  function getDefaultTaxRate(strategy, profile, sourceId) {
-    if (sourceId === `tutoring`) {
-      return profile === `Жена` ? 6 : 0;
-    }
-    if (sourceId === `sidejob`) {
-      return (strategy === `2` && profile === `Жена`) ? 6 : 0;
-    }
-    return 0;
-  }
-
-  function isSalaryLikeChoice(sourceId, vacationMode) {
+  /* ---------- STRICT Financial Formula Engine (exact to 0.01 ₽) ---------- */
+  function usesBaseSlider(sourceId, vacationMode) {
     return sourceId === `salary` || (sourceId === `vacation` && vacationMode === `salary`);
   }
 
   function computeIncomeSplit(params) {
-    const grossKop = Math.max(0, Math.round(params.grossKop || 0));
+    const grossKop = Math.max(0, Math.round(Number(params.grossKop) || 0));
     const strategy = String(params.strategy) === `2` ? `2` : `1`;
     const profile = params.profile === `Жена` ? `Жена` : `Муж`;
     const sourceId = params.sourceId;
     const vacationMode = params.vacationMode === `extra` ? `extra` : `salary`;
-    const currentMonthBaseKop = Math.max(0, Math.round(params.currentMonthBaseKop || 0));
-    const usedSalaryPersonal = params.usedSalaryPersonal || { 'Муж': 0, 'Жена': 0 };
 
-    const allowsTax = sourceId === `tutoring` || sourceId === `sidejob`;
+    // Налог 0% или 6% доступен только для Подработки и Репетиторства
+    const allowsTax = sourceId === `sidejob` || sourceId === `tutoring`;
     const taxRate = allowsTax && Number(params.taxRate) === 6 ? 6 : 0;
     const taxKop = Math.round((grossKop * taxRate) / 100);
     const netKop = grossKop - taxKop;
 
-    let sharedKop = 0;
     let baseKop = 0;
+    let sharedKop = 0;
     let savingsKop = 0;
-    let personalHusbandKop = 0;
-    let personalWifeKop = 0;
+    let personalKop = 0;
+    let baseClosedAfter = false;
 
-    // 1. ВЕТКА: Профиль «Жена» в Стратегии 2 («Только репетиторство у жены»)
-    // ЕДИНОЕ ЖЁСТКОЕ ПРАВИЛО для Репетиторства и Подработки:
-    // 1) Вычитается налог (0% или 6%, по умолчанию 6%) -> в налоговый резерв
-    // 2) Чистая сумма СТРОГО 50/50:
-    //    - 50% -> Общий счёт (в базу 70 000 ₽) ВСЕГДА, даже если база уже закрыта!
-    //    - 50% -> Личный счёт Жены
-    //    - В Общую копилку: СТРОГО 0 ₽!
-    if (strategy === `2` && profile === `Жена`) {
-      sharedKop = Math.round(netKop * 0.5);
-      baseKop = sharedKop;
-      personalWifeKop = netKop - sharedKop;
-      personalHusbandKop = 0;
-      savingsKop = 0;
-    } else if (isSalaryLikeChoice(sourceId, vacationMode)) {
-      // 2. ВЕТКА: «Зарплата» (и «Отпускные: Замена зарплаты»)
-      const remainingBaseKop = Math.max(0, MONTHLY_BASE_TARGET_KOP - currentMonthBaseKop);
-      const maxDirectToBase = Math.min(netKop, remainingBaseKop);
-      let requestedBase = params.requestedBaseKop !== undefined
-        ? Math.round(params.requestedBaseKop)
-        : maxDirectToBase;
-      if (!Number.isFinite(requestedBase) || requestedBase < 0) requestedBase = 0;
-      if (requestedBase > netKop) requestedBase = netKop;
-      // If base still has room, cap at maxDirectToBase unless base is 0
-      if (remainingBaseKop > 0 && requestedBase > maxDirectToBase) {
-        requestedBase = maxDirectToBase;
-      } else if (remainingBaseKop === 0) {
-        requestedBase = 0;
-      }
+    if (usesBaseSlider(sourceId, vacationMode)) {
+      // Единственный контур поэтапного пополнения базы 70 000 ₽: Зарплата и Отпускные (Замена зарплаты)
+      const currentMonthBaseKop = Math.max(0, Math.round(Number(params.currentMonthBaseKop) || 0));
+      const baseRemainingKop = Math.max(0, MONTHLY_BASE_TARGET_KOP - currentMonthBaseKop);
+      const maxToBaseKop = Math.min(netKop, baseRemainingKop);
+      const requestedBaseKop = params.chosenBaseKop !== undefined ? Math.round(Number(params.chosenBaseKop) || 0) : maxToBaseKop;
+      const toBase = Math.max(0, Math.min(maxToBaseKop, requestedBaseKop));
 
-      sharedKop = requestedBase;
-      baseKop = requestedBase;
-      const remKop = netKop - requestedBase;
-      const baseNowClosed = (currentMonthBaseKop + requestedBase) >= MONTHLY_BASE_TARGET_KOP;
+      baseKop = toBase;
+      sharedKop = toBase;
+      const remainderKop = netKop - toBase;
+      baseClosedAfter = (currentMonthBaseKop + toBase) >= MONTHLY_BASE_TARGET_KOP;
 
-      if (remKop > 0) {
-        if (!baseNowClosed) {
-          // Если база ещё не закрыта, а человек вручную направил не всю доступную часть,
-          // остаток остаётся на личном счёте вносящего партнёра.
-          if (profile === `Муж`) personalHusbandKop = remKop;
-          else personalWifeKop = remKop;
-        } else if (strategy === `1`) {
-          // Стратегия 1: после закрытия базы 70 000 ₽ — по 15 000 ₽ на личные счета, остаток в копилку
-          const availH = Math.max(0, SALARY_PERSONAL_CAP_KOP - (usedSalaryPersonal[`Муж`] || 0));
-          const availW = Math.max(0, SALARY_PERSONAL_CAP_KOP - (usedSalaryPersonal[`Жена`] || 0));
-          const totalAvail = availH + availW;
-          if (totalAvail > 0) {
-            if (remKop >= totalAvail) {
-              personalHusbandKop = availH;
-              personalWifeKop = availW;
-            } else if (availH === 0) {
-              personalWifeKop = Math.min(availW, remKop);
-            } else if (availW === 0) {
-              personalHusbandKop = Math.min(availH, remKop);
-            } else {
-              const half = Math.round(remKop / 2);
-              personalHusbandKop = Math.min(availH, half);
-              personalWifeKop = Math.min(availW, remKop - personalHusbandKop);
-              if (personalHusbandKop + personalWifeKop < Math.min(remKop, totalAvail)) {
-                personalHusbandKop += Math.min(remKop - (personalHusbandKop + personalWifeKop), availH - personalHusbandKop);
-              }
-            }
+      if (remainderKop > 0) {
+        if (baseClosedAfter) {
+          if (strategy === `1`) {
+            // Стратегия 1 сверх закрытой базы: 15 000 ₽ на личный счёт, остаток в Общую копилку
+            personalKop = Math.min(remainderKop, PERSONAL_POST_BASE_CAP_KOP);
+            savingsKop = remainderKop - personalKop;
+          } else {
+            // Стратегия 2 (Муж) сверх закрытой базы: 50% в Общую копилку / 50% на Личный счёт Мужа
+            savingsKop = Math.round(remainderKop * 0.5);
+            personalKop = remainderKop - savingsKop;
           }
-          savingsKop = remKop - personalHusbandKop - personalWifeKop;
         } else {
-          // Стратегия 2 (Муж): после закрытия базы остаток делится 50% в копилку / 50% на Личный счёт Мужа
-          savingsKop = Math.round(remKop * 0.5);
-          personalHusbandKop = remKop - savingsKop;
-          personalWifeKop = 0;
+          // База ещё не закрыта полностью (пользователь осознанно перевёл только часть ползунком):
+          // непереведённый остаток остаётся на личном счёте автора
+          personalKop = remainderKop;
+          savingsKop = 0;
         }
       }
-    } else if (sourceId === `tutoring` && strategy === `1` && profile === `Жена`) {
-      // 3. ВЕТКА: «Репетиторство» у Жены в Стратегии 1:
-      // Пока база 70 000 ₽ не закрыта — 50% на Общий счёт (в базу) / 50% на Личный счёт;
-      // После закрытия базы 70 000 ₽ — 50% в Общую копилку / 50% на Личный счёт.
-      if (currentMonthBaseKop < MONTHLY_BASE_TARGET_KOP) {
-        sharedKop = Math.round(netKop * 0.5);
-        baseKop = sharedKop;
-        personalWifeKop = netKop - sharedKop;
+    } else if (sourceId === `bonus` || (sourceId === `vacation` && vacationMode === `extra`)) {
+      // Премия и Отпускные (Дополнительная выплата):
+      // СТРОГО 50% в Общую копилку / 50% на Личный счёт (0 ₽ в базу и на общий счёт, даже если база 0 ₽)
+      baseKop = 0;
+      sharedKop = 0;
+      savingsKop = Math.round(netKop * 0.5);
+      personalKop = netKop - savingsKop;
+    } else {
+      // Подработка и Репетиторство
+      if (strategy === `2` && profile === `Жена`) {
+        // Стратегия 2, Жена (основной доход):
+        // СТРОГО 50% на Общий счёт (в базу) / 50% на Личный счёт Жены, в Общую копилку — 0 ₽
+        baseKop = Math.round(netKop * 0.5);
+        sharedKop = baseKop;
+        personalKop = netKop - baseKop;
         savingsKop = 0;
       } else {
-        savingsKop = Math.round(netKop * 0.5);
-        personalWifeKop = netKop - savingsKop;
-        sharedKop = 0;
+        // Стратегия 1 (Муж и Жена) И Стратегия 2 (Муж):
+        // СТРОГО 50% в Общую копилку / 50% на Личный счёт автора (0 ₽ в базу и на общий счёт!)
         baseKop = 0;
+        sharedKop = 0;
+        savingsKop = Math.round(netKop * 0.5);
+        personalKop = netKop - savingsKop;
       }
-    } else {
-      // 4. ВЕТКА:
-      // - Премия (оба партнёра, обе стратегии) -> 50% копилка / 50% личный счёт
-      // - Отпускные (Дополнительная выплата) -> 50% копилка / 50% личный счёт
-      // - Подработка (Жена Стр.1; Муж Стр.1 и Стр.2) -> 50% копилка / 50% личный счёт
-      // - Репетиторство (Муж Стр.1 и Стр.2) -> 50% копилка / 50% личный счёт
-      savingsKop = Math.round(netKop * 0.5);
-      const selfKop = netKop - savingsKop;
-      if (profile === `Муж`) personalHusbandKop = selfKop;
-      else personalWifeKop = selfKop;
     }
-
-    const personalSelfKop = profile === `Муж` ? personalHusbandKop : personalWifeKop;
 
     return {
       grossKop: grossKop,
@@ -2239,13 +2188,12 @@ select.text-input { padding-right: var(--space-xl); }
       baseKop: baseKop,
       sharedKop: sharedKop,
       savingsKop: savingsKop,
-      personalKop: personalSelfKop,
-      personalHusbandKop: personalHusbandKop,
-      personalWifeKop: personalWifeKop
+      personalKop: personalKop,
+      baseClosedAfter: baseClosedAfter
     };
   }
 
-  /* ---------- Chronological Ledger & Carry-over Calculator (exact to 0.01 ₽) ---------- */
+  /* ---------- Chronological Ledger & Carry-over Calculator (0.01 ₽ precision) ---------- */
   function computeLedgerForMonth(targetMonthKey, whoFilter) {
     const who = whoFilter || `all`;
     const sortedShared = appState.sharedOperations.slice().sort(function (a, b) {
@@ -2258,18 +2206,18 @@ select.text-input { padding-right: var(--space-xl); }
     const openPersonalKop = { 'Муж': 0, 'Жена': 0 };
 
     let monthBaseKop = 0;
+    let whoMonthBaseKop = 0;
     let monthSharedDeltaKop = 0;
     let monthSavingsDeltaKop = 0;
     let monthTaxDeltaKop = 0;
-    const monthPersonalInflowKop = { 'Муж': 0, 'Жена': 0 };
     const monthPersonalDeltaKop = { 'Муж': 0, 'Жена': 0 };
-    const usedSalaryPersonal = { 'Муж': 0, 'Жена': 0 };
+    const monthPersonalInflowKop = { 'Муж': 0, 'Жена': 0 };
+    const monthPersonalCardOffsetKop = { 'Муж': 0, 'Жена': 0 };
+    const monthPersonalSpentKop = { 'Муж': 0, 'Жена': 0 };
 
     let monthIncomeGrossKop = 0;
     let monthExpenseTotalKop = 0;
     let monthExpenseOffsetKop = 0;
-    let monthFoodKop = 0;
-    let monthMedKop = 0;
     const expenseByCategoryKop = {};
 
     for (let i = 0; i < sortedShared.length; i++) {
@@ -2283,33 +2231,34 @@ select.text-input { padding-right: var(--space-xl); }
       let dShared = 0;
       let dSavings = 0;
       let dTax = 0;
-      let dPersH = 0;
-      let dPersW = 0;
+      let dPersonal = 0;
       let dBase = 0;
 
       if (op.type === `income`) {
         dShared = op.sharedKop;
         dSavings = op.savingsKop;
         dTax = op.taxKop;
-        dPersH = op.personalHusbandKop !== undefined ? op.personalHusbandKop : (op.profile === `Муж` ? op.personalKop : 0);
-        dPersW = op.personalWifeKop !== undefined ? op.personalWifeKop : (op.profile === `Жена` ? op.personalKop : 0);
+        dPersonal = op.personalKop;
         dBase = op.baseKop;
       } else {
         if (op.account === `personal`) {
-          // Единый авто-взаимозачёт: база +сумма, общий счёт +сумма и −сумма (=0), личный счёт −сумма
+          // Единый авто-взаимозачёт: база +amount, общий счёт +amount и −amount (=0), личный счёт −amount
           dShared = 0;
+          dSavings = 0;
           dBase = op.amountKop;
-          if (op.profile === `Муж`) dPersH = -op.amountKop;
-          else dPersW = -op.amountKop;
-        } else if (op.account === `savings`) {
-          // Трата из копилки
+          dPersonal = -op.amountKop;
+        } else if (op.account === `savings` || op.categoryId === `savings_spend`) {
+          // Трата из копилки: уменьшает баланс общей копилки
           dShared = 0;
           dSavings = -op.amountKop;
           dBase = 0;
+          dPersonal = 0;
         } else {
-          // Оплата с общего счёта
+          // Трата с общего счёта
           dShared = -op.amountKop;
+          dSavings = 0;
           dBase = 0;
+          dPersonal = 0;
         }
       }
 
@@ -2317,39 +2266,35 @@ select.text-input { padding-right: var(--space-xl); }
         openSharedKop += dShared;
         openSavingsKop += dSavings;
         openTaxKop += dTax;
-        openPersonalKop[`Муж`] += dPersH;
-        openPersonalKop[`Жена`] += dPersW;
+        openPersonalKop[op.profile] += dPersonal;
       } else {
         monthSharedDeltaKop += dShared;
         monthSavingsDeltaKop += dSavings;
         monthTaxDeltaKop += dTax;
-        monthPersonalDeltaKop[`Муж`] += dPersH;
-        monthPersonalDeltaKop[`Жена`] += dPersW;
-        if (dPersH > 0) monthPersonalInflowKop[`Муж`] += dPersH;
-        if (dPersW > 0) monthPersonalInflowKop[`Жена`] += dPersW;
+        monthPersonalDeltaKop[op.profile] += dPersonal;
         monthBaseKop += dBase;
 
-        if (op.type === `income` && op.strategy === `1` && isSalaryLikeChoice(op.categoryId, op.vacationMode || `salary`)) {
-          if (dPersH > 0) usedSalaryPersonal[`Муж`] += dPersH;
-          if (dPersW > 0) usedSalaryPersonal[`Жена`] += dPersW;
+        if (op.type === `income`) {
+          monthPersonalInflowKop[op.profile] += op.personalKop;
+        } else if (op.account === `personal`) {
+          monthPersonalCardOffsetKop[op.profile] += op.amountKop;
         }
 
         if (matchesWho) {
+          whoMonthBaseKop += dBase;
           if (op.type === `income`) {
             monthIncomeGrossKop += op.amountKop;
           } else {
             monthExpenseTotalKop += op.amountKop;
             if (op.account === `personal`) monthExpenseOffsetKop += op.amountKop;
-            if (op.categoryId === `groceries` || op.categoryName === `Питание и быт`) monthFoodKop += op.amountKop;
-            if (op.categoryId === `health` || op.categoryName === `Лечение и медицина`) monthMedKop += op.amountKop;
-            const catName = op.categoryName || `Прочее`;
+            const catName = op.categoryName || `ЖКХ, интернет и прочее`;
             expenseByCategoryKop[catName] = (expenseByCategoryKop[catName] || 0) + op.amountKop;
           }
         }
       }
     }
 
-    // Приватные личные покупки (влияют только на личные балансы, не видны в общей аналитике/истории)
+    // Приватные личные покупки (влияют только на личный счёт профиля)
     const profiles = [`Муж`, `Жена`];
     for (let p = 0; p < profiles.length; p++) {
       const prof = profiles[p];
@@ -2362,6 +2307,7 @@ select.text-input { padding-right: var(--space-xl); }
           openPersonalKop[prof] -= pExp.amountKop;
         } else {
           monthPersonalDeltaKop[prof] -= pExp.amountKop;
+          monthPersonalSpentKop[prof] += pExp.amountKop;
         }
       }
     }
@@ -2384,20 +2330,20 @@ select.text-input { padding-right: var(--space-xl); }
       endSavingsKop: openSavingsKop + monthSavingsDeltaKop,
       endTaxKop: openTaxKop + monthTaxDeltaKop,
       openPersonalKop: openPersonalKop,
-      monthPersonalInflowKop: monthPersonalInflowKop,
       endPersonalKop: {
         'Муж': endHusbandKop,
         'Жена': endWifeKop
       },
-      usedSalaryPersonal: usedSalaryPersonal,
+      monthPersonalInflowKop: monthPersonalInflowKop,
+      monthPersonalCardOffsetKop: monthPersonalCardOffsetKop,
+      monthPersonalSpentKop: monthPersonalSpentKop,
       monthBaseKop: monthBaseKop,
+      whoMonthBaseKop: whoMonthBaseKop,
       monthSavingsDeltaKop: monthSavingsDeltaKop,
       monthTaxDeltaKop: monthTaxDeltaKop,
       monthIncomeGrossKop: monthIncomeGrossKop,
       monthExpenseTotalKop: monthExpenseTotalKop,
       monthExpenseOffsetKop: monthExpenseOffsetKop,
-      monthFoodKop: monthFoodKop,
-      monthMedKop: monthMedKop,
       expenseByCategoryKop: expenseByCategoryKop
     };
   }
@@ -2456,7 +2402,6 @@ select.text-input { padding-right: var(--space-xl); }
       error: `Ошибка связи`
     };
     const label = customText || labels[status] || labels.local;
-
     const pills = [
       { pill: `header-sync-pill`, txt: `header-sync-text` },
       { pill: `menu-sync-pill`, txt: `menu-sync-text` }
@@ -2546,7 +2491,6 @@ select.text-input { padding-right: var(--space-xl); }
     const input = document.getElementById(`sync-url-input`);
     if (!input) return;
     const val = input.value.trim();
-
     if (!val) {
       appState.apiUrl = ``;
       appState.remotePersonalBalances = null;
@@ -2633,9 +2577,9 @@ select.text-input { padding-right: var(--space-xl); }
     const desc = document.getElementById(`strategy-modal-desc`);
     if (desc) {
       if (targetStrategy === `2`) {
-        desc.textContent = `В «Стратегии 2: Только репетиторство у жены» для профиля «Жена» в поступлениях останутся только «Репетиторство» и «Подработка» (с налогом 0%/6% и жёстким делением 50% в базу на общий счёт и 50% на личный счёт, 0 ₽ в копилку). Основную базу 70 000 ₽ закрывает профиль «Муж». Новые операции будут рассчитываться по новым правилам.`;
+        desc.textContent = `В «Стратегии 2: Только репетиторство у жены» для профиля «Жена» в поступлениях останутся только источники «Репетиторство» и «Подработка» (50% в базу / 50% на личный счёт). Для профиля «Муж» базу 70 000 ₽ пополняет «Зарплата» (сверх базы 50% копилка / 50% личный), а премии и подработки идут 50/50 в копилку и на личный счёт.`;
       } else {
-        desc.textContent = `В «Стратегии 1: Равный доход» оба партнёра имеют все 5 источников дохода, пополняют общую базу 70 000 ₽ на равных условиях и получают по 15 000 ₽ на личные счета после закрытия базы с зарплаты. Новые операции будут рассчитываться по новым правилам.`;
+        desc.textContent = `В «Стратегии 1: Равный доход» оба супруга имеют все 5 источников дохода. Базу 70 000 ₽ пополняет только «Зарплата» (и «Отпускные» в режиме замены зарплаты) с разделением сверх базы по 15 000 ₽ на личный счёт и остатком в копилку; премии, подработки и репетиторство всегда идут 50% в копилку / 50% на личный счёт.`;
       }
     }
     if (modal) modal.classList.remove(`is-hidden`);
@@ -2674,6 +2618,18 @@ select.text-input { padding-right: var(--space-xl); }
     return INCOME_SOURCES;
   }
 
+  function getWizardMonthRemainingBaseKop() {
+    const dateEl = document.getElementById(`wizard-date`);
+    const dateVal = (dateEl && dateEl.value) ? dateEl.value : getTodayDateStr();
+    const monthKey = dateVal.slice(0, 7);
+    const ledger = computeLedgerForMonth(monthKey, `all`);
+    return {
+      monthKey: monthKey,
+      collectedKop: ledger.monthBaseKop,
+      remainingKop: Math.max(0, MONTHLY_BASE_TARGET_KOP - ledger.monthBaseKop)
+    };
+  }
+
   function startWizard(type) {
     uiState.wizardType = type === `expense` ? `expense` : `income`;
     uiState.wizardStep = 1;
@@ -2681,19 +2637,19 @@ select.text-input { padding-right: var(--space-xl); }
     uiState.wizardTax = 0;
     uiState.wizardVacationMode = `salary`;
     uiState.wizardBaseKop = 0;
-    uiState.wizardBaseManual = false;
+    uiState.wizardBaseTouched = false;
     uiState.wizardAccount = `shared`;
 
     const amtEl = document.getElementById(`wizard-amount`);
     const dateEl = document.getElementById(`wizard-date`);
     const noteEl = document.getElementById(`wizard-note`);
-    const agreeEl = document.getElementById(`wizard-savings-agree`);
     const errEl = document.getElementById(`wizard-step2-error`);
+    const savChk = document.getElementById(`wizard-savings-confirm`);
     if (amtEl) amtEl.value = ``;
     if (dateEl) dateEl.value = getTodayDateStr();
     if (noteEl) noteEl.value = ``;
-    if (agreeEl) agreeEl.checked = false;
     if (errEl) errEl.classList.add(`is-hidden`);
+    if (savChk) savChk.checked = false;
 
     navigateTo(`wizard`);
     renderWizard();
@@ -2722,15 +2678,20 @@ select.text-input { padding-right: var(--space-xl); }
       }
     }
     if (!found) return;
+
     uiState.wizardItem = found;
-    uiState.wizardBaseManual = false;
+    uiState.wizardBaseTouched = false;
     if (uiState.wizardType === `income`) {
-      uiState.wizardTax = getDefaultTaxRate(appState.strategy, appState.profile, found.id);
+      if (found.id === `tutoring` || found.id === `sidejob`) {
+        uiState.wizardTax = appState.profile === `Жена` ? 6 : 0;
+      } else {
+        uiState.wizardTax = 0;
+      }
       uiState.wizardVacationMode = `salary`;
     } else {
       uiState.wizardAccount = found.id === `savings_spend` ? `savings` : `shared`;
-      const agreeEl = document.getElementById(`wizard-savings-agree`);
-      if (agreeEl) agreeEl.checked = false;
+      const savChk = document.getElementById(`wizard-savings-confirm`);
+      if (savChk) savChk.checked = false;
     }
     goWizardStep(2);
   }
@@ -2745,15 +2706,19 @@ select.text-input { padding-right: var(--space-xl); }
 
   function setWizardVacationMode(mode) {
     uiState.wizardVacationMode = mode === `extra` ? `extra` : `salary`;
-    uiState.wizardBaseManual = false;
+    uiState.wizardBaseTouched = false;
     const bs = document.getElementById(`vac-btn-salary`);
     const be = document.getElementById(`vac-btn-extra`);
     if (bs) bs.classList.toggle(`is-active`, uiState.wizardVacationMode === `salary`);
     if (be) be.classList.toggle(`is-active`, uiState.wizardVacationMode === `extra`);
-    updateSalaryBaseControls();
+    updateSalaryBaseControls(true);
   }
 
   function setWizardAccount(acc) {
+    if (uiState.wizardItem && uiState.wizardItem.id === `savings_spend`) {
+      uiState.wizardAccount = `savings`;
+      return;
+    }
     uiState.wizardAccount = acc === `personal` ? `personal` : `shared`;
     const bs = document.getElementById(`acc-btn-shared`);
     const bp = document.getElementById(`acc-btn-personal`);
@@ -2763,116 +2728,153 @@ select.text-input { padding-right: var(--space-xl); }
     if (note) note.classList.toggle(`is-hidden`, uiState.wizardAccount !== `personal`);
   }
 
-  function getSalaryBaseConstraints() {
-    const amtEl = document.getElementById(`wizard-amount`);
-    const dateEl = document.getElementById(`wizard-date`);
-    const rawKop = amtEl ? parseRubToKopecks(amtEl.value) : NaN;
-    const grossKop = Number.isFinite(rawKop) && rawKop > 0 ? rawKop : 0;
-    const dateVal = (dateEl && dateEl.value) ? dateEl.value : getTodayDateStr();
-    const monthKey = dateVal.slice(0, 7);
-    const ledger = computeLedgerForMonth(monthKey, `all`);
-    const remainingBaseKop = Math.max(0, MONTHLY_BASE_TARGET_KOP - ledger.monthBaseKop);
-    const maxSliderKop = Math.min(grossKop, remainingBaseKop);
-    return {
-      grossKop: grossKop,
-      monthKey: monthKey,
-      remainingBaseKop: remainingBaseKop,
-      maxSliderKop: maxSliderKop
-    };
+  function onWizardAmountOrDateChange() {
+    if (uiState.wizardType === `income` && uiState.wizardItem && usesBaseSlider(uiState.wizardItem.id, uiState.wizardVacationMode)) {
+      updateSalaryBaseControls(true);
+    }
   }
 
-  function updateSalaryBaseControls() {
-    const box = document.getElementById(`wizard-salary-base-box`);
-    if (!box) return;
-    const isIncome = uiState.wizardType === `income`;
-    const item = uiState.wizardItem;
-    const showSalaryBox = isIncome && item && isSalaryLikeChoice(item.id, uiState.wizardVacationMode);
-    box.classList.toggle(`is-hidden`, !showSalaryBox);
-    if (!showSalaryBox) return;
+  function updateSalaryBaseControls(resetToMax) {
+    const panel = document.getElementById(`wizard-salary-base-panel`);
+    if (!panel || !uiState.wizardItem) return;
+    const show = uiState.wizardType === `income` && usesBaseSlider(uiState.wizardItem.id, uiState.wizardVacationMode);
+    panel.classList.toggle(`is-hidden`, !show);
+    if (!show) return;
 
-    const c = getSalaryBaseConstraints();
+    const amtEl = document.getElementById(`wizard-amount`);
+    const grossKop = amtEl ? parseRubToKopecks(amtEl.value) : 0;
+    const validGrossKop = Number.isFinite(grossKop) && grossKop > 0 ? grossKop : 0;
+
+    const baseInfo = getWizardMonthRemainingBaseKop();
+    const maxToBaseKop = Math.min(validGrossKop, baseInfo.remainingKop);
+
+    if (resetToMax && !uiState.wizardBaseTouched) {
+      uiState.wizardBaseKop = maxToBaseKop;
+    } else {
+      uiState.wizardBaseKop = Math.max(0, Math.min(maxToBaseKop, uiState.wizardBaseKop));
+    }
+
     const hintEl = document.getElementById(`wizard-base-remaining-hint`);
     if (hintEl) {
-      hintEl.textContent = `Осталось до 70 000 ₽ (${formatMonthLabel(c.monthKey)}): ${formatRub(c.remainingBaseKop)}`;
+      if (baseInfo.remainingKop === 0) {
+        hintEl.textContent = `База за ${formatMonthLabel(baseInfo.monthKey)} закрыта (70 000,00 ₽)`;
+      } else {
+        hintEl.textContent = `Осталось до 70 000 ₽: ${formatRub(baseInfo.remainingKop)}`;
+      }
     }
-    const ctrlWrap = document.getElementById(`wizard-salary-slider-controls`);
-    const closedNote = document.getElementById(`wizard-salary-base-closed-note`);
-    const isClosed = c.remainingBaseKop === 0;
-    if (ctrlWrap) ctrlWrap.classList.toggle(`is-hidden`, isClosed);
-    if (closedNote) closedNote.classList.toggle(`is-hidden`, !isClosed);
 
-    if (isClosed) {
-      uiState.wizardBaseKop = 0;
+    const sliderEl = document.getElementById(`wizard-base-slider`);
+    const numEl = document.getElementById(`wizard-base-input`);
+    const maxRubStr = (maxToBaseKop / 100).toFixed(2);
+    const valRubStr = (uiState.wizardBaseKop / 100).toFixed(2);
+
+    if (sliderEl) {
+      sliderEl.max = maxRubStr;
+      sliderEl.value = valRubStr;
+      sliderEl.disabled = maxToBaseKop === 0;
+    }
+    if (numEl) {
+      numEl.max = maxRubStr;
+      numEl.value = valRubStr;
+      numEl.disabled = maxToBaseKop === 0;
+    }
+
+    updateBaseExcessHint(validGrossKop, baseInfo.collectedKop);
+  }
+
+  function updateBaseExcessHint(grossKop, collectedKop) {
+    const excessEl = document.getElementById(`wizard-base-excess-hint`);
+    if (!excessEl || !uiState.wizardItem) return;
+    if (grossKop <= 0) {
+      excessEl.textContent = `Введите сумму поступления, чтобы рассчитать распределение.`;
+      return;
+    }
+    const split = computeIncomeSplit({
+      grossKop: grossKop,
+      taxRate: 0,
+      strategy: appState.strategy,
+      profile: appState.profile,
+      sourceId: uiState.wizardItem.id,
+      vacationMode: uiState.wizardVacationMode,
+      currentMonthBaseKop: collectedKop,
+      chosenBaseKop: uiState.wizardBaseKop
+    });
+    excessEl.textContent = `В базу: ${formatRub(split.baseKop)} · Копилка: ${formatRub(split.savingsKop)} · Личный (${appState.profile}): ${formatRub(split.personalKop)}`;
+  }
+
+  // Dedicated bidirectional handlers (no slider snap-back bug)
+  function onBaseSliderInput(val) {
+    uiState.wizardBaseTouched = true;
+    const amtEl = document.getElementById(`wizard-amount`);
+    const grossKop = amtEl ? parseRubToKopecks(amtEl.value) : 0;
+    const validGrossKop = Number.isFinite(grossKop) && grossKop > 0 ? grossKop : 0;
+    const baseInfo = getWizardMonthRemainingBaseKop();
+    const maxToBaseKop = Math.min(validGrossKop, baseInfo.remainingKop);
+
+    let kop = parseNonNegRubToKopecks(val);
+    if (!Number.isFinite(kop)) kop = 0;
+    kop = Math.max(0, Math.min(maxToBaseKop, kop));
+    uiState.wizardBaseKop = kop;
+
+    const numEl = document.getElementById(`wizard-base-input`);
+    if (numEl) numEl.value = (kop / 100).toFixed(2);
+    updateBaseExcessHint(validGrossKop, baseInfo.collectedKop);
+  }
+
+  function onBaseNumberInput(val) {
+    uiState.wizardBaseTouched = true;
+    const amtEl = document.getElementById(`wizard-amount`);
+    const grossKop = amtEl ? parseRubToKopecks(amtEl.value) : 0;
+    const validGrossKop = Number.isFinite(grossKop) && grossKop > 0 ? grossKop : 0;
+    const baseInfo = getWizardMonthRemainingBaseKop();
+    const maxToBaseKop = Math.min(validGrossKop, baseInfo.remainingKop);
+
+    let kop = parseNonNegRubToKopecks(val);
+    if (!Number.isFinite(kop)) kop = 0;
+    kop = Math.max(0, Math.min(maxToBaseKop, kop));
+    uiState.wizardBaseKop = kop;
+
+    const sliderEl = document.getElementById(`wizard-base-slider`);
+    if (sliderEl) sliderEl.value = (kop / 100).toFixed(2);
+    updateBaseExcessHint(validGrossKop, baseInfo.collectedKop);
+  }
+
+  function applyBasePreset(mode) {
+    const amtEl = document.getElementById(`wizard-amount`);
+    const grossKop = amtEl ? parseRubToKopecks(amtEl.value) : 0;
+    const validGrossKop = Number.isFinite(grossKop) && grossKop > 0 ? grossKop : 0;
+    const baseInfo = getWizardMonthRemainingBaseKop();
+    const maxToBaseKop = Math.min(validGrossKop, baseInfo.remainingKop);
+
+    if (mode === `custom`) {
+      uiState.wizardBaseTouched = true;
+      const numEl = document.getElementById(`wizard-base-input`);
+      if (numEl && !numEl.disabled) {
+        numEl.focus();
+        numEl.select();
+      }
       return;
     }
 
-    if (!uiState.wizardBaseManual) {
-      uiState.wizardBaseKop = c.maxSliderKop;
-    } else if (uiState.wizardBaseKop > c.maxSliderKop) {
-      uiState.wizardBaseKop = c.maxSliderKop;
+    uiState.wizardBaseTouched = true;
+    let targetKop = maxToBaseKop;
+    if (mode === `half`) {
+      targetKop = Math.min(Math.round(validGrossKop * 0.5), maxToBaseKop);
     }
-
-    const slider = document.getElementById(`wizard-base-slider`);
-    const numInput = document.getElementById(`wizard-base-input`);
-    if (slider) {
-      slider.max = String(c.maxSliderKop);
-      slider.value = String(uiState.wizardBaseKop);
-    }
-    if (numInput && document.activeElement !== numInput) {
-      numInput.value = (uiState.wizardBaseKop / 100).toFixed(2);
-    }
-  }
-
-  function onWizardAmountOrDateChange() {
-    updateSalaryBaseControls();
-  }
-
-  function syncBaseFromSlider(val) {
-    uiState.wizardBaseManual = true;
-    const kop = Math.max(0, Math.round(Number(val) || 0));
-    uiState.wizardBaseKop = kop;
-    const numInput = document.getElementById(`wizard-base-input`);
-    if (numInput) numInput.value = (kop / 100).toFixed(2);
-  }
-
-  function syncBaseFromInput(val) {
-    uiState.wizardBaseManual = true;
-    const c = getSalaryBaseConstraints();
-    const parsed = parseRubAllowZeroKopecks(val);
-    let kop = Number.isFinite(parsed) ? parsed : 0;
-    if (kop > c.maxSliderKop) kop = c.maxSliderKop;
-    uiState.wizardBaseKop = kop;
-    const slider = document.getElementById(`wizard-base-slider`);
-    if (slider) slider.value = String(kop);
-  }
-
-  function applyBasePreset(preset) {
-    const c = getSalaryBaseConstraints();
-    const numInput = document.getElementById(`wizard-base-input`);
-    const slider = document.getElementById(`wizard-base-slider`);
-    if (preset === `all`) {
-      uiState.wizardBaseManual = false;
-      uiState.wizardBaseKop = c.maxSliderKop;
-      if (slider) slider.value = String(uiState.wizardBaseKop);
-      if (numInput) numInput.value = (uiState.wizardBaseKop / 100).toFixed(2);
-    } else if (preset === `half`) {
-      uiState.wizardBaseManual = true;
-      uiState.wizardBaseKop = Math.round(c.maxSliderKop / 2);
-      if (slider) slider.value = String(uiState.wizardBaseKop);
-      if (numInput) numInput.value = (uiState.wizardBaseKop / 100).toFixed(2);
-    } else {
-      uiState.wizardBaseManual = true;
-      if (numInput) {
-        numInput.focus();
-        numInput.select();
-      }
-    }
+    uiState.wizardBaseKop = targetKop;
+    const valRubStr = (targetKop / 100).toFixed(2);
+    const sliderEl = document.getElementById(`wizard-base-slider`);
+    const numEl = document.getElementById(`wizard-base-input`);
+    if (sliderEl) sliderEl.value = valRubStr;
+    if (numEl) numEl.value = valRubStr;
+    updateBaseExcessHint(validGrossKop, baseInfo.collectedKop);
   }
 
   function proceedToStep3() {
     const amtEl = document.getElementById(`wizard-amount`);
     const dateEl = document.getElementById(`wizard-date`);
     const errEl = document.getElementById(`wizard-step2-error`);
+    const savChk = document.getElementById(`wizard-savings-confirm`);
     if (!amtEl || !dateEl || !errEl) return;
 
     const kop = parseRubToKopecks(amtEl.value);
@@ -2886,11 +2888,9 @@ select.text-input { padding-right: var(--space-xl); }
       errEl.classList.remove(`is-hidden`);
       return;
     }
-
     if (uiState.wizardType === `expense` && uiState.wizardItem && uiState.wizardItem.id === `savings_spend`) {
-      const agreeEl = document.getElementById(`wizard-savings-agree`);
-      if (!agreeEl || !agreeEl.checked) {
-        errEl.textContent = `Для траты из Общей копилки подтвердите, что расход согласован вдвоём.`;
+      if (!savChk || !savChk.checked) {
+        errEl.textContent = `Для траты из копилки подтвердите согласие обоих партнёров («Согласовано вдвоём?»).`;
         errEl.classList.remove(`is-hidden`);
         return;
       }
@@ -2942,25 +2942,31 @@ select.text-input { padding-right: var(--space-xl); }
       const vacParams = document.getElementById(`wizard-vacation-params`);
       const incParams = document.getElementById(`wizard-income-params`);
       const expParams = document.getElementById(`wizard-expense-params`);
-      const savConfirm = document.getElementById(`wizard-savings-confirm-wrap`);
+      const savConfirmWrap = document.getElementById(`wizard-savings-confirm-wrap`);
 
       if (selTag) selTag.textContent = uiState.wizardItem.name;
       if (profTag) profTag.textContent = `Профиль: ${appState.profile}`;
       if (descEl) descEl.textContent = uiState.wizardItem.desc;
 
-      const isVac = isIncome && uiState.wizardItem.id === `vacation`;
-      const showTax = isIncome && (uiState.wizardItem.id === `tutoring` || uiState.wizardItem.id === `sidejob`);
-      const isSavSpend = !isIncome && uiState.wizardItem.id === `savings_spend`;
+      const showVac = isIncome && uiState.wizardItem.id === `vacation`;
+      const showTax = isIncome && (uiState.wizardItem.id === `sidejob` || uiState.wizardItem.id === `tutoring`);
+      const isSavingsSpend = !isIncome && uiState.wizardItem.id === `savings_spend`;
 
-      if (vacParams) vacParams.classList.toggle(`is-hidden`, !isVac);
+      if (vacParams) vacParams.classList.toggle(`is-hidden`, !showVac);
       if (incParams) incParams.classList.toggle(`is-hidden`, !showTax);
-      if (expParams) expParams.classList.toggle(`is-hidden`, isIncome || isSavSpend);
-      if (savConfirm) savConfirm.classList.toggle(`is-hidden`, !isSavSpend);
+      if (expParams) expParams.classList.toggle(`is-hidden`, isIncome || isSavingsSpend);
+      if (savConfirmWrap) savConfirmWrap.classList.toggle(`is-hidden`, !isSavingsSpend);
+
+      if (showVac) {
+        const bs = document.getElementById(`vac-btn-salary`);
+        const be = document.getElementById(`vac-btn-extra`);
+        if (bs) bs.classList.toggle(`is-active`, uiState.wizardVacationMode === `salary`);
+        if (be) be.classList.toggle(`is-active`, uiState.wizardVacationMode === `extra`);
+      }
 
       setWizardTax(uiState.wizardTax);
-      setWizardVacationMode(uiState.wizardVacationMode);
-      if (!isSavSpend) setWizardAccount(uiState.wizardAccount);
-      updateSalaryBaseControls();
+      setWizardAccount(uiState.wizardAccount);
+      updateSalaryBaseControls(true);
     } else if (uiState.wizardStep === 3 && uiState.wizardItem) {
       const amtEl = document.getElementById(`wizard-amount`);
       const dateEl = document.getElementById(`wizard-date`);
@@ -2978,7 +2984,7 @@ select.text-input { padding-right: var(--space-xl); }
       if (summaryEl) {
         let rowsHtml = ``;
         rowsHtml += `<div class="summary-row"><span>Профиль</span><span class="summary-row-val">${escapeHtml(appState.profile)}</span></div>`;
-        rowsHtml += `<div class="summary-row"><span>${isIncome ? `Источник` : `Категория`}</span><span class="summary-row-val">${escapeHtml(uiState.wizardItem.name)}</span></div>`;
+        rowsHtml += `<div class="summary-row"><span>${isIncome ? `Источник` : `Категория`}</span><span class="summary-row-val">${escapeHtml(uiState.wizardItem.name)}${isIncome && uiState.wizardItem.id === `vacation` ? (uiState.wizardVacationMode === `salary` ? ` (Замена зарплаты)` : ` (Доп. выплата)`) : ``}</span></div>`;
 
         if (isIncome) {
           const split = computeIncomeSplit({
@@ -2988,39 +2994,34 @@ select.text-input { padding-right: var(--space-xl); }
             profile: appState.profile,
             sourceId: uiState.wizardItem.id,
             vacationMode: uiState.wizardVacationMode,
-            requestedBaseKop: uiState.wizardBaseKop,
             currentMonthBaseKop: ledger.monthBaseKop,
-            usedSalaryPersonal: ledger.usedSalaryPersonal
+            chosenBaseKop: uiState.wizardBaseKop
           });
+
           rowsHtml += `<div class="summary-row"><span>Сумма (брутто)</span><span class="summary-row-val">${formatRub(split.grossKop)}</span></div>`;
-          if (split.taxKop > 0 || uiState.wizardItem.id === `tutoring` || uiState.wizardItem.id === `sidejob`) {
-            rowsHtml += `<div class="summary-row"><span>Налог (${split.taxRate}%) в резерв</span><span class="summary-row-val">${formatRub(split.taxKop)}</span></div>`;
+          if (split.taxRate > 0) {
+            rowsHtml += `<div class="summary-row"><span>Налог (${split.taxRate}%) — в налоговый резерв</span><span class="summary-row-val">${formatRub(split.taxKop)}</span></div>`;
+            rowsHtml += `<div class="summary-row"><span>Чистая сумма после налога</span><span class="summary-row-val">${formatRub(split.netKop)}</span></div>`;
           }
-          rowsHtml += `<div class="summary-row"><span>На Общий счёт (в базу месяца)</span><span class="summary-row-val" style="color: var(--positive);">+${formatRub(split.sharedKop)}</span></div>`;
-          rowsHtml += `<div class="summary-row"><span>В Общую копилку</span><span class="summary-row-val">+${formatRub(split.savingsKop)}</span></div>`;
-          if (split.personalHusbandKop > 0 && split.personalWifeKop > 0) {
-            rowsHtml += `<div class="summary-row"><span>На личный счёт (Муж)</span><span class="summary-row-val">+${formatRub(split.personalHusbandKop)}</span></div>`;
-            rowsHtml += `<div class="summary-row"><span>На личный счёт (Жена)</span><span class="summary-row-val">+${formatRub(split.personalWifeKop)}</span></div>`;
-          } else {
-            const targetP = split.personalHusbandKop > 0 ? `Муж` : (split.personalWifeKop > 0 ? `Жена` : appState.profile);
-            const targetVal = split.personalHusbandKop + split.personalWifeKop;
-            rowsHtml += `<div class="summary-row"><span>На личный счёт (${escapeHtml(targetP)})</span><span class="summary-row-val">+${formatRub(targetVal)}</span></div>`;
-          }
+          rowsHtml += `<div class="summary-row"><span>В базу месяца и Общий счёт</span><span class="summary-row-val" style="color: ${split.sharedKop > 0 ? `var(--positive)` : `var(--on-surface-variant)`};">+${formatRub(split.sharedKop)}</span></div>`;
+          rowsHtml += `<div class="summary-row"><span>В общую копилку</span><span class="summary-row-val">+${formatRub(split.savingsKop)}</span></div>`;
+          rowsHtml += `<div class="summary-row"><span>На личный счёт (${escapeHtml(appState.profile)})</span><span class="summary-row-val">+${formatRub(split.personalKop)}</span></div>`;
         } else {
           rowsHtml += `<div class="summary-row"><span>Сумма траты</span><span class="summary-row-val">${formatRub(grossKop)}</span></div>`;
           if (uiState.wizardItem.id === `savings_spend`) {
             rowsHtml += `<div class="summary-row"><span>Списание</span><span class="summary-row-val">Общая копилка (согласовано вдвоём)</span></div>`;
-            rowsHtml += `<div class="summary-row"><span>Изменение копилки</span><span class="summary-row-val" style="color: var(--error);">−${formatRub(grossKop)}</span></div>`;
+            rowsHtml += `<div class="summary-row"><span>Общая копилка</span><span class="summary-row-val" style="color: var(--error);">−${formatRub(grossKop)}</span></div>`;
           } else if (uiState.wizardAccount === `personal`) {
             rowsHtml += `<div class="summary-row"><span>Оплата</span><span class="summary-row-val">Личная карта (${escapeHtml(appState.profile)})</span></div>`;
             rowsHtml += `<div class="summary-row"><span>В базу месяца (авто-взаимозачёт)</span><span class="summary-row-val" style="color: var(--positive);">+${formatRub(grossKop)}</span></div>`;
-            rowsHtml += `<div class="summary-row"><span>Общий счёт (взнос и списание)</span><span class="summary-row-val">+${formatRub(grossKop)} / −${formatRub(grossKop)}</span></div>`;
+            rowsHtml += `<div class="summary-row"><span>Общий счёт</span><span class="summary-row-val">+${formatRub(grossKop)} / −${formatRub(grossKop)} (0,00 ₽)</span></div>`;
             rowsHtml += `<div class="summary-row"><span>Личный счёт (${escapeHtml(appState.profile)})</span><span class="summary-row-val" style="color: var(--error);">−${formatRub(grossKop)}</span></div>`;
           } else {
             rowsHtml += `<div class="summary-row"><span>Списание</span><span class="summary-row-val">Общий счёт семьи</span></div>`;
             rowsHtml += `<div class="summary-row"><span>Общий счёт</span><span class="summary-row-val" style="color: var(--error);">−${formatRub(grossKop)}</span></div>`;
           }
         }
+
         if (noteVal) {
           rowsHtml += `<div class="summary-row"><span>Комментарий</span><span class="summary-row-val">${escapeHtml(noteVal)}</span></div>`;
         }
@@ -3051,10 +3052,14 @@ select.text-input { padding-right: var(--space-xl); }
         profile: appState.profile,
         sourceId: uiState.wizardItem.id,
         vacationMode: uiState.wizardVacationMode,
-        requestedBaseKop: uiState.wizardBaseKop,
         currentMonthBaseKop: ledger.monthBaseKop,
-        usedSalaryPersonal: ledger.usedSalaryPersonal
+        chosenBaseKop: uiState.wizardBaseKop
       });
+
+      const vacLabel = uiState.wizardItem.id === `vacation`
+        ? (uiState.wizardVacationMode === `salary` ? `Отпускные (Замена зарплаты)` : `Отпускные (Доп. выплата)`)
+        : uiState.wizardItem.name;
+
       op = {
         id: makeId(),
         type: `income`,
@@ -3062,7 +3067,7 @@ select.text-input { padding-right: var(--space-xl); }
         strategy: appState.strategy,
         date: dateVal,
         categoryId: uiState.wizardItem.id,
-        categoryName: uiState.wizardItem.name,
+        categoryName: vacLabel,
         vacationMode: uiState.wizardItem.id === `vacation` ? uiState.wizardVacationMode : ``,
         amountKop: split.grossKop,
         taxRate: split.taxRate,
@@ -3071,14 +3076,12 @@ select.text-input { padding-right: var(--space-xl); }
         sharedKop: split.sharedKop,
         savingsKop: split.savingsKop,
         personalKop: split.personalKop,
-        personalHusbandKop: split.personalHusbandKop,
-        personalWifeKop: split.personalWifeKop,
         account: `shared`,
         note: noteVal
       };
     } else {
-      const isSav = uiState.wizardItem.id === `savings_spend`;
-      const isPersonal = !isSav && uiState.wizardAccount === `personal`;
+      const isSavings = uiState.wizardItem.id === `savings_spend`;
+      const isPersonal = !isSavings && uiState.wizardAccount === `personal`;
       op = {
         id: makeId(),
         type: `expense`,
@@ -3093,29 +3096,22 @@ select.text-input { padding-right: var(--space-xl); }
         taxKop: 0,
         baseKop: isPersonal ? grossKop : 0,
         sharedKop: 0,
-        savingsKop: isSav ? -grossKop : 0,
+        savingsKop: isSavings ? -grossKop : 0,
         personalKop: isPersonal ? -grossKop : 0,
-        personalHusbandKop: (isPersonal && appState.profile === `Муж`) ? -grossKop : 0,
-        personalWifeKop: (isPersonal && appState.profile === `Жена`) ? -grossKop : 0,
-        account: isSav ? `savings` : uiState.wizardAccount,
+        account: isSavings ? `savings` : uiState.wizardAccount,
         note: noteVal
       };
     }
 
     appState.sharedOperations.push(op);
-
-    if (appState.remotePersonalBalances) {
-      if (appState.remotePersonalBalances[`Муж`] !== undefined && op.personalHusbandKop !== 0) {
-        appState.remotePersonalBalances[`Муж`] = (toKopecks(appState.remotePersonalBalances[`Муж`]) + op.personalHusbandKop) / 100;
-      }
-      if (appState.remotePersonalBalances[`Жена`] !== undefined && op.personalWifeKop !== 0) {
-        appState.remotePersonalBalances[`Жена`] = (toKopecks(appState.remotePersonalBalances[`Жена`]) + op.personalWifeKop) / 100;
-      }
+    if (appState.remotePersonalBalances && appState.remotePersonalBalances[appState.profile] !== undefined) {
+      const curKop = toKopecks(appState.remotePersonalBalances[appState.profile]);
+      appState.remotePersonalBalances[appState.profile] = (curKop + op.personalKop) / 100;
     }
 
     await persistState();
     navigateTo(`operations`);
-    showToast(op.type === `income` ? `Поступление сохранено в бюджет` : `Трата сохранена в бюджет`);
+    showToast(op.type === `income` ? `Поступление сохранено` : `Трата сохранена`);
 
     if (appState.apiUrl) {
       await postToAppsScript({
@@ -3129,16 +3125,14 @@ select.text-input { padding-right: var(--space-xl); }
           date: op.date,
           categoryId: op.categoryId,
           categoryName: op.categoryName,
+          vacationMode: op.vacationMode,
           amount: op.amountKop / 100,
           taxRate: op.taxRate,
           taxAmount: op.taxKop / 100,
           toBase: op.baseKop / 100,
           toShared: op.sharedKop / 100,
-          toJoint: op.sharedKop / 100,
           toSavings: op.savingsKop / 100,
           toPersonal: op.personalKop / 100,
-          toPersonalHusband: op.personalHusbandKop / 100,
-          toPersonalWife: op.personalWifeKop / 100,
           account: op.account,
           note: op.note
         }
@@ -3179,9 +3173,9 @@ select.text-input { padding-right: var(--space-xl); }
     renderPersonal();
   }
 
-  function openPersonalMonthDetail(mKey) {
-    uiState.personalMonthKey = mKey;
+  function openPersonalMonthDetail(monthKey) {
     uiState.personalPeriodMode = `month`;
+    uiState.personalMonthKey = monthKey;
     renderPersonal();
   }
 
@@ -3225,6 +3219,7 @@ select.text-input { padding-right: var(--space-xl); }
       amountKop: kop,
       note: noteEl ? noteEl.value.trim() : ``
     };
+
     if (!Array.isArray(appState.personalExpensesByProfile[appState.profile])) {
       appState.personalExpensesByProfile[appState.profile] = [];
     }
@@ -3237,6 +3232,7 @@ select.text-input { padding-right: var(--space-xl); }
 
     amtEl.value = ``;
     if (noteEl) noteEl.value = ``;
+
     await persistState();
     renderAll();
     showToast(`Личная покупка сохранена`);
@@ -3298,6 +3294,7 @@ select.text-input { padding-right: var(--space-xl); }
     const fillEl = document.getElementById(`home-base-progressfill`);
 
     if (baseColEl) baseColEl.textContent = formatRub(ledger.monthBaseKop);
+
     const diffKop = MONTHLY_BASE_TARGET_KOP - ledger.monthBaseKop;
     if (baseSubEl) {
       if (diffKop > 0) {
@@ -3306,6 +3303,7 @@ select.text-input { padding-right: var(--space-xl); }
         baseSubEl.textContent = `Цель 70 000,00 ₽ выполнена (+${formatRub(Math.abs(diffKop))})`;
       }
     }
+
     const pct = Math.min(100, Math.max(0, Math.round((ledger.monthBaseKop / MONTHLY_BASE_TARGET_KOP) * 100)));
     if (barEl) barEl.setAttribute(`aria-valuenow`, String(pct));
     if (fillEl) {
@@ -3327,6 +3325,7 @@ select.text-input { padding-right: var(--space-xl); }
     const pVal = document.getElementById(`home-personal-balance`);
     const savVal = document.getElementById(`home-savings-balance`);
     const taxVal = document.getElementById(`home-tax-balance`);
+
     if (pLabel) pLabel.textContent = `Личный счёт (${appState.profile})`;
     if (pVal) pVal.textContent = formatRub(ledger.endPersonalKop[appState.profile] || 0);
     if (savVal) savVal.textContent = formatRub(ledger.endSavingsKop);
@@ -3335,7 +3334,7 @@ select.text-input { padding-right: var(--space-xl); }
 
   function renderPersonal() {
     const curMonth = getCurrentMonthKey();
-    const curLedger = computeLedgerForMonth(curMonth, `all`);
+    const ledger = computeLedgerForMonth(curMonth, `all`);
     const prof = appState.profile;
     const pList = appState.personalExpensesByProfile[prof] || [];
 
@@ -3348,7 +3347,7 @@ select.text-input { padding-right: var(--space-xl); }
     if (titleEl) titleEl.textContent = `Личные расходы — ${prof}`;
     if (capEl) capEl.textContent = `Доступный остаток (${prof})`;
     if (balEl) {
-      const bal = curLedger.endPersonalKop[prof] || 0;
+      const bal = ledger.endPersonalKop[prof] || 0;
       balEl.textContent = formatRub(bal);
       balEl.classList.toggle(`is-error`, bal < 0);
     }
@@ -3367,8 +3366,8 @@ select.text-input { padding-right: var(--space-xl); }
     const pLbl = document.getElementById(`personal-period-label`);
     const yrPanel = document.getElementById(`personal-year-months-panel`);
     const mListPanel = document.getElementById(`personal-month-list-panel`);
-    const isYear = uiState.personalPeriodMode === `year`;
 
+    const isYear = uiState.personalPeriodMode === `year`;
     if (btnM) btnM.classList.toggle(`is-active`, !isYear);
     if (btnY) btnY.classList.toggle(`is-active`, isYear);
     if (pLbl) pLbl.textContent = isYear ? `${uiState.personalYear} год` : formatMonthLabel(uiState.personalMonthKey);
@@ -3390,26 +3389,27 @@ select.text-input { padding-right: var(--space-xl); }
     const totalEl = document.getElementById(`personal-stats-total`);
     if (totalEl) totalEl.textContent = formatRub(totalKop);
 
-    // Сводка личного счёта (перенос, поступления, остаток)
-    const openEl = document.getElementById(`personal-stats-open`);
-    const infEl = document.getElementById(`personal-stats-inflow`);
-    const endEl = document.getElementById(`personal-stats-end`);
-    if (isYear) {
-      const janLed = computeLedgerForMonth(`${uiState.personalYear}-01`, `all`);
-      const decLed = computeLedgerForMonth(`${uiState.personalYear}-12`, `all`);
-      let yrInflow = 0;
-      for (let m = 0; m < 12; m++) {
-        const mLed = computeLedgerForMonth(`${uiState.personalYear}-${String(m + 1).padStart(2, `0`)}`, `all`);
-        yrInflow += mLed.monthPersonalInflowKop[prof] || 0;
+    const flowSubEl = document.getElementById(`personal-stats-flow-sub`);
+    if (flowSubEl) {
+      if (isYear) {
+        let yrInflowKop = 0;
+        let yrCardOffsetKop = 0;
+        for (let m = 0; m < 12; m++) {
+          const mk = `${uiState.personalYear}-${String(m + 1).padStart(2, `0`)}`;
+          const ml = computeLedgerForMonth(mk, `all`);
+          yrInflowKop += ml.monthPersonalInflowKop[prof] || 0;
+          yrCardOffsetKop += ml.monthPersonalCardOffsetKop[prof] || 0;
+        }
+        const decLed = computeLedgerForMonth(`${uiState.personalYear}-12`, `all`);
+        flowSubEl.textContent = `Поступления на личный счёт за год: +${formatRub(yrInflowKop)}${yrCardOffsetKop > 0 ? ` · Взаимозачёт с карты: −${formatRub(yrCardOffsetKop)}` : ``} · Остаток на 31.12: ${formatRub(decLed.endPersonalKop[prof] || 0)}`;
+      } else {
+        const mLed = computeLedgerForMonth(uiState.personalMonthKey, `all`);
+        const openBal = mLed.openPersonalKop[prof] || 0;
+        const inflow = mLed.monthPersonalInflowKop[prof] || 0;
+        const cardOff = mLed.monthPersonalCardOffsetKop[prof] || 0;
+        const endBal = mLed.endPersonalKop[prof] || 0;
+        flowSubEl.textContent = `Перенос: ${formatRub(openBal)} · Поступления: +${formatRub(inflow)}${cardOff > 0 ? ` · Общие с карты: −${formatRub(cardOff)}` : ``} · Итог: ${formatRub(endBal)}`;
       }
-      if (openEl) openEl.textContent = formatRub(janLed.openPersonalKop[prof] || 0);
-      if (infEl) infEl.textContent = formatRub(yrInflow);
-      if (endEl) endEl.textContent = formatRub(decLed.endPersonalKop[prof] || 0);
-    } else {
-      const mLed = computeLedgerForMonth(uiState.personalMonthKey, `all`);
-      if (openEl) openEl.textContent = formatRub(mLed.openPersonalKop[prof] || 0);
-      if (infEl) infEl.textContent = formatRub(mLed.monthPersonalInflowKop[prof] || 0);
-      if (endEl) endEl.textContent = formatRub(mLed.endPersonalKop[prof] || 0);
     }
 
     const barsWrap = document.getElementById(`personal-cat-bars`);
@@ -3440,8 +3440,6 @@ select.text-input { padding-right: var(--space-xl); }
       let maxMonthKop = 1;
       for (let m = 0; m < 12; m++) {
         const mKey = `${uiState.personalYear}-${String(m + 1).padStart(2, `0`)}`;
-        const mLed = computeLedgerForMonth(mKey, `all`);
-        const inflowKop = mLed.monthPersonalInflowKop[prof] || 0;
         let sumKop = 0;
         let cnt = 0;
         for (let i = 0; i < filtered.length; i++) {
@@ -3451,10 +3449,13 @@ select.text-input { padding-right: var(--space-xl); }
           }
         }
         if (sumKop > maxMonthKop) maxMonthKop = sumKop;
-        monthAgg.push({ name: MONTHS_RU[m], shortName: MONTHS_SHORT_RU[m], mKey: mKey, inflowKop: inflowKop, sumKop: sumKop, cnt: cnt });
+        monthAgg.push({ name: MONTHS_RU[m], shortName: MONTHS_SHORT_RU[m], mKey: mKey, sumKop: sumKop, cnt: cnt });
       }
+
       const svgWrap = document.getElementById(`personal-year-svg-wrap`);
-      if (svgWrap) svgWrap.innerHTML = buildMonthlySingleBarSvg(monthAgg, maxMonthKop);
+      if (svgWrap) {
+        svgWrap.innerHTML = buildMonthlySingleBarSvg(monthAgg, maxMonthKop);
+      }
 
       const tbody = document.getElementById(`personal-year-tbody`);
       if (tbody) {
@@ -3464,7 +3465,6 @@ select.text-input { padding-right: var(--space-xl); }
           const isCur = row.mKey === curMonth ? `is-current-month` : ``;
           tHtml += `<tr class="is-clickable ${isCur}" onclick="openPersonalMonthDetail('${escapeHtml(row.mKey)}')">
             <td>${escapeHtml(row.name)}</td>
-            <td class="is-num">${formatRub(row.inflowKop)}</td>
             <td class="is-num">${formatRub(row.sumKop)}</td>
             <td class="is-num">${row.cnt}</td>
           </tr>`;
@@ -3518,9 +3518,9 @@ select.text-input { padding-right: var(--space-xl); }
     renderAnalytics();
   }
 
-  function openAnalyticsMonthDetail(mKey) {
-    uiState.analyticsMonthKey = mKey;
+  function openAnalyticsMonthDetail(monthKey) {
     uiState.analyticsMode = `month`;
+    uiState.analyticsMonthKey = monthKey;
     renderAnalytics();
   }
 
@@ -3551,12 +3551,9 @@ select.text-input { padding-right: var(--space-xl); }
     const baseLbl = document.getElementById(`an-base-label`);
     const baseVal = document.getElementById(`an-base-val`);
     const baseSub = document.getElementById(`an-base-sub`);
-    const baseBarWrap = document.getElementById(`an-base-bar-wrap`);
-    const baseBarFill = document.getElementById(`an-base-bar-fill`);
     const balH = document.getElementById(`an-bal-husband`);
     const balW = document.getElementById(`an-bal-wife`);
     const balST = document.getElementById(`an-bal-savtax`);
-    const guidesPanel = document.getElementById(`an-guides-panel`);
 
     if (shEnd) shEnd.textContent = formatRub(endLedger.endSharedKop);
     if (balH) balH.textContent = formatRub(endLedger.endPersonalKop[`Муж`] || 0);
@@ -3567,8 +3564,8 @@ select.text-input { padding-right: var(--space-xl); }
     let totalExpenseKop = 0;
     let totalOffsetKop = 0;
     let totalSavingsDeltaKop = 0;
-    let totalTaxDeltaKop = 0;
     let totalBaseYearKop = 0;
+    let whoBaseYearKop = 0;
     const combinedCats = {};
     const monthlyRows = [];
 
@@ -3584,14 +3581,15 @@ select.text-input { padding-right: var(--space-xl); }
         totalExpenseKop += mLed.monthExpenseTotalKop;
         totalOffsetKop += mLed.monthExpenseOffsetKop;
         totalSavingsDeltaKop += mLed.monthSavingsDeltaKop;
-        totalTaxDeltaKop += mLed.monthTaxDeltaKop;
         totalBaseYearKop += mLed.monthBaseKop;
+        whoBaseYearKop += mLed.whoMonthBaseKop;
 
         const catKeys = Object.keys(mLed.expenseByCategoryKop);
         for (let ck = 0; ck < catKeys.length; ck++) {
           const cn = catKeys[ck];
           combinedCats[cn] = (combinedCats[cn] || 0) + mLed.expenseByCategoryKop[cn];
         }
+
         if (mLed.monthIncomeGrossKop > maxBarKop) maxBarKop = mLed.monthIncomeGrossKop;
         if (mLed.monthExpenseTotalKop > maxBarKop) maxBarKop = mLed.monthExpenseTotalKop;
 
@@ -3600,21 +3598,15 @@ select.text-input { padding-right: var(--space-xl); }
           name: MONTHS_RU[m],
           shortName: MONTHS_SHORT_RU[m],
           incomeKop: mLed.monthIncomeGrossKop,
-          baseKop: mLed.monthBaseKop,
+          baseKop: who === `all` ? mLed.monthBaseKop : mLed.whoMonthBaseKop,
           expenseKop: mLed.monthExpenseTotalKop,
           sharedEndKop: mLed.endSharedKop
         });
       }
-      if (baseLbl) baseLbl.textContent = `Собрано в базу за год`;
-      if (baseVal) baseVal.textContent = formatRub(totalBaseYearKop);
-      if (baseSub) baseSub.textContent = `Годовой ориентир: 840 000,00 ₽`;
-      const yrPct = Math.min(100, Math.round((totalBaseYearKop / (MONTHLY_BASE_TARGET_KOP * 12)) * 100));
-      if (baseBarWrap) baseBarWrap.setAttribute(`aria-valuenow`, String(yrPct));
-      if (baseBarFill) {
-        baseBarFill.style.width = `${yrPct}%`;
-        baseBarFill.classList.toggle(`is-complete`, totalBaseYearKop >= MONTHLY_BASE_TARGET_KOP * 12);
-      }
-      if (guidesPanel) guidesPanel.classList.add(`is-hidden`);
+
+      if (baseLbl) baseLbl.textContent = who === `all` ? `Собрано в базу за год` : `Вклад в базу за год (${who})`;
+      if (baseVal) baseVal.textContent = formatRub(who === `all` ? totalBaseYearKop : whoBaseYearKop);
+      if (baseSub) baseSub.textContent = who === `all` ? `Годовой ориентир: 840 000,00 ₽` : `Всего по семье за год: ${formatRub(totalBaseYearKop)}`;
 
       const yrPanel = document.getElementById(`an-year-panel`);
       if (yrPanel) yrPanel.classList.remove(`is-hidden`);
@@ -3641,36 +3633,25 @@ select.text-input { padding-right: var(--space-xl); }
       }
     } else {
       if (shOpen) shOpen.textContent = `Входящий перенос: ${formatRub(endLedger.openSharedKop)}`;
-      if (baseLbl) baseLbl.textContent = `Собрано в базу (цель 70 000 ₽)`;
-      if (baseVal) baseVal.textContent = formatRub(endLedger.monthBaseKop);
+      if (baseLbl) baseLbl.textContent = who === `all` ? `Собрано в базу (цель 70 000 ₽)` : `Вклад в базу (${who})`;
+      const displayedBase = who === `all` ? endLedger.monthBaseKop : endLedger.whoMonthBaseKop;
+      if (baseVal) baseVal.textContent = formatRub(displayedBase);
       const pct = Math.round((endLedger.monthBaseKop / MONTHLY_BASE_TARGET_KOP) * 100);
-      if (baseSub) baseSub.textContent = `${pct}% от цели месяца`;
-      const clampedPct = Math.min(100, Math.max(0, pct));
-      if (baseBarWrap) baseBarWrap.setAttribute(`aria-valuenow`, String(clampedPct));
-      if (baseBarFill) {
-        baseBarFill.style.width = `${clampedPct}%`;
-        baseBarFill.classList.toggle(`is-complete`, endLedger.monthBaseKop >= MONTHLY_BASE_TARGET_KOP);
+      if (baseSub) {
+        baseSub.textContent = who === `all`
+          ? `${pct}% от цели месяца`
+          : `Всего в базе семьи: ${formatRub(endLedger.monthBaseKop)} (${pct}%)`;
       }
-
-      if (guidesPanel) guidesPanel.classList.remove(`is-hidden`);
-      const gfVal = document.getElementById(`an-guide-food-val`);
-      const gfBar = document.getElementById(`an-guide-food-bar`);
-      const gmVal = document.getElementById(`an-guide-med-val`);
-      const gmBar = document.getElementById(`an-guide-med-bar`);
-      if (gfVal) gfVal.textContent = `${formatRub(endLedger.monthFoodKop)} (${Math.round((endLedger.monthFoodKop / GUIDE_FOOD_KOP) * 100)}%)`;
-      if (gfBar) gfBar.style.width = `${Math.min(100, Math.round((endLedger.monthFoodKop / GUIDE_FOOD_KOP) * 100))}%`;
-      if (gmVal) gmVal.textContent = `${formatRub(endLedger.monthMedKop)} (${Math.round((endLedger.monthMedKop / GUIDE_MED_KOP) * 100)}%)`;
-      if (gmBar) gmBar.style.width = `${Math.min(100, Math.round((endLedger.monthMedKop / GUIDE_MED_KOP) * 100))}%`;
 
       totalIncomeKop = endLedger.monthIncomeGrossKop;
       totalExpenseKop = endLedger.monthExpenseTotalKop;
       totalOffsetKop = endLedger.monthExpenseOffsetKop;
       totalSavingsDeltaKop = endLedger.monthSavingsDeltaKop;
-      totalTaxDeltaKop = endLedger.monthTaxDeltaKop;
       const cKeys = Object.keys(endLedger.expenseByCategoryKop);
       for (let i = 0; i < cKeys.length; i++) {
         combinedCats[cKeys[i]] = endLedger.expenseByCategoryKop[cKeys[i]];
       }
+
       const yrPanel = document.getElementById(`an-year-panel`);
       if (yrPanel) yrPanel.classList.add(`is-hidden`);
     }
@@ -3679,8 +3660,9 @@ select.text-input { padding-right: var(--space-xl); }
     const incSub = document.getElementById(`an-income-sub`);
     const expEl = document.getElementById(`an-expense-total`);
     const expSub = document.getElementById(`an-expense-sub`);
+
     if (incEl) incEl.textContent = formatRub(totalIncomeKop);
-    if (incSub) incSub.textContent = `Прирост копилки: ${formatRub(totalSavingsDeltaKop)} · Налог: ${formatRub(totalTaxDeltaKop)}`;
+    if (incSub) incSub.textContent = `Прирост копилки за период: ${formatRub(totalSavingsDeltaKop)}`;
     if (expEl) expEl.textContent = formatRub(totalExpenseKop);
     if (expSub) expSub.textContent = `Из них авто-взаимозачёт: ${formatRub(totalOffsetKop)}`;
 
@@ -3698,9 +3680,15 @@ select.text-input { padding-right: var(--space-xl); }
           const ent = entries[i];
           const pct = Math.round((ent.kop / totalExpenseKop) * 100);
           const color = DATA_COLOR_VARS[i % DATA_COLOR_VARS.length];
+          let benchNote = ``;
+          if (!isYear && ent.name === `Питание и быт`) {
+            benchNote = ` · ориентир ${formatRub(FOOD_BENCHMARK_KOP)}`;
+          } else if (!isYear && ent.name === `Лечение и медицина`) {
+            benchNote = ` · ориентир ${formatRub(MED_BENCHMARK_KOP)}`;
+          }
           html += `<div class="bar-row">
             <div class="bar-row-head">
-              <span>${escapeHtml(ent.name)}</span>
+              <span>${escapeHtml(ent.name)}<span class="label-text">${escapeHtml(benchNote)}</span></span>
               <span style="font-family: var(--font-mono); font-weight: 600;">${formatRub(ent.kop)} (${pct}%)</span>
             </div>
             <div class="bar-track"><div class="bar-fill" style="width: ${pct}%; background-color: ${color};"></div></div>
@@ -3711,7 +3699,7 @@ select.text-input { padding-right: var(--space-xl); }
     }
   }
 
-  /* ---------- Pure SVG Charts ---------- */
+  /* ---------- Pure SVG Charts (Offline-safe, Theme-aware) ---------- */
   function buildMonthlySingleBarSvg(rows, maxVal) {
     const w = 600;
     const h = 160;
@@ -3720,7 +3708,7 @@ select.text-input { padding-right: var(--space-xl); }
     const chartH = h - padB - padT;
     const colW = w / 12;
 
-    let svg = `<svg viewBox="0 0 ${w} ${h}" width="100%" height="160" role="img" aria-label="Помесячный график личных трат" style="display: block;">`;
+    let svg = `<svg viewBox="0 0 ${w} ${h}" width="100%" height="160" role="img" aria-label="Помесячный график трат" style="display: block;">`;
     svg += `<line x1="0" y1="${padT + chartH}" x2="${w}" y2="${padT + chartH}" stroke="var(--outline-variant)" stroke-width="1"/>`;
     for (let i = 0; i < 12; i++) {
       const r = rows[i];
@@ -3761,6 +3749,7 @@ select.text-input { padding-right: var(--space-xl); }
       const x2 = x1 + bw + 2;
       const h1 = maxVal > 0 ? Math.max(r.incomeKop > 0 ? 4 : 0, Math.round((r.incomeKop / maxVal) * chartH)) : 0;
       const h2 = maxVal > 0 ? Math.max(r.expenseKop > 0 ? 4 : 0, Math.round((r.expenseKop / maxVal) * chartH)) : 0;
+
       if (h1 > 0) {
         svg += `<rect x="${x1.toFixed(1)}" y="${(padT + chartH - h1).toFixed(1)}" width="${bw.toFixed(1)}" height="${h1.toFixed(1)}" rx="2" fill="var(--data-2)"/>`;
       }
@@ -3848,20 +3837,15 @@ select.text-input { padding-right: var(--space-xl); }
       const sign = isInc ? `+` : `−`;
       let detail = ``;
       if (isInc) {
-        const pH = op.personalHusbandKop !== undefined ? op.personalHusbandKop : (op.profile === `Муж` ? op.personalKop : 0);
-        const pW = op.personalWifeKop !== undefined ? op.personalWifeKop : (op.profile === `Жена` ? op.personalKop : 0);
-        let persDesc = `Личный: +${formatRub(pH + pW)}`;
-        if (pH > 0 && pW > 0) {
-          persDesc = `Личн. Муж: +${formatRub(pH)} · Жена: +${formatRub(pW)}`;
-        }
-        detail = `В базу: +${formatRub(op.sharedKop)} · Копилка: +${formatRub(op.savingsKop)} · ${persDesc}${op.taxKop > 0 ? ` · Налог (${op.taxRate}%): ${formatRub(op.taxKop)}` : ``}`;
-      } else if (op.account === `savings`) {
-        detail = `Списано из Общей копилки (согласовано вдвоём)`;
+        detail = `В базу: +${formatRub(op.sharedKop)} · Копилка: +${formatRub(op.savingsKop)} · Личный: +${formatRub(op.personalKop)}${op.taxKop > 0 ? ` · Налог (${op.taxRate}%): ${formatRub(op.taxKop)}` : ``}`;
+      } else if (op.account === `savings` || op.categoryId === `savings_spend`) {
+        detail = `Списано из общей копилки (согласовано вдвоём)`;
       } else if (op.account === `personal`) {
         detail = `Личная карта · Авто-взаимозачёт: база +${formatRub(op.amountKop)}, общий счёт +/−${formatRub(op.amountKop)}`;
       } else {
         detail = `Списано с общего счёта`;
       }
+
       html += `<article class="op-card">
         <div class="op-card-top">
           <div>
@@ -3901,7 +3885,7 @@ select.text-input { padding-right: var(--space-xl); }
     else if (uiState.view === `history`) renderHistory();
   }
 
-  /* ---------- Global Event Bindings ---------- */
+  /* ---------- Global Event Bindings (Hoisted on window for inline onclick) ---------- */
   window.openMenu = openMenu;
   window.closeMenu = closeMenu;
   window.openMenuToSync = openMenuToSync;
@@ -3914,6 +3898,7 @@ select.text-input { padding-right: var(--space-xl); }
   window.setVisualStyle = setVisualStyle;
   window.setThemeMode = setThemeMode;
   window.connectAndSync = connectAndSync;
+
   window.startWizard = startWizard;
   window.wizardBack = wizardBack;
   window.goWizardStep = goWizardStep;
@@ -3922,21 +3907,24 @@ select.text-input { padding-right: var(--space-xl); }
   window.setWizardVacationMode = setWizardVacationMode;
   window.setWizardAccount = setWizardAccount;
   window.onWizardAmountOrDateChange = onWizardAmountOrDateChange;
-  window.syncBaseFromSlider = syncBaseFromSlider;
-  window.syncBaseFromInput = syncBaseFromInput;
+  window.onBaseSliderInput = onBaseSliderInput;
+  window.onBaseNumberInput = onBaseNumberInput;
   window.applyBasePreset = applyBasePreset;
   window.proceedToStep3 = proceedToStep3;
   window.saveWizardOperation = saveWizardOperation;
+
   window.setPersonalTab = setPersonalTab;
   window.selectPersonalCategory = selectPersonalCategory;
   window.setPersonalPeriodMode = setPersonalPeriodMode;
   window.shiftPersonalPeriod = shiftPersonalPeriod;
   window.openPersonalMonthDetail = openPersonalMonthDetail;
   window.savePersonalExpense = savePersonalExpense;
+
   window.setAnalyticsWho = setAnalyticsWho;
   window.setAnalyticsMode = setAnalyticsMode;
   window.shiftAnalyticsPeriod = shiftAnalyticsPeriod;
   window.openAnalyticsMonthDetail = openAnalyticsMonthDetail;
+
   window.setHistoryType = setHistoryType;
   window.renderHistory = renderHistory;
 
