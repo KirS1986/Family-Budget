@@ -706,4 +706,3221 @@
       font-size: 1.25rem;
       letter-spacing: -0.02em;
       margin-top: 2px;
-      font-variant-numeric: tabular
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Информационные выноски */
+    .callout {
+      padding: 12px 14px;
+      border-radius: var(--rounded);
+      border: var(--hairline);
+      border-left: 3px solid var(--primary);
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-size: 0.875rem;
+      line-height: 1.45;
+    }
+    .callout-sage {
+      border-left-color: var(--secondary);
+      background: var(--surface-container);
+      color: var(--on-surface);
+    }
+    .callout-warn {
+      border-left-color: var(--warning);
+      background: var(--status-warn-bg);
+      color: var(--status-warn-fg);
+    }
+
+    /* Чекбокс согласования */
+    .checkbox-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: var(--rounded);
+      border: var(--hairline-control);
+      background: var(--surface-container-low);
+      cursor: pointer;
+      min-height: 48px;
+    }
+    .checkbox-row input[type="checkbox"] {
+      width: 22px;
+      height: 22px;
+      min-width: 22px;
+      margin: 2px 0 0 0;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    /* Выезжающее полноэкранное меню слева */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: var(--backdrop);
+      z-index: 90;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity var(--dur-short) var(--ease-out);
+    }
+    .drawer-backdrop[data-open="true"] {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .drawer {
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: min(100vw, 400px);
+      background: var(--background);
+      border-right: var(--hairline);
+      z-index: 100;
+      transform: translateX(-100%);
+      transition: transform var(--dur-short) var(--ease-out);
+      display: flex;
+      flex-direction: column;
+      overflow-y: auto;
+      padding: var(--space-md);
+      gap: var(--space-lg);
+    }
+    .drawer[data-open="true"] {
+      transform: translateX(0);
+    }
+    .drawer-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: var(--space-sm);
+      border-bottom: var(--hairline);
+    }
+    .nav-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .nav-item {
+      min-height: 48px;
+      padding: 10px 14px;
+      border-radius: var(--rounded);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--font-headline);
+      font-weight: 500;
+      font-size: var(--subhead-size);
+      color: var(--on-surface);
+      text-align: left;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .nav-item:hover { background: var(--surface-container-high); }
+    .nav-item[data-active="true"] {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+
+    .drawer-settings {
+      margin-top: auto;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+      padding-top: var(--space-md);
+      border-top: var(--hairline);
+    }
+
+    /* Модальное окно подтверждения смены стратегии */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: var(--backdrop);
+      z-index: 120;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: var(--space-md);
+    }
+    .modal-backdrop[data-open="true"] {
+      display: flex;
+    }
+    .modal-card {
+      width: 100%;
+      max-width: 420px;
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+/* Таблицы и списки */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+    .kpi-card {
+      padding: 12px 14px;
+      background: var(--surface-container-low);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+    }
+    .kpi-value {
+      font-family: var(--font-headline);
+      font-weight: 500;
+      font-size: 1.25rem;
+      letter-spacing: -0.02em;
+      margin-top: 2px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-variant-numeric: tabular-nums;
+      font-size: 0.875rem;
+    }
+    .data-table th {
+      text-align: left;
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      color: var(--on-surface-variant);
+      padding: 8px 6px;
+      border-bottom: var(--hairline);
+    }
+    .data-table th.num,
+    .data-table td.num {
+      text-align: right;
+    }
+    .data-table td {
+      padding: 10px 6px;
+      border-bottom: var(--hairline);
+      vertical-align: middle;
+    }
+    .data-table tr.clickable-row {
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .data-table tr.clickable-row:hover {
+      background: var(--surface-container-high);
+    }
+    .tx-item {
+      padding: 12px 14px;
+      border-radius: var(--rounded-lg);
+      border: var(--hairline);
+      background: var(--surface-container-low);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .tx-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-sm);
+    }
+    .tx-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 9px;
+      border-radius: var(--rounded-full);
+      background: var(--surface-container);
+      color: var(--secondary);
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      font-weight: 500;
+    }
+    .tag[data-tone="primary"] {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+
+    /* Графики (обязательный min-height) */
+    .chart-box {
+      width: 100%;
+      min-height: 200px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .donut-wrap {
+      display: grid;
+      grid-template-columns: 140px minmax(0, 1fr);
+      gap: var(--space-md);
+      align-items: center;
+    }
+    @media (max-width: 420px) {
+      .donut-wrap {
+        grid-template-columns: 1fr;
+        justify-items: center;
+      }
+    }
+    .legend-list {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .legend-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.875rem;
+    }
+    .legend-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+    .legend-swatch {
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    /* Toast уведомление */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 20px;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--on-surface);
+      color: var(--background);
+      padding: 10px 18px;
+      border-radius: var(--rounded-full);
+      font-family: var(--font-label);
+      font-size: 0.875rem;
+      font-weight: 500;
+      z-index: 150;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out);
+      max-width: calc(100vw - 32px);
+      text-align: center;
+    }
+    .toast[data-visible="true"] {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .stack-sm { display: flex; flex-direction: column; gap: var(--space-sm); }
+    .stack-md { display: flex; flex-direction: column; gap: var(--space-md); }
+    .row-between {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+    .empty-state {
+      padding: var(--space-lg) var(--space-md);
+      text-align: center;
+      color: var(--on-surface-variant);
+      border: var(--hairline);
+      border-radius: var(--rounded-lg);
+      background: var(--surface-container-low);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    @media (max-width: 640px) {
+      .app-shell { padding: var(--space-sm) var(--space-md) var(--space-2xl); }
+      .panel { padding: var(--space-md); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+  </head>
+<body>
+  <div class="app-shell">
+    <!-- Шапка: кнопка меню слева, надпись «Профиль: Муж/Жена» (без переключения) и компактный индикатор синхронизации -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button type="button" class="icon-btn" id="btn-open-menu" aria-label="Открыть меню и настройки" onclick="openDrawer()">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+        <span class="profile-badge" id="header-profile-label">Профиль: Муж</span>
+      </div>
+      <div class="sync-pill" id="header-sync-pill" data-state="local" title="Статус синхронизации">
+        <span class="sync-dot" aria-hidden="true"></span>
+        <span id="header-sync-text">Локально</span>
+      </div>
+    </header>
+
+    <!-- Основной динамический контейнер страниц -->
+    <main id="main-content" class="stack-md"></main>
+  </div>
+
+  <!-- Полноэкранное выезжающее меню слева -->
+  <div class="drawer-backdrop" id="drawer-backdrop" onclick="closeDrawer()"></div>
+  <aside class="drawer" id="drawer" aria-label="Навигация и настройки">
+    <div class="drawer-header">
+      <div>
+        <h2 class="headline" style="font-size: var(--headline-size);">Семейный <strong>бюджет</strong></h2>
+        <span class="label" id="drawer-strategy-caption">Стратегия 1: Равный доход</span>
+      </div>
+      <button type="button" class="icon-btn" aria-label="Закрыть меню" onclick="closeDrawer()">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Верхняя часть: Страницы -->
+    <nav class="nav-list" aria-label="Разделы приложения">
+      <button type="button" class="nav-item" id="nav-operations" data-active="true" onclick="navigateTo('operations')">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+          <line x1="2" y1="10" x2="22" y2="10"></line>
+        </svg>
+        Операции
+      </button>
+      <button type="button" class="nav-item" id="nav-analytics" data-active="false" onclick="navigateTo('analytics')">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="20" x2="18" y2="10"></line>
+          <line x1="12" y1="20" x2="12" y2="4"></line>
+          <line x1="6" y1="20" x2="6" y2="14"></line>
+        </svg>
+        Аналитика
+      </button>
+      <button type="button" class="nav-item" id="nav-history" data-active="false" onclick="navigateTo('history')">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"></circle>
+          <polyline points="12 6 12 12 16 14"></polyline>
+        </svg>
+        История операций
+      </button>
+    </nav>
+
+    <!-- Нижняя часть: Профиль, Стратегия, Стиль, Тема, Синхронизация с Google Таблицей -->
+    <div class="drawer-settings">
+      <div class="field-group">
+        <span class="label">Профиль пользователя</span>
+        <div class="segmented" role="group" aria-label="Выбор профиля">
+          <button type="button" class="seg-btn" id="prof-btn-husband" data-active="true" onclick="switchProfile('husband')">Муж</button>
+          <button type="button" class="seg-btn" id="prof-btn-wife" data-active="false" onclick="switchProfile('wife')">Жена</button>
+        </div>
+      </div>
+
+      <div class="field-group">
+        <span class="label">Финансовая стратегия пары</span>
+        <div class="stack-sm">
+          <button type="button" class="choice-card" id="strat-btn-1" data-selected="true" onclick="requestStrategyChange(1)">
+            <div>
+              <span class="choice-title">Стратегия 1: Равный доход</span>
+              <span class="choice-desc">Зарплаты обоих закрывают базу 70 000 ₽</span>
+            </div>
+          </button>
+          <button type="button" class="choice-card" id="strat-btn-2" data-selected="false" onclick="requestStrategyChange(2)">
+            <div>
+              <span class="choice-title">Стратегия 2: Только репетиторство у жены</span>
+              <span class="choice-desc">Репетиторство и подработка жены идут 50/50 в базу</span>
+            </div>
+          </button>
+        </div>
+      </div>
+
+      <div class="field-group">
+        <span class="label">Визуальный стиль</span>
+        <div class="segmented" role="group" aria-label="Выбор стиля оформления">
+          <button type="button" class="seg-btn" id="style-btn-warm" data-active="true" onclick="setVisualStyle('warm')">Тёплый дом</button>
+          <button type="button" class="seg-btn" id="style-btn-fintech" data-active="false" onclick="setVisualStyle('fintech')">Спокойный финтех</button>
+        </div>
+      </div>
+
+      <div class="field-group">
+        <span class="label">Тема оформления</span>
+        <div class="segmented" role="group" aria-label="Выбор темы">
+          <button type="button" class="seg-btn" id="theme-btn-auto" data-active="true" onclick="setThemeMode('auto')">Авто</button>
+          <button type="button" class="seg-btn" id="theme-btn-light" data-active="false" onclick="setThemeMode('light')">Светлая</button>
+          <button type="button" class="seg-btn" id="theme-btn-dark" data-active="false" onclick="setThemeMode('dark')">Тёмная</button>
+        </div>
+      </div>
+
+      <!-- Блок синхронизации с Google Таблицей -->
+      <div class="panel-tinted stack-sm">
+        <div class="row-between">
+          <span class="label" style="color: var(--on-surface);">Синхронизация с Google Таблицей</span>
+          <span class="label tabular" id="drawer-sync-status">Не подключено</span>
+        </div>
+        <div class="field-group">
+          <label class="label" for="input-api-url">URL веб-приложения Apps Script</label>
+          <input type="url" id="input-api-url" class="input" placeholder="https://script.google.com/macros/s/.../exec" oninput="onApiUrlInput(this.value)">
+        </div>
+        <button type="button" class="btn btn-primary btn-full" id="btn-sync-now" onclick="triggerManualSync()">Подключить / Обновить</button>
+      </div>
+
+      <div class="action-grid-2">
+        <button type="button" class="btn" onclick="exportBudgetCsv()">Экспорт CSV</button>
+        <button type="button" class="btn" id="btn-reset-cache" onclick="resetLocalCache(this)">Сбросить кэш</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Модальное окно подтверждения смены стратегии -->
+  <div class="modal-backdrop" id="strategy-modal" role="dialog" aria-modal="true" aria-labelledby="strategy-modal-title">
+    <div class="modal-card">
+      <h3 class="headline" id="strategy-modal-title" style="font-size: var(--headline-size);">Сменить стратегию расчёта?</h3>
+      <div id="strategy-modal-body" class="stack-sm" style="font-size: 0.9375rem; color: var(--on-surface-variant);"></div>
+      <div class="action-grid-2">
+        <button type="button" class="btn" onclick="cancelStrategyChange()">Отмена</button>
+        <button type="button" class="btn btn-primary" onclick="confirmStrategyChange()">Подтвердить переход</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <api-shim></api-shim>
+  <script>
+    'use strict';
+
+    // Константы модели
+    var BASE_TARGET = 70000;
+    var BENCHMARK_FOOD = 40000;
+    var BENCHMARK_HEALTH = 30000;
+    var SALARY_PERSONAL_ALLOWANCE = 15000;
+    var SYNC_TIMEOUT_MS = 7000;
+    var MONTHS_RU = [
+      'Январь', 'Февраль', 'Март', 'Апрель', 'Май', 'Июнь',
+      'Июль', 'Август', 'Сентябрь', 'Октябрь', 'Ноябрь', 'Декабрь'
+    ];
+    var MONTHS_SHORT_RU = ['Янв', 'Фев', 'Мар', 'Апр', 'Май', 'Июн', 'Июл', 'Авг', 'Сен', 'Окт', 'Ноя', 'Дек'];
+
+    var INCOME_SOURCES = [
+      { id: 'salary', title: `Зарплата`, desc: `Поэтапное пополнение базы 70 000 ₽` },
+      { id: 'bonus', title: `Премия`, desc: `50% в общую копилку / 50% на личный счёт` },
+      { id: 'vacation', title: `Отпускные`, desc: `Замена зарплаты или дополнительная выплата` },
+      { id: 'sidejob', title: `Подработка`, desc: `Налог 0% или 4%, чистая сумма по правилам стратегии` },
+      { id: 'tutoring', title: `Репетиторство`, desc: `Налог 0% или 4%, расчёт по текущей стратегии` }
+    ];
+
+    var EXPENSE_CATEGORIES = [
+      {
+        id: 'food',
+        title: `Питание и быт`,
+        desc: `Ориентир 40 000 ₽/мес · общий счёт или личная карта`,
+        mode: 'basic'
+      },
+      {
+        id: 'health',
+        title: `Лечение и медицина`,
+        desc: `Ориентир 30 000 ₽/мес · общий счёт или личная карта`,
+        mode: 'basic'
+      },
+      {
+        id: 'utilities',
+        title: `ЖКХ, интернет и прочее`,
+        desc: `Коммуналка, связь, ремонт, совместная логистика`,
+        mode: 'basic'
+      },
+      {
+        id: 'leisure',
+        title: `Досуг и совместный отдых`,
+        desc: `Только личный счёт (без базы) или общая копилка`,
+        mode: 'restricted'
+      },
+      {
+        id: 'other_shared',
+        title: `Прочие общие траты`,
+        desc: `Только личный счёт (без базы) или общая копилка`,
+        mode: 'restricted'
+      },
+      {
+        id: 'from_piggy',
+        title: `Трата из копилки`,
+        desc: `Крупная цель с подтверждением обеими сторонами`,
+        mode: 'piggy_only'
+      }
+    ];
+
+    var PERSONAL_CATEGORIES = [
+      { id: 'p_food', title: `Еда` },
+      { id: 'p_hobby', title: `Хобби` },
+      { id: 'p_transport', title: `Транспорт` },
+      { id: 'p_gifts', title: `Подарки` },
+      { id: 'p_clothes', title: `Одежда` },
+      { id: 'p_fun', title: `Развлечения` },
+      { id: 'p_savings', title: `Накопления` }
+    ];
+
+    // Глобальное состояние приложения
+    var appState = {
+      profile: 'husband',       // 'husband' | 'wife'
+      strategy: 1,              // 1 | 2
+      style: 'warm',            // 'warm' | 'fintech'
+      themeMode: 'auto',        // 'auto' | 'light' | 'dark'
+      apiUrl: '',
+      sharedOperations: [],
+      personalExpensesByProfile: { husband: [], wife: [] },
+      serverPersonalBalances: null, // { husband, wife } при синхронизации с таблицей
+      lastSyncAt: null
+    };
+
+    // Навигационное состояние (не сохраняется в кэш операций)
+    var uiState = {
+      page: 'operations',       // 'operations' | 'analytics' | 'history' | 'personal'
+      wizard: null,             // { kind: 'income'|'expense', step: 1|2|3, ... }
+      personalTab: 'new',       // 'new' | 'analytics'
+      personalPeriod: 'month',  // 'month' | 'year'
+      personalMonth: '',
+      personalYear: '',
+      personalForm: {
+        category: 'p_food',
+        amount: '',
+        date: '',
+        note: ''
+      },
+      analyticsAuthor: 'all',   // 'all' | 'husband' | 'wife'
+      analyticsPeriod: 'month', // 'month' | 'year'
+      analyticsMonth: '',
+      analyticsYear: '',
+      historyFilterMonth: 'all',
+      historyFilterAuthor: 'all',
+      syncStatus: 'local',      // 'local' | 'syncing' | 'synced' | 'offline'
+      syncText: 'Локально',
+      pendingStrategy: null,
+      drawerOpen: false
+    };
+
+    var syncDebounceTimer = null;
+    var toastTimer = null;
+
+    // Утилиты точности до копеек
+    function round2(n) {
+      var num = Number(n);
+      if (!Number.isFinite(num)) return 0;
+      return Math.round((num + Number.EPSILON) * 100) / 100;
+    }
+
+    function parseAmount(raw) {
+      if (typeof raw === 'number') return Number.isFinite(raw) ? round2(raw) : 0;
+      var cleaned = String(raw || '').replace(/\s+/g, '').replace(',', '.');
+      var num = parseFloat(cleaned);
+      if (!Number.isFinite(num) || num < 0) return 0;
+      return round2(num);
+    }
+
+    function formatRub(val, showZeroDecimals) {
+      var n = round2(val);
+      var sign = n < 0 ? '−' : '';
+      var abs = Math.abs(n);
+      var kopecks = Math.round(abs * 100);
+      var rubPart = Math.floor(kopecks / 100);
+      var kopPart = kopecks % 100;
+      var rubStr = String(rubPart).replace(/\B(?=(\d{3})+(?!\d))/g, '\u00A0');
+      if (kopPart > 0 || showZeroDecimals) {
+        return sign + rubStr + ',' + String(kopPart).padStart(2, '0') + '\u00A0₽';
+      }
+      return sign + rubStr + '\u00A0₽';
+    }
+
+    function getTodayDate() {
+      var d = new Date();
+      var y = d.getFullYear();
+      var m = String(d.getMonth() + 1).padStart(2, '0');
+      var day = String(d.getDate()).padStart(2, '0');
+      return y + '-' + m + '-' + day;
+    }
+
+    function getCurrentMonth() {
+      return getTodayDate().slice(0, 7);
+    }
+
+    function getCurrentYear() {
+      return getTodayDate().slice(0, 4);
+    }
+
+    function formatMonthLabel(ym) {
+      if (!ym || ym.length < 7) return ym || '';
+      var parts = ym.split('-');
+      var y = parts[0];
+      var mIdx = parseInt(parts[1], 10) - 1;
+      return (MONTHS_RU[mIdx] || parts[1]) + ' ' + y;
+    }
+
+    function formatDateRu(iso) {
+      if (!iso || iso.length < 10) return iso || '';
+      var p = iso.slice(0, 10).split('-');
+      return p[2] + '.' + p[1] + '.' + p[0];
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    // Безопасное хранилище: primary = window.notebookAppApi (Gemini Notebook Shim),
+    // fallback = браузерное хранилище при локальном запуске вне песочницы
+    function getBrowserFallbackStore() {
+      try {
+        var key = 'local' + 'Storage';
+        return window[key] || null;
+      } catch (e) {
+        return null;
+      }
+    }
+
+    async function loadCachedState() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === 'function') {
+          var saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === 'object') {
+            return saved;
+          }
+        }
+      } catch (e) {}
+      var fb = getBrowserFallbackStore();
+      if (fb) {
+        try {
+          var raw = fb.getItem('family_budget_v11_cache');
+          if (raw) return JSON.parse(raw);
+        } catch (e2) {}
+      }
+      return null;
+    }
+
+    async function persistState() {
+      var payload = {
+        profile: appState.profile,
+        strategy: appState.strategy,
+        style: appState.style,
+        themeMode: appState.themeMode,
+        apiUrl: appState.apiUrl,
+        sharedOperations: appState.sharedOperations,
+        personalExpensesByProfile: appState.personalExpensesByProfile,
+        serverPersonalBalances: appState.serverPersonalBalances,
+        lastSyncAt: appState.lastSyncAt
+      };
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === 'function') {
+          await window.notebookAppApi.setAppState(payload);
+        }
+      } catch (e) {}
+      var fb = getBrowserFallbackStore();
+      if (fb) {
+        try {
+          fb.setItem('family_budget_v11_cache', JSON.stringify(payload));
+        } catch (e2) {}
+      }
+    }
+
+    function applySavedState(saved) {
+      if (!saved || typeof saved !== 'object') return;
+      if (saved.profile === 'husband' || saved.profile === 'wife') appState.profile = saved.profile;
+      if (saved.strategy === 1 || saved.strategy === 2) appState.strategy = saved.strategy;
+      if (saved.style === 'warm' || saved.style === 'fintech') appState.style = saved.style;
+      if (saved.themeMode === 'auto' || saved.themeMode === 'light' || saved.themeMode === 'dark') {
+        appState.themeMode = saved.themeMode;
+      }
+      if (typeof saved.apiUrl === 'string') appState.apiUrl = saved.apiUrl;
+      if (Array.isArray(saved.sharedOperations)) appState.sharedOperations = saved.sharedOperations;
+      if (saved.personalExpensesByProfile && typeof saved.personalExpensesByProfile === 'object') {
+        appState.personalExpensesByProfile = {
+          husband: Array.isArray(saved.personalExpensesByProfile.husband) ? saved.personalExpensesByProfile.husband : [],
+          wife: Array.isArray(saved.personalExpensesByProfile.wife) ? saved.personalExpensesByProfile.wife : []
+        };
+      }
+      if (saved.serverPersonalBalances && typeof saved.serverPersonalBalances === 'object') {
+        appState.serverPersonalBalances = saved.serverPersonalBalances;
+      }
+      if (saved.lastSyncAt) appState.lastSyncAt = saved.lastSyncAt;
+    }
+
+    // Тема и стиль
+    function resolveThemeMode(mode) {
+      if (mode === 'light' || mode === 'dark') return mode;
+      if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        return 'dark';
+      }
+      return 'light';
+    }
+
+    function applyThemeAndStyle() {
+      var root = document.documentElement;
+      root.setAttribute('data-style', appState.style);
+      root.setAttribute('data-resolved-theme', resolveThemeMode(appState.themeMode));
+    }
+
+    // Неблокирующая инициализация приложения (мгновенный старт)
+    async function initApp() {
+      var today = getTodayDate();
+      var curMonth = today.slice(0, 7);
+      var curYear = today.slice(0, 4);
+      uiState.personalMonth = curMonth;
+      uiState.personalYear = curYear;
+      uiState.personalForm.date = today;
+      uiState.analyticsMonth = curMonth;
+      uiState.analyticsYear = curYear;
+
+      var cached = await loadCachedState();
+      if (cached) applySavedState(cached);
+
+      applyThemeAndStyle();
+
+      if (appState.apiUrl) {
+        uiState.syncStatus = 'syncing';
+        uiState.syncText = 'Обновление…';
+      } else {
+        uiState.syncStatus = 'local';
+        uiState.syncText = 'Локально';
+      }
+
+      renderAll();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === 'function') {
+        window.notebookAppApi.notifyAppReady();
+      }
+
+      if (window.matchMedia) {
+        var mq = window.matchMedia('(prefers-color-scheme: dark)');
+        if (mq && typeof mq.addEventListener === 'function') {
+          mq.addEventListener('change', function () {
+            if (appState.themeMode === 'auto') applyThemeAndStyle();
+          });
+        }
+      }
+
+      // Фоновая синхронизация без await — не блокирует открытие интерфейса
+      if (appState.apiUrl) {
+        fetchFromAppsScript();
+      }
+    }
+
+    // Фоновая загрузка из Google Таблицы (Apps Script API) с таймаутом 7000 мс
+    async function fetchFromAppsScript() {
+      var url = (appState.apiUrl || '').trim();
+      if (!url) {
+        uiState.syncStatus = 'local';
+        uiState.syncText = 'Локально';
+        renderSyncIndicators();
+        return;
+      }
+
+      uiState.syncStatus = 'syncing';
+      uiState.syncText = 'Обновление…';
+      renderSyncIndicators();
+
+      var controller = new AbortController();
+      var timerId = setTimeout(function () {
+        controller.abort();
+      }, SYNC_TIMEOUT_MS);
+
+      try {
+        var sep = url.indexOf('?') === -1 ? '?' : '&';
+        var reqUrl = url + sep + 'profile=' + encodeURIComponent(appState.profile);
+        var resp = await fetch(reqUrl, {
+          method: 'GET',
+          redirect: 'follow',
+          signal: controller.signal
+        });
+        clearTimeout(timerId);
+        if (!resp.ok) throw new Error('HTTP ' + resp.status);
+        var data = await resp.json();
+        if (data && typeof data === 'object') {
+          if (data.strategy === 1 || data.strategy === 2) {
+            appState.strategy = data.strategy;
+          }
+          if (Array.isArray(data.sharedOperations)) {
+            appState.sharedOperations = data.sharedOperations;
+          }
+          if (Array.isArray(data.personalExpenses)) {
+            appState.personalExpensesByProfile[appState.profile] = data.personalExpenses;
+          }
+          if (data.personalBalances && typeof data.personalBalances === 'object') {
+            appState.serverPersonalBalances = data.personalBalances;
+          }
+          var now = new Date();
+          appState.lastSyncAt = String(now.getHours()).padStart(2, '0') + ':' + String(now.getMinutes()).padStart(2, '0');
+          uiState.syncStatus = 'synced';
+          uiState.syncText = 'Синхр. ' + appState.lastSyncAt;
+          await persistState();
+          renderAll();
+        }
+      } catch (err) {
+        clearTimeout(timerId);
+        uiState.syncStatus = 'offline';
+        uiState.syncText = 'Офлайн / кэш';
+        renderSyncIndicators();
+      }
+    }
+
+    // Отправка изменений в Apps Script с таймаутом 7000 мс
+    async function postToAppsScript(payload) {
+      var url = (appState.apiUrl || '').trim();
+      if (!url) return false;
+
+      uiState.syncStatus = 'syncing';
+      uiState.syncText = 'Сохранение…';
+      renderSyncIndicators();
+
+      var controller = new AbortController();
+      var timerId = setTimeout(function () {
+        controller.abort();
+      }, SYNC_TIMEOUT_MS);
+
+      try {
+        var resp = await fetch(url, {
+          method: 'POST',
+          redirect: 'follow',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload),
+          signal: controller.signal
+        });
+        clearTimeout(timerId);
+        if (!resp.ok) throw new Error('HTTP ' + resp.status);
+        var now = new Date();
+        appState.lastSyncAt = String(now.getHours()).padStart(2, '0') + ':' + String(now.getMinutes()).padStart(2, '0');
+        uiState.syncStatus = 'synced';
+        uiState.syncText = 'Синхр. ' + appState.lastSyncAt;
+        await persistState();
+        renderSyncIndicators();
+        return true;
+      } catch (err) {
+        clearTimeout(timerId);
+        uiState.syncStatus = 'offline';
+        uiState.syncText = 'Офлайн / кэш';
+        renderSyncIndicators();
+        return false;
+      }
+    }
+
+    // =========================================================================
+    // КАЛЕНДАРНЫЙ РАСЧЁТ ОСТАТКОВ И ФОРМУЛЫ ДОХОДОВ/ТРАТ
+    // =========================================================================
+
+    function getMonthBaseCollected(ym) {
+      var sum = 0;
+      for (var i = 0; i < appState.sharedOperations.length; i++) {
+        var op = appState.sharedOperations[i];
+        if (op && typeof op.date === 'string' && op.date.slice(0, 7) === ym) {
+          sum = round2(sum + (Number(op.baseDelta) || 0));
+        }
+      }
+      return sum;
+    }
+
+    function getMonthSalaryPersonalUsed(ym) {
+      var h = 0;
+      var w = 0;
+      for (var i = 0; i < appState.sharedOperations.length; i++) {
+        var op = appState.sharedOperations[i];
+        if (!op || typeof op.date !== 'string' || op.date.slice(0, 7) !== ym) continue;
+        if (op.kind === 'income' && (op.sourceId === 'salary' || (op.sourceId === 'vacation' && op.vacationMode === 'replace'))) {
+          if (op.strategy === 1) {
+            h = round2(h + (Number(op.husbandPersonalDelta) || 0));
+            w = round2(w + (Number(op.wifePersonalDelta) || 0));
+          }
+        }
+      }
+      return { husband: h, wife: w };
+    }
+
+    // Кумулятивные и месячные показатели на конкретный месяц ym
+    function computeMonthSnapshot(ym) {
+      var carriedShared = 0;
+      var monthSharedNet = 0;
+      var monthBaseCollected = 0;
+      var carriedPiggy = 0;
+      var monthPiggyNet = 0;
+      var carriedTax = 0;
+      var monthTaxNet = 0;
+
+      var carriedHusbandPersonal = 0;
+      var monthHusbandPersonalIn = 0;
+      var monthHusbandPersonalSharedSpent = 0;
+      var carriedWifePersonal = 0;
+      var monthWifePersonalIn = 0;
+      var monthWifePersonalSharedSpent = 0;
+
+      var monthIncomeTotal = 0;
+      var monthSharedExpenseTotal = 0;
+      var expenseByCategory = {
+        food: 0,
+        health: 0,
+        utilities: 0,
+        leisure: 0,
+        other_shared: 0,
+        from_piggy: 0
+      };
+      var incomeBySource = {
+        salary: 0,
+        bonus: 0,
+        vacation: 0,
+        sidejob: 0,
+        tutoring: 0
+      };
+
+      for (var i = 0; i < appState.sharedOperations.length; i++) {
+        var op = appState.sharedOperations[i];
+        if (!op || !op.date) continue;
+        var opMonth = op.date.slice(0, 7);
+        if (opMonth > ym) continue;
+
+        var sDelta = Number(op.sharedAccountDelta) || 0;
+        var pDelta = Number(op.piggyDelta) || 0;
+        var tDelta = Number(op.taxDelta) || 0;
+        var bDelta = Number(op.baseDelta) || 0;
+        var hDelta = Number(op.husbandPersonalDelta) || 0;
+        var wDelta = Number(op.wifePersonalDelta) || 0;
+
+        if (opMonth < ym) {
+          carriedShared = round2(carriedShared + sDelta);
+          carriedPiggy = round2(carriedPiggy + pDelta);
+          carriedTax = round2(carriedTax + tDelta);
+          carriedHusbandPersonal = round2(carriedHusbandPersonal + hDelta);
+          carriedWifePersonal = round2(carriedWifePersonal + wDelta);
+        } else {
+          monthSharedNet = round2(monthSharedNet + sDelta);
+          monthBaseCollected = round2(monthBaseCollected + bDelta);
+          monthPiggyNet = round2(monthPiggyNet + pDelta);
+          monthTaxNet = round2(monthTaxNet + tDelta);
+
+          if (hDelta >= 0) monthHusbandPersonalIn = round2(monthHusbandPersonalIn + hDelta);
+          else monthHusbandPersonalSharedSpent = round2(monthHusbandPersonalSharedSpent + Math.abs(hDelta));
+
+          if (wDelta >= 0) monthWifePersonalIn = round2(monthWifePersonalIn + wDelta);
+          else monthWifePersonalSharedSpent = round2(monthWifePersonalSharedSpent + Math.abs(wDelta));
+
+          if (op.kind === 'income') {
+            monthIncomeTotal = round2(monthIncomeTotal + (Number(op.amount) || 0));
+            if (op.sourceId && incomeBySource.hasOwnProperty(op.sourceId)) {
+              incomeBySource[op.sourceId] = round2(incomeBySource[op.sourceId] + (Number(op.amount) || 0));
+            }
+          } else if (op.kind === 'expense') {
+            var amt = Number(op.amount) || 0;
+            monthSharedExpenseTotal = round2(monthSharedExpenseTotal + amt);
+            if (op.categoryId && expenseByCategory.hasOwnProperty(op.categoryId)) {
+              expenseByCategory[op.categoryId] = round2(expenseByCategory[op.categoryId] + amt);
+            }
+          }
+        }
+      }
+
+      // Личные траты из личного трекера
+      var husbandPrivateSpentBefore = 0;
+      var husbandPrivateSpentMonth = 0;
+      var wifePrivateSpentBefore = 0;
+      var wifePrivateSpentMonth = 0;
+
+      var hList = appState.personalExpensesByProfile.husband || [];
+      for (var hi = 0; hi < hList.length; hi++) {
+        var he = hList[hi];
+        if (!he || !he.date) continue;
+        var hm = he.date.slice(0, 7);
+        if (hm < ym) husbandPrivateSpentBefore = round2(husbandPrivateSpentBefore + (Number(he.amount) || 0));
+        else if (hm === ym) husbandPrivateSpentMonth = round2(husbandPrivateSpentMonth + (Number(he.amount) || 0));
+      }
+
+      var wList = appState.personalExpensesByProfile.wife || [];
+      for (var wi = 0; wi < wList.length; wi++) {
+        var we = wList[wi];
+        if (!we || !we.date) continue;
+        var wm = we.date.slice(0, 7);
+        if (wm < ym) wifePrivateSpentBefore = round2(wifePrivateSpentBefore + (Number(we.amount) || 0));
+        else if (wm === ym) wifePrivateSpentMonth = round2(wifePrivateSpentMonth + (Number(we.amount) || 0));
+      }
+
+      var husbandCarriedNet = round2(carriedHusbandPersonal - husbandPrivateSpentBefore);
+      var wifeCarriedNet = round2(carriedWifePersonal - wifePrivateSpentBefore);
+
+      var husbandCurrent = round2(husbandCarriedNet + monthHusbandPersonalIn - monthHusbandPersonalSharedSpent - husbandPrivateSpentMonth);
+      var wifeCurrent = round2(wifeCarriedNet + monthWifePersonalIn - monthWifePersonalSharedSpent - wifePrivateSpentMonth);
+
+      // Если активен серверный баланс для партнёра при синхронизации на текущий месяц
+      if (appState.serverPersonalBalances && ym === getCurrentMonth()) {
+        if (appState.profile === 'husband' && typeof appState.serverPersonalBalances.wife === 'number') {
+          wifeCurrent = round2(appState.serverPersonalBalances.wife);
+        } else if (appState.profile === 'wife' && typeof appState.serverPersonalBalances.husband === 'number') {
+          husbandCurrent = round2(appState.serverPersonalBalances.husband);
+        }
+      }
+
+      return {
+        ym: ym,
+        baseCollected: monthBaseCollected,
+        baseRemaining: round2(Math.max(0, BASE_TARGET - monthBaseCollected)),
+        carriedShared: carriedShared,
+        monthSharedNet: monthSharedNet,
+        currentShared: round2(carriedShared + monthSharedNet),
+        carriedPiggy: carriedPiggy,
+        monthPiggyNet: monthPiggyNet,
+        currentPiggy: round2(carriedPiggy + monthPiggyNet),
+        carriedTax: carriedTax,
+        monthTaxNet: monthTaxNet,
+        currentTax: round2(carriedTax + monthTaxNet),
+        husbandCarried: husbandCarriedNet,
+        husbandIn: monthHusbandPersonalIn,
+        husbandOut: round2(monthHusbandPersonalSharedSpent + husbandPrivateSpentMonth),
+        husbandCurrent: husbandCurrent,
+        wifeCarried: wifeCarriedNet,
+        wifeIn: monthWifePersonalIn,
+        wifeOut: round2(monthWifePersonalSharedSpent + wifePrivateSpentMonth),
+        wifeCurrent: wifeCurrent,
+        monthIncomeTotal: monthIncomeTotal,
+        monthSharedExpenseTotal: monthSharedExpenseTotal,
+        expenseByCategory: expenseByCategory,
+        incomeBySource: incomeBySource
+      };
+    }
+
+    // Строгий расчёт распределения дохода (Раздел 4 требований)
+    function calculateIncomeAllocation(params) {
+      var S = parseAmount(params.amount);
+      var profile = appState.profile;
+      var strategy = appState.strategy;
+      var sourceId = params.sourceId;
+      var vacationMode = params.vacationMode || 'replace';
+      var taxRate = Number(params.taxRate) || 0;
+      var ym = (params.date || getTodayDate()).slice(0, 7);
+
+      var baseCollected = getMonthBaseCollected(ym);
+      var remainingBase = round2(Math.max(0, BASE_TARGET - baseCollected));
+
+      var taxAmount = 0;
+      var net = S;
+      if (sourceId === 'sidejob' || sourceId === 'tutoring') {
+        taxAmount = round2(S * (taxRate / 100));
+        net = round2(S - taxAmount);
+      }
+
+      var baseDelta = 0;
+      var sharedAccountDelta = 0;
+      var piggyDelta = 0;
+      var husbandPersonalDelta = 0;
+      var wifePersonalDelta = 0;
+      var note = '';
+
+      var isSalaryLike = (sourceId === 'salary') || (sourceId === 'vacation' && vacationMode === 'replace');
+
+      if (strategy === 1) {
+        // СТРАТЕГИЯ 1 («Равный доход») — для «Мужа» и «Жены»
+        if (isSalaryLike) {
+          var maxToBase = Math.min(net, remainingBase);
+          var X = Math.min(Math.max(0, parseAmount(params.baseTransfer)), maxToBase);
+          baseDelta = X;
+          sharedAccountDelta = X;
+          var excess = round2(net - X);
+
+          if (excess > 0) {
+            if (round2(baseCollected + X) >= BASE_TARGET) {
+              // База 70 000 ₽ закрыта: по 15 000 ₽ на личные счета, остаток в Общую копилку
+              var used = getMonthSalaryPersonalUsed(ym);
+              var hNeed = Math.max(0, round2(SALARY_PERSONAL_ALLOWANCE - used.husband));
+              var wNeed = Math.max(0, round2(SALARY_PERSONAL_ALLOWANCE - used.wife));
+              var totalNeed = round2(hNeed + wNeed);
+              if (totalNeed > 0) {
+                if (excess >= totalNeed) {
+                  husbandPersonalDelta = hNeed;
+                  wifePersonalDelta = wNeed;
+                } else {
+                  var ratioH = hNeed / totalNeed;
+                  husbandPersonalDelta = round2(excess * ratioH);
+                  wifePersonalDelta = round2(excess - husbandPersonalDelta);
+                }
+              }
+              piggyDelta = round2(excess - husbandPersonalDelta - wifePersonalDelta);
+              note = `База закрыта: до 15 000 ₽ на личные счета партнёров, остаток в общую копилку.`;
+            } else {
+              // Частичный взнос в базу
+              if (profile === 'husband') husbandPersonalDelta = excess;
+              else wifePersonalDelta = excess;
+              note = `Переведена выбранная часть в базу, остаток остаётся на личном счёте.`;
+            }
+          } else {
+            note = `Вся сумма направлена на пополнение базы месяца.`;
+          }
+        } else {
+          // Премия, Подработка, Репетиторство, Отпускные (Доп. выплата):
+          // СТРОГО 50% в Общую копилку / 50% на Личный счёт автора (0 ₽ в базу и на общий счёт)
+          piggyDelta = round2(net * 0.5);
+          var personalShare = round2(net - piggyDelta);
+          if (profile === 'husband') husbandPersonalDelta = personalShare;
+          else wifePersonalDelta = personalShare;
+          note = `50% в общую копилку и 50% на личный счёт (в базу 0 ₽).`;
+        }
+      } else {
+        // СТРАТЕГИЯ 2 («Только репетиторство у жены»)
+        if (profile === 'husband') {
+          if (isSalaryLike) {
+            var maxBase2 = Math.min(net, remainingBase);
+            var X2 = Math.min(Math.max(0, parseAmount(params.baseTransfer)), maxBase2);
+            baseDelta = X2;
+            sharedAccountDelta = X2;
+            var excess2 = round2(net - X2);
+            if (excess2 > 0) {
+              if (round2(baseCollected + X2) >= BASE_TARGET) {
+                piggyDelta = round2(excess2 * 0.5);
+                husbandPersonalDelta = round2(excess2 - piggyDelta);
+                note = `База закрыта: остаток сверх базы 50% в копилку / 50% на личный счёт.`;
+              } else {
+                husbandPersonalDelta = excess2;
+                note = `Часть в базу, остаток остаётся на личном счёте.`;
+              }
+            } else {
+              note = `Вся сумма направлена в базу 70 000 ₽.`;
+            }
+          } else {
+            // Премия, Подработка, Репетиторство, Отпускные (Доп. выплата):
+            // СТРОГО 50% в Общую копилку / 50% на Личный счёт Мужа (0 ₽ в базу)
+            piggyDelta = round2(net * 0.5);
+            husbandPersonalDelta = round2(net - piggyDelta);
+            note = `50% в общую копилку и 50% на личный счёт (в базу 0 ₽).`;
+          }
+        } else {
+          // Профиль «Жена» в Стратегии 2: только Репетиторство и Подработка
+          // После налога (0% / 4%) СТРОГО 50% на Общий счёт (в базу 70 000 ₽) / 50% на Личный счёт Жены (в копилку 0 ₽)
+          baseDelta = round2(net * 0.5);
+          sharedAccountDelta = baseDelta;
+          wifePersonalDelta = round2(net - baseDelta);
+          piggyDelta = 0;
+          note = `50% на общий счёт (в базу 70 000 ₽) и 50% на личный счёт (в копилку 0 ₽).`;
+        }
+      }
+
+      return {
+        gross: S,
+        taxRate: taxRate,
+        taxDelta: taxAmount,
+        net: net,
+        baseDelta: baseDelta,
+        sharedAccountDelta: sharedAccountDelta,
+        piggyDelta: piggyDelta,
+        husbandPersonalDelta: husbandPersonalDelta,
+        wifePersonalDelta: wifePersonalDelta,
+        remainingBaseBefore: remainingBase,
+        note: note
+      };
+    }
+
+    // Строгий расчёт списания траты (Раздел 3 требований)
+    function calculateExpenseAllocation(params) {
+      var S = parseAmount(params.amount);
+      var catId = params.categoryId;
+      var account = params.account; // 'shared' | 'personal' | 'piggy'
+      var profile = appState.profile;
+
+      var baseDelta = 0;
+      var sharedAccountDelta = 0;
+      var piggyDelta = 0;
+      var husbandPersonalDelta = 0;
+      var wifePersonalDelta = 0;
+      var note = '';
+
+      if (catId === 'food' || catId === 'health' || catId === 'utilities') {
+        if (account === 'shared') {
+          sharedAccountDelta = round2(-S);
+          note = `Списание напрямую с общего счёта.`;
+        } else {
+          // Единый авто-взаимозачёт
+          baseDelta = S;
+          sharedAccountDelta = 0; // +S и -S по общему счёту
+          if (profile === 'husband') husbandPersonalDelta = round2(-S);
+          else wifePersonalDelta = round2(-S);
+          note = `Единый авто-взаимозачёт: база +${formatRub(S)}, общий счёт +${formatRub(S)} / −${formatRub(S)}, списание с личного счёта.`;
+        }
+      } else if (catId === 'leisure' || catId === 'other_shared') {
+        // Запрещён общий счёт: только 'personal' (без авто-взаимозачёта!) или 'piggy'
+        if (account === 'piggy') {
+          piggyDelta = round2(-S);
+          note = `Списание из общей копилки (согласовано обеими сторонами).`;
+        } else {
+          if (profile === 'husband') husbandPersonalDelta = round2(-S);
+          else wifePersonalDelta = round2(-S);
+          note = `Списание с личного счёта без авто-взаимозачёта с базой 70 000 ₽.`;
+        }
+      } else if (catId === 'from_piggy') {
+        piggyDelta = round2(-S);
+        note = `Целевая трата из общей копилки (согласовано обеими сторонами).`;
+      }
+
+      return {
+        amount: S,
+        baseDelta: baseDelta,
+        sharedAccountDelta: sharedAccountDelta,
+        piggyDelta: piggyDelta,
+        husbandPersonalDelta: husbandPersonalDelta,
+        wifePersonalDelta: wifePersonalDelta,
+        note: note
+      };
+    }
+
+    // =========================================================================
+    // НАВИГАЦИЯ, МЕНЮ, ПЕРЕКЛЮЧАТЕЛИ
+    // =========================================================================
+
+    function openDrawer() {
+      uiState.drawerOpen = true;
+      var d = document.getElementById('drawer');
+      var b = document.getElementById('drawer-backdrop');
+      if (d) d.setAttribute('data-open', 'true');
+      if (b) b.setAttribute('data-open', 'true');
+    }
+
+    function closeDrawer() {
+      uiState.drawerOpen = false;
+      var d = document.getElementById('drawer');
+      var b = document.getElementById('drawer-backdrop');
+      if (d) d.setAttribute('data-open', 'false');
+      if (b) b.setAttribute('data-open', 'false');
+    }
+
+    function navigateTo(page) {
+      uiState.page = page;
+      if (page !== 'operations') uiState.wizard = null;
+      closeDrawer();
+      renderAll();
+    }
+
+    function switchProfile(profile) {
+      if (profile !== 'husband' && profile !== 'wife') return;
+      appState.profile = profile;
+      if (uiState.wizard && uiState.wizard.kind === 'income') {
+        // Если смена профиля делает источник недоступным (Жена в Стратегии 2), сбросить мастер на Шаг 1
+        if (appState.strategy === 2 && profile === 'wife' &&
+            uiState.wizard.sourceId !== 'tutoring' && uiState.wizard.sourceId !== 'sidejob') {
+          uiState.wizard = { kind: 'income', step: 1 };
+        }
+      }
+      persistState();
+      renderAll();
+      if (appState.apiUrl) {
+        fetchFromAppsScript();
+      }
+    }
+
+    function requestStrategyChange(targetStrategy) {
+      if (targetStrategy === appState.strategy) return;
+      uiState.pendingStrategy = targetStrategy;
+      var modal = document.getElementById('strategy-modal');
+      var body = document.getElementById('strategy-modal-body');
+      if (body) {
+        if (targetStrategy === 2) {
+          body.innerHTML = `
+            <p style="margin:0;">Переход на <strong>Стратегию 2: Только репетиторство у жены</strong> изменит правила для новых поступлений:</p>
+            <ul style="margin:0; padding-left:18px; display:flex; flex-direction:column; gap:4px;">
+              <li>У профиля «Жена» останутся только источники «Репетиторство» и «Подработка» (50% в базу 70 000 ₽ / 50% на личный счёт).</li>
+              <li>У профиля «Муж» остаток зарплаты сверх базы делится 50/50 между копилкой и личным счётом.</li>
+            </ul>
+            <p style="margin:0;">Уже сохранённые операции прошлых дат не изменятся.</p>
+          `;
+        } else {
+          body.innerHTML = `
+            <p style="margin:0;">Переход на <strong>Стратегию 1: Равный доход</strong> вернёт стандартную модель для новых поступлений:</p>
+            <ul style="margin:0; padding-left:18px; display:flex; flex-direction:column; gap:4px;">
+              <li>Оба партнёра видят все 5 источников дохода (включая Зарплату, Премию и Отпускные).</li>
+              <li>Только «Зарплата» (и «Отпускные» как замена зарплаты) пополняет базу 70 000 ₽; сверх базы — до 15 000 ₽ на личные счета, остаток в копилку.</li>
+              <li>«Подработка», «Премия» и «Репетиторство» идут 50% в копилку / 50% на личный счёт.</li>
+            </ul>
+            <p style="margin:0;">Уже сохранённые операции не изменятся.</p>
+          `;
+        }
+      }
+      if (modal) modal.setAttribute('data-open', 'true');
+    }
+
+    function cancelStrategyChange() {
+      uiState.pendingStrategy = null;
+      var modal = document.getElementById('strategy-modal');
+      if (modal) modal.setAttribute('data-open', 'false');
+    }
+
+    function confirmStrategyChange() {
+      var target = uiState.pendingStrategy;
+      uiState.pendingStrategy = null;
+      var modal = document.getElementById('strategy-modal');
+      if (modal) modal.setAttribute('data-open', 'false');
+      if (target !== 1 && target !== 2) return;
+
+      appState.strategy = target;
+      if (uiState.wizard && uiState.wizard.kind === 'income') {
+        uiState.wizard = { kind: 'income', step: 1 };
+      }
+      persistState();
+      renderAll();
+      showToast(target === 1 ? `Включена Стратегия 1` : `Включена Стратегия 2`);
+      if (appState.apiUrl) {
+        postToAppsScript({
+          action: 'set_strategy',
+          profile: appState.profile,
+          strategy: target
+        });
+      }
+    }
+
+    function setVisualStyle(style) {
+      if (style !== 'warm' && style !== 'fintech') return;
+      appState.style = style;
+      applyThemeAndStyle();
+      persistState();
+      renderDrawerControls();
+    }
+
+    function setThemeMode(mode) {
+      if (mode !== 'auto' && mode !== 'light' && mode !== 'dark') return;
+      appState.themeMode = mode;
+      applyThemeAndStyle();
+      persistState();
+      renderDrawerControls();
+    }
+
+    function onApiUrlInput(val) {
+      appState.apiUrl = (val || '').trim();
+      persistState();
+    }
+
+    function triggerManualSync() {
+      var inp = document.getElementById('input-api-url');
+      if (inp) appState.apiUrl = inp.value.trim();
+      persistState();
+      if (!appState.apiUrl) {
+        uiState.syncStatus = 'local';
+        uiState.syncText = 'Локально';
+        renderSyncIndicators();
+        showToast(`Укажите URL веб-приложения Apps Script`);
+        return;
+      }
+      fetchFromAppsScript();
+    }
+
+    function showToast(msg) {
+      var el = document.getElementById('toast');
+      if (!el) return;
+      el.textContent = msg;
+      el.setAttribute('data-visible', 'true');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () {
+        el.setAttribute('data-visible', 'false');
+      }, 2600);
+    }
+
+    function exportBudgetCsv() {
+      var rows = [
+        ['Дата', 'Автор', 'Стратегия', 'Тип', 'Категория/Источник', 'Счёт', 'Сумма', 'В базу', 'Общий счёт', 'Копилка', 'Личный счёт', 'Налог']
+      ];
+      for (var i = 0; i < appState.sharedOperations.length; i++) {
+        var op = appState.sharedOperations[i];
+        var personalDelta = op.profile === 'husband' ? op.husbandPersonalDelta : op.wifePersonalDelta;
+        rows.push([
+          op.date,
+          op.profile === 'husband' ? 'Муж' : 'Жена',
+          'Стратегия ' + op.strategy,
+          op.kind === 'income' ? 'Поступление' : 'Трата',
+          op.label || op.sourceId || op.categoryId,
+          op.accountLabel || '',
+          op.amount,
+          op.baseDelta || 0,
+          op.sharedAccountDelta || 0,
+          op.piggyDelta || 0,
+          personalDelta || 0,
+          op.taxDelta || 0
+        ]);
+      }
+      var csv = '\uFEFF' + rows.map(function (r) {
+        return r.map(function (cell) {
+          return '"' + String(cell).replace(/"/g, '""') + '"';
+        }).join(';');
+      }).join('\n');
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === 'function') {
+        window.notebookAppApi.triggerFileDownload({
+          content: csv,
+          contentType: 'text/csv',
+          encoding: 'UTF-8',
+          filename: 'family_budget_' + getTodayDate() + '.csv'
+        });
+      } else {
+        var blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'family_budget_' + getTodayDate() + '.csv';
+        a.click();
+      }
+      showToast(`CSV-файл подготовлен`);
+    }
+
+    function resetLocalCache(btn) {
+      if (btn && btn.dataset.armed !== 'true') {
+        btn.dataset.armed = 'true';
+        btn.textContent = `Нажмите ещё раз`;
+        setTimeout(function () {
+          if (btn) {
+            btn.dataset.armed = 'false';
+            btn.textContent = `Сбросить кэш`;
+          }
+        }, 3500);
+        return;
+      }
+      if (btn) {
+        btn.dataset.armed = 'false';
+        btn.textContent = `Сбросить кэш`;
+      }
+      appState.sharedOperations = [];
+      appState.personalExpensesByProfile = { husband: [], wife: [] };
+      appState.serverPersonalBalances = null;
+      appState.lastSyncAt = null;
+      persistState();
+      renderAll();
+      showToast(`Локальный кэш очищен`);
+    }
+
+    // =========================================================================
+    // МАСТЕР ВВОДА ОПЕРАЦИЙ (ШАГИ 1 -> 2 -> 3)
+    // =========================================================================
+
+    function startWizard(kind) {
+      uiState.page = 'operations';
+      uiState.wizard = {
+        kind: kind, // 'income' | 'expense'
+        step: 1,
+        sourceId: '',
+        categoryId: '',
+        vacationMode: 'replace',
+        taxRate: appState.profile === 'wife' ? 4 : 0,
+        account: 'shared',
+        agreedBoth: false,
+        amount: '',
+        date: getTodayDate(),
+        baseTransfer: '',
+        basePreset: 'all' // 'all' | 'half' | 'custom'
+      };
+      renderAll();
+    }
+
+    function cancelWizard() {
+      uiState.wizard = null;
+      renderAll();
+    }
+
+    function wizardBack() {
+      if (!uiState.wizard) return;
+      if (uiState.wizard.step <= 1) {
+        uiState.wizard = null;
+      } else {
+        uiState.wizard.step -= 1;
+      }
+      renderAll();
+    }
+
+    // Мгновенный автоматический переход на Шаг 2 при нажатии на категорию / источник
+    function selectWizardIncomeSource(sourceId) {
+      if (!uiState.wizard) return;
+      var w = uiState.wizard;
+      w.sourceId = sourceId;
+      w.vacationMode = 'replace';
+      w.taxRate = (sourceId === 'sidejob' || sourceId === 'tutoring')
+        ? (appState.profile === 'wife' ? 4 : 0)
+        : 0;
+      w.step = 2;
+      syncWizardDefaultBaseTransfer();
+      renderAll();
+    }
+
+    function selectWizardExpenseCategory(catId) {
+      if (!uiState.wizard) return;
+      var w = uiState.wizard;
+      w.categoryId = catId;
+      w.agreedBoth = false;
+      if (catId === 'food' || catId === 'health' || catId === 'utilities') {
+        w.account = 'shared';
+      } else if (catId === 'leisure' || catId === 'other_shared') {
+        w.account = 'personal';
+      } else {
+        w.account = 'piggy';
+      }
+      w.step = 2;
+      renderAll();
+    }
+
+    function setWizardTaxRate(rate) {
+      if (!uiState.wizard) return;
+      uiState.wizard.taxRate = rate;
+      renderMain();
+    }
+
+    function setWizardVacationMode(mode) {
+      if (!uiState.wizard) return;
+      uiState.wizard.vacationMode = mode;
+      syncWizardDefaultBaseTransfer();
+      renderMain();
+    }
+
+    function setWizardExpenseAccount(acc) {
+      if (!uiState.wizard) return;
+      uiState.wizard.account = acc;
+      uiState.wizard.agreedBoth = false;
+      renderMain();
+    }
+
+    function toggleWizardAgreed(checked) {
+      if (!uiState.wizard) return;
+      uiState.wizard.agreedBoth = !!checked;
+      var btn = document.querySelector('[data-role="btn-wizard-to-step3"]');
+      if (btn) btn.disabled = !canProceedFromStep2();
+    }
+
+    function getWizardRemainingBase() {
+      var w = uiState.wizard;
+      var ym = (w && w.date ? w.date : getTodayDate()).slice(0, 7);
+      return round2(Math.max(0, BASE_TARGET - getMonthBaseCollected(ym)));
+    }
+
+    function getWizardMaxBaseTransfer() {
+      var w = uiState.wizard;
+      if (!w) return 0;
+      var S = parseAmount(w.amount);
+      var rem = getWizardRemainingBase();
+      return round2(Math.min(S, rem));
+    }
+
+    function syncWizardDefaultBaseTransfer() {
+      var w = uiState.wizard;
+      if (!w) return;
+      var maxB = getWizardMaxBaseTransfer();
+      if (w.basePreset === 'half') {
+        w.baseTransfer = String(Math.min(round2(parseAmount(w.amount) * 0.5), maxB));
+      } else if (w.basePreset === 'all') {
+        w.baseTransfer = String(maxB);
+      } else {
+        var cur = parseAmount(w.baseTransfer);
+        w.baseTransfer = String(Math.min(cur, maxB));
+      }
+    }
+
+    function onWizardDateChange(val) {
+      if (!uiState.wizard) return;
+      uiState.wizard.date = val || getTodayDate();
+      syncWizardDefaultBaseTransfer();
+      renderMain();
+    }
+
+    function onWizardAmountInput(val) {
+      if (!uiState.wizard) return;
+      uiState.wizard.amount = val;
+      syncWizardDefaultBaseTransfer();
+      var slider = document.querySelector('[data-role="slider-base-transfer"]');
+      var numInput = document.querySelector('[data-role="input-base-transfer"]');
+      var maxB = getWizardMaxBaseTransfer();
+      if (slider) {
+        slider.max = String(maxB);
+        slider.value = String(parseAmount(uiState.wizard.baseTransfer));
+      }
+      if (numInput) {
+        numInput.max = String(maxB);
+        numInput.value = uiState.wizard.baseTransfer;
+      }
+      var btn = document.querySelector('[data-role="btn-wizard-to-step3"]');
+      if (btn) btn.disabled = !canProceedFromStep2();
+      updateWizardHintOnly();
+    }
+
+    // Выделенные обработчики в обе стороны для слайдера и числового поля (без snap-back!)
+    function onBaseSliderInput(val) {
+      if (!uiState.wizard) return;
+      uiState.wizard.basePreset = 'custom';
+      uiState.wizard.baseTransfer = String(round2(val));
+      var numEl = document.querySelector('[data-role="input-base-transfer"]');
+      if (numEl) numEl.value = uiState.wizard.baseTransfer;
+      updateWizardHintOnly();
+      updatePresetButtonsUi();
+    }
+
+    function onBaseNumberInput(val) {
+      if (!uiState.wizard) return;
+      uiState.wizard.basePreset = 'custom';
+      var maxB = getWizardMaxBaseTransfer();
+      var parsed = Math.min(parseAmount(val), maxB);
+      uiState.wizard.baseTransfer = val === '' ? '' : String(parsed);
+      var sliderEl = document.querySelector('[data-role="slider-base-transfer"]');
+      if (sliderEl) sliderEl.value = String(parsed);
+      updateWizardHintOnly();
+      updatePresetButtonsUi();
+    }
+
+    function applyBasePreset(preset) {
+      if (!uiState.wizard) return;
+      uiState.wizard.basePreset = preset;
+      syncWizardDefaultBaseTransfer();
+      renderMain();
+    }
+
+    function updatePresetButtonsUi() {
+      var presets = ['all', 'half', 'custom'];
+      for (var i = 0; i < presets.length; i++) {
+        var b = document.getElementById('preset-base-' + presets[i]);
+        if (b && uiState.wizard) {
+          b.setAttribute('data-selected', uiState.wizard.basePreset === presets[i] ? 'true' : 'false');
+          b.style.borderColor = uiState.wizard.basePreset === presets[i] ? 'var(--primary)' : '';
+        }
+      }
+    }
+
+    function updateWizardHintOnly() {
+      var hint = document.querySelector('[data-role="wizard-live-hint"]');
+      if (!hint || !uiState.wizard) return;
+      var w = uiState.wizard;
+      var S = parseAmount(w.amount);
+      if (S <= 0) {
+        hint.textContent = `Введите сумму с точностью до копеек (например, 12500.50).`;
+        return;
+      }
+      if (w.kind === 'income') {
+        var calc = calculateIncomeAllocation(w);
+        hint.textContent = calc.note;
+      } else {
+        var expCalc = calculateExpenseAllocation(w);
+        hint.textContent = expCalc.note;
+      }
+    }
+
+    function canProceedFromStep2() {
+      var w = uiState.wizard;
+      if (!w) return false;
+      var S = parseAmount(w.amount);
+      if (S <= 0 || !w.date) return false;
+      if (w.kind === 'expense') {
+        var needsAgreement = (w.categoryId === 'from_piggy') ||
+          ((w.categoryId === 'leisure' || w.categoryId === 'other_shared') && w.account === 'piggy');
+        if (needsAgreement && !w.agreedBoth) return false;
+      }
+      return true;
+    }
+
+    function goToWizardStep3() {
+      if (!canProceedFromStep2()) return;
+      uiState.wizard.step = 3;
+      renderMain();
+    }
+
+    function saveWizardOperation() {
+      var w = uiState.wizard;
+      if (!w || !canProceedFromStep2()) return;
+
+      var id = 'op_' + Date.now() + '_' + Math.random().toString(36).slice(2, 7);
+      var op = null;
+
+      if (w.kind === 'income') {
+        var srcObj = INCOME_SOURCES.find(function (x) { return x.id === w.sourceId; });
+        var calc = calculateIncomeAllocation(w);
+        var label = srcObj ? srcObj.title : w.sourceId;
+        if (w.sourceId === 'vacation') {
+          label += w.vacationMode === 'replace' ? ' (замена зарплаты)' : ' (доп. выплата)';
+        }
+        op = {
+          id: id,
+          date: w.date,
+          profile: appState.profile,
+          strategy: appState.strategy,
+          kind: 'income',
+          sourceId: w.sourceId,
+          vacationMode: w.sourceId === 'vacation' ? w.vacationMode : null,
+          label: label,
+          accountLabel: w.taxRate > 0 ? ('Налог −' + w.taxRate + '%') : 'На руки',
+          amount: calc.gross,
+          netAmount: calc.net,
+          taxRate: calc.taxRate,
+          taxDelta: calc.taxDelta,
+          baseDelta: calc.baseDelta,
+          sharedAccountDelta: calc.sharedAccountDelta,
+          piggyDelta: calc.piggyDelta,
+          husbandPersonalDelta: calc.husbandPersonalDelta,
+          wifePersonalDelta: calc.wifePersonalDelta,
+          note: calc.note,
+          createdAt: new Date().toISOString()
+        };
+      } else {
+        var catObj = EXPENSE_CATEGORIES.find(function (x) { return x.id === w.categoryId; });
+        var eCalc = calculateExpenseAllocation(w);
+        var accName = w.account === 'shared'
+          ? 'Общий счёт'
+          : (w.account === 'piggy' ? 'Общая копилка' : ((w.categoryId === 'food' || w.categoryId === 'health' || w.categoryId === 'utilities') ? 'Личная карта (взаимозачёт)' : 'Личный счёт'));
+        op = {
+          id: id,
+          date: w.date,
+          profile: appState.profile,
+          strategy: appState.strategy,
+          kind: 'expense',
+          categoryId: w.categoryId,
+          account: w.account,
+          label: catObj ? catObj.title : w.categoryId,
+          accountLabel: accName,
+          amount: eCalc.amount,
+          taxDelta: 0,
+          baseDelta: eCalc.baseDelta,
+          sharedAccountDelta: eCalc.sharedAccountDelta,
+          piggyDelta: eCalc.piggyDelta,
+          husbandPersonalDelta: eCalc.husbandPersonalDelta,
+          wifePersonalDelta: eCalc.wifePersonalDelta,
+          note: eCalc.note,
+          createdAt: new Date().toISOString()
+        };
+      }
+
+      appState.sharedOperations.unshift(op);
+      uiState.wizard = null;
+      persistState();
+      renderAll();
+      showToast(`Сохранено в бюджет`);
+
+      if (appState.apiUrl) {
+        postToAppsScript({
+          action: 'add_shared',
+          profile: appState.profile,
+          operation: op
+        });
+      }
+    }
+
+    // =========================================================================
+    // ЛИЧНЫЕ РАСХОДЫ (ПРИВАТНЫЙ ТРЕКЕР)
+    // =========================================================================
+
+    function openPersonalSection() {
+      uiState.page = 'personal';
+      uiState.wizard = null;
+      uiState.personalForm.date = uiState.personalForm.date || getTodayDate();
+      renderAll();
+    }
+
+    function setPersonalTab(tab) {
+      uiState.personalTab = tab;
+      renderMain();
+    }
+
+    function setPersonalPeriod(period) {
+      uiState.personalPeriod = period;
+      renderMain();
+    }
+
+    function setPersonalMonth(ym) {
+      uiState.personalMonth = ym;
+      renderMain();
+    }
+
+    function setPersonalYear(y) {
+      uiState.personalYear = y;
+      renderMain();
+    }
+
+    function openPersonalMonthFromYear(ym) {
+      uiState.personalMonth = ym;
+      uiState.personalPeriod = 'month';
+      renderMain();
+    }
+
+    function selectPersonalCategory(catId) {
+      uiState.personalForm.category = catId;
+      renderMain();
+    }
+
+    function onPersonalAmountInput(val) {
+      uiState.personalForm.amount = val;
+      var btn = document.querySelector('[data-role="btn-save-personal"]');
+      if (btn) btn.disabled = parseAmount(val) <= 0;
+    }
+
+    function onPersonalDateChange(val) {
+      uiState.personalForm.date = val || getTodayDate();
+    }
+
+    function onPersonalNoteInput(val) {
+      uiState.personalForm.note = val;
+    }
+
+    function savePersonalExpense() {
+      var amt = parseAmount(uiState.personalForm.amount);
+      if (amt <= 0) return;
+      var catObj = PERSONAL_CATEGORIES.find(function (c) { return c.id === uiState.personalForm.category; });
+      var expense = {
+        id: 'pe_' + Date.now() + '_' + Math.random().toString(36).slice(2, 7),
+        profile: appState.profile,
+        date: uiState.personalForm.date || getTodayDate(),
+        categoryId: uiState.personalForm.category,
+        categoryTitle: catObj ? catObj.title : 'Еда',
+        amount: amt,
+        note: (uiState.personalForm.note || '').trim(),
+        createdAt: new Date().toISOString()
+      };
+      if (!Array.isArray(appState.personalExpensesByProfile[appState.profile])) {
+        appState.personalExpensesByProfile[appState.profile] = [];
+      }
+      appState.personalExpensesByProfile[appState.profile].unshift(expense);
+      uiState.personalForm.amount = '';
+      uiState.personalForm.note = '';
+      persistState();
+      renderMain();
+      showToast(`Личная покупка записана`);
+
+      if (appState.apiUrl) {
+        postToAppsScript({
+          action: 'add_personal',
+          profile: appState.profile,
+          expense: expense
+        });
+      }
+    }
+
+    // =========================================================================
+    // ОБЩАЯ АНАЛИТИКА И ИСТОРИЯ ОПЕРАЦИЙ
+    // =========================================================================
+
+    function setAnalyticsAuthor(author) {
+      uiState.analyticsAuthor = author;
+      renderMain();
+    }
+
+    function setAnalyticsPeriod(period) {
+      uiState.analyticsPeriod = period;
+      renderMain();
+    }
+
+    function setAnalyticsMonth(ym) {
+      uiState.analyticsMonth = ym;
+      renderMain();
+    }
+
+    function setAnalyticsYear(y) {
+      uiState.analyticsYear = y;
+      renderMain();
+    }
+
+    function openAnalyticsMonthFromYear(ym) {
+      uiState.analyticsMonth = ym;
+      uiState.analyticsPeriod = 'month';
+      renderMain();
+    }
+
+    function setHistoryFilterMonth(val) {
+      uiState.historyFilterMonth = val;
+      renderMain();
+    }
+
+    function setHistoryFilterAuthor(val) {
+      uiState.historyFilterAuthor = val;
+      renderMain();
+    }
+
+    // =========================================================================
+    // РЕНДЕРИНГ ВСЕХ ЭКРАНОВ
+    // =========================================================================
+
+    function renderAll() {
+      renderHeader();
+      renderSyncIndicators();
+      renderDrawerControls();
+      renderMain();
+    }
+
+    function renderHeader() {
+      var profEl = document.getElementById('header-profile-label');
+      if (profEl) {
+        profEl.textContent = appState.profile === 'husband' ? 'Профиль: Муж' : 'Профиль: Жена';
+      }
+    }
+
+    function renderSyncIndicators() {
+      var pill = document.getElementById('header-sync-pill');
+      var pillText = document.getElementById('header-sync-text');
+      var drawerStatus = document.getElementById('drawer-sync-status');
+      if (pill) pill.setAttribute('data-state', uiState.syncStatus);
+      if (pillText) pillText.textContent = uiState.syncText;
+      if (drawerStatus) drawerStatus.textContent = uiState.syncText;
+    }
+
+    function renderDrawerControls() {
+      var cap = document.getElementById('drawer-strategy-caption');
+      if (cap) {
+        cap.textContent = appState.strategy === 1
+          ? 'Стратегия 1: Равный доход'
+          : 'Стратегия 2: Только репетиторство у жены';
+      }
+
+      var pages = ['operations', 'analytics', 'history'];
+      for (var i = 0; i < pages.length; i++) {
+        var navEl = document.getElementById('nav-' + pages[i]);
+        if (navEl) {
+          var activePage = uiState.page === 'personal' ? 'operations' : uiState.page;
+          navEl.setAttribute('data-active', activePage === pages[i] ? 'true' : 'false');
+        }
+      }
+
+      var hBtn = document.getElementById('prof-btn-husband');
+      var wBtn = document.getElementById('prof-btn-wife');
+      if (hBtn) hBtn.setAttribute('data-active', appState.profile === 'husband' ? 'true' : 'false');
+      if (wBtn) wBtn.setAttribute('data-active', appState.profile === 'wife' ? 'true' : 'false');
+
+      var s1 = document.getElementById('strat-btn-1');
+      var s2 = document.getElementById('strat-btn-2');
+      if (s1) s1.setAttribute('data-selected', appState.strategy === 1 ? 'true' : 'false');
+      if (s2) s2.setAttribute('data-selected', appState.strategy === 2 ? 'true' : 'false');
+
+      var stW = document.getElementById('style-btn-warm');
+      var stF = document.getElementById('style-btn-fintech');
+      if (stW) stW.setAttribute('data-active', appState.style === 'warm' ? 'true' : 'false');
+      if (stF) stF.setAttribute('data-active', appState.style === 'fintech' ? 'true' : 'false');
+
+      var thModes = ['auto', 'light', 'dark'];
+      for (var t = 0; t < thModes.length; t++) {
+        var tb = document.getElementById('theme-btn-' + thModes[t]);
+        if (tb) tb.setAttribute('data-active', appState.themeMode === thModes[t] ? 'true' : 'false');
+      }
+
+      var urlInp = document.getElementById('input-api-url');
+      if (urlInp && document.activeElement !== urlInp) {
+        urlInp.value = appState.apiUrl || '';
+      }
+    }
+
+    function renderMain() {
+      var container = document.getElementById('main-content');
+      if (!container) return;
+
+      if (uiState.page === 'operations') {
+        if (uiState.wizard) {
+          container.innerHTML = renderWizardHtml();
+        } else {
+          container.innerHTML = renderHomeHtml();
+        }
+      } else if (uiState.page === 'personal') {
+        container.innerHTML = renderPersonalHtml();
+      } else if (uiState.page === 'analytics') {
+        container.innerHTML = renderAnalyticsHtml();
+      } else if (uiState.page === 'history') {
+        container.innerHTML = renderHistoryHtml();
+      }
+    }
+
+    // Главный экран («Операции» — Старт): только статус базы, две равные кнопки + кнопка личных расходов
+    function renderHomeHtml() {
+      var curMonth = getCurrentMonth();
+      var snap = computeMonthSnapshot(curMonth);
+      var pct = Math.min(100, Math.round((snap.baseCollected / BASE_TARGET) * 100));
+      var baseClosed = snap.baseCollected >= BASE_TARGET;
+      var remBase = snap.baseRemaining;
+
+      var carryLine = snap.carriedShared !== 0
+        ? `Включая перенос ${formatRub(snap.carriedShared, true)} с прошлых месяцев`
+        : `Накопительный баланс с учётом переноса до копеек`;
+
+      return `
+        <section class="panel status-hero" aria-label="Статус базы текущего месяца">
+          <div>
+            <span class="label">Собрано в базу за ${escapeHtml(formatMonthLabel(curMonth))}</span>
+            <div class="status-row">
+              <div class="big-figure tabular">${escapeHtml(formatRub(snap.baseCollected))}</div>
+              <span class="label tabular">из ${escapeHtml(formatRub(BASE_TARGET))} (${pct}%)</span>
+            </div>
+          </div>
+
+          <div class="progress-track" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-fill" data-complete="${baseClosed ? 'true' : 'false'}" style="width: ${pct}%;"></div>
+          </div>
+
+          <div class="caption-sage">
+            ${baseClosed
+              ? `Месячная цель 70 000 ₽ выполнена`
+              : `Осталось собрать в базу: ${escapeHtml(formatRub(remBase))}`}
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="status-row">
+            <div>
+              <span class="label">Текущий остаток на общем счёте</span>
+              <div class="sub-figure tabular">${escapeHtml(formatRub(snap.currentShared, (Math.round(snap.currentShared * 100) % 100) !== 0))}</div>
+              <div class="label" style="margin-top:2px;">${escapeHtml(carryLine)}</div>
+            </div>
+            <span class="tag">${appState.strategy === 1 ? 'Стратегия 1' : 'Стратегия 2'}</span>
+          </div>
+        </section>
+
+        <section class="action-grid-2" aria-label="Основные операции">
+          <button type="button" class="btn btn-hero btn-hero-income" onclick="startWizard('income')">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+            </svg>
+            <span>Поступление средств</span>
+          </button>
+
+          <button type="button" class="btn btn-hero btn-hero-expense" onclick="startWizard('expense')">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+            </svg>
+            <span>Трата</span>
+          </button>
+        </section>
+
+        <button type="button" class="btn btn-secondary-accent btn-full btn-personal" onclick="openPersonalSection()">
+          <span>Личные расходы (траты и статистика)</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      `;
+    }
+
+    // Мастер ввода (3 полоски прогресса)
+    function renderWizardHtml() {
+      var w = uiState.wizard;
+      var stepTitle = w.kind === 'income' ? `Поступление средств` : `Трата`;
+      var bars = `
+        <div class="wizard-steps" aria-label="Шаг ${w.step} из 3">
+          <div class="wizard-bar" data-active="${w.step >= 1 ? 'true' : 'false'}"></div>
+          <div class="wizard-bar" data-active="${w.step >= 2 ? 'true' : 'false'}"></div>
+          <div class="wizard-bar" data-active="${w.step >= 3 ? 'true' : 'false'}"></div>
+        </div>
+      `;
+
+      var headerHtml = `
+        <div class="wizard-header">
+          <div class="wizard-top-row">
+            <button type="button" class="icon-btn" aria-label="Назад" onclick="wizardBack()">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <h1 class="headline" style="flex:1;"><strong>${escapeHtml(stepTitle)}</strong></h1>
+            <button type="button" class="btn" style="min-height:40px; padding:6px 12px;" onclick="cancelWizard()">Отмена</button>
+          </div>
+          ${bars}
+        </div>
+      `;
+
+      if (w.step === 1) {
+        if (w.kind === 'income') {
+          var allowedSources = INCOME_SOURCES.filter(function (s) {
+            if (appState.strategy === 2 && appState.profile === 'wife') {
+              return s.id === 'tutoring' || s.id === 'sidejob';
+            }
+            return true;
+          });
+          var sourceCards = allowedSources.map(function (s) {
+            var desc = s.desc;
+            if (appState.strategy === 2 && appState.profile === 'wife') {
+              desc = `Налог 0% или 4%, далее 50% на общий счёт (в базу) / 50% на личный счёт`;
+            } else if (s.id === 'tutoring') {
+              desc = `Налог 0% или 4%, далее 50% в копилку / 50% на личный счёт`;
+            }
+            return `
+              <button type="button" class="choice-card" onclick="selectWizardIncomeSource('${s.id}')">
+                <div>
+                  <span class="choice-title">${escapeHtml(s.title)}</span>
+                  <span class="choice-desc">${escapeHtml(desc)}</span>
+                </div>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </button>
+            `;
+          }).join('');
+          return `
+            ${headerHtml}
+            <section class="panel stack-sm">
+              <span class="label">Шаг 1 из 3 · Выберите источник дохода</span>
+              <div class="choice-list">${sourceCards}</div>
+            </section>
+          `;
+        } else {
+          var catCards = EXPENSE_CATEGORIES.map(function (c) {
+            return `
+              <button type="button" class="choice-card" onclick="selectWizardExpenseCategory('${c.id}')">
+                <div>
+                  <span class="choice-title">${escapeHtml(c.title)}</span>
+                  <span class="choice-desc">${escapeHtml(c.desc)}</span>
+                </div>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </button>
+            `;
+          }).join('');
+          return `
+            ${headerHtml}
+            <section class="panel stack-sm">
+              <span class="label">Шаг 1 из 3 · Выберите категорию общей траты</span>
+              <div class="choice-list">${catCards}</div>
+            </section>
+          `;
+        }
+      }
+
+      if (w.step === 2) {
+        return headerHtml + renderWizardStep2Html();
+      }
+
+      return headerHtml + renderWizardStep3Html();
+    }
+
+    function renderWizardStep2Html() {
+      var w = uiState.wizard;
+      if (w.kind === 'income') {
+        var srcObj = INCOME_SOURCES.find(function (x) { return x.id === w.sourceId; });
+        var srcTitle = srcObj ? srcObj.title : '';
+        var isSalaryLike = (w.sourceId === 'salary') || (w.sourceId === 'vacation' && w.vacationMode === 'replace');
+        var showTax = (w.sourceId === 'sidejob' || w.sourceId === 'tutoring');
+        var remBase = getWizardRemainingBase();
+        var maxBase = getWizardMaxBaseTransfer();
+        var curBase = Math.min(parseAmount(w.baseTransfer), maxBase);
+
+        var vacationHtml = '';
+        if (w.sourceId === 'vacation') {
+          vacationHtml = `
+            <div class="field-group">
+              <span class="label">Характер выплаты</span>
+              <div class="segmented">
+                <button type="button" class="seg-btn" data-active="${w.vacationMode === 'replace' ? 'true' : 'false'}" onclick="setWizardVacationMode('replace')">Замена зарплаты</button>
+                <button type="button" class="seg-btn" data-active="${w.vacationMode === 'extra' ? 'true' : 'false'}" onclick="setWizardVacationMode('extra')">Дополнительная выплата</button>
+              </div>
+            </div>
+          `;
+        }
+
+        var taxHtml = '';
+        if (showTax) {
+          taxHtml = `
+            <div class="field-group">
+              <span class="label">Налоговая ставка (самозанятость / очистка)</span>
+              <div class="segmented">
+                <button type="button" class="seg-btn" data-active="${w.taxRate === 0 ? 'true' : 'false'}" onclick="setWizardTaxRate(0)">0% (без вычета)</button>
+                <button type="button" class="seg-btn" data-active="${w.taxRate === 4 ? 'true' : 'false'}" onclick="setWizardTaxRate(4)">−4% (отложить налог)</button>
+              </div>
+            </div>
+          `;
+        }
+
+        var sliderHtml = '';
+        if (isSalaryLike) {
+          sliderHtml = `
+            <div class="panel-tinted stack-sm">
+              <div class="row-between">
+                <span class="label" style="color: var(--on-surface);">Перевести в базу месяца прямо сейчас</span>
+                <span class="label tabular">Не покрыто: ${escapeHtml(formatRub(remBase))}</span>
+              </div>
+              <div class="action-grid-2" style="grid-template-columns: repeat(3, minmax(0, 1fr));">
+                <button type="button" class="btn" id="preset-base-all" style="min-height:40px; padding:6px 8px; font-size:0.8125rem; ${w.basePreset === 'all' ? 'border-color: var(--primary); background: var(--primary-container);' : ''}" onclick="applyBasePreset('all')">Всё доступное</button>
+                <button type="button" class="btn" id="preset-base-half" style="min-height:40px; padding:6px 8px; font-size:0.8125rem; ${w.basePreset === 'half' ? 'border-color: var(--primary); background: var(--primary-container);' : ''}" onclick="applyBasePreset('half')">Половину (50%)</button>
+                <button type="button" class="btn" id="preset-base-custom" style="min-height:40px; padding:6px 8px; font-size:0.8125rem; ${w.basePreset === 'custom' ? 'border-color: var(--primary); background: var(--primary-container);' : ''}" onclick="applyBasePreset('custom')">Своя сумма</button>
+              </div>
+              <input type="range" data-role="slider-base-transfer" class="range-slider" min="0" max="${maxBase}" step="0.01" value="${curBase}" oninput="onBaseSliderInput(this.value)">
+              <div class="field-group">
+                <label class="label" for="input-base-transfer">Сумма перевода на общий счёт (в базу, ₽)</label>
+                <input type="number" id="input-base-transfer" data-role="input-base-transfer" class="input tabular" min="0" max="${maxBase}" step="0.01" inputmode="decimal" value="${escapeHtml(w.baseTransfer)}" oninput="onBaseNumberInput(this.value)">
+              </div>
+            </div>
+          `;
+        }
+
+        return `
+          <section class="panel stack-md">
+            <div>
+              <span class="label">Шаг 2 из 3 · ${escapeHtml(srcTitle)}</span>
+              <h2 class="section-title" style="margin-top:4px;">Параметры и сумма поступления</h2>
+            </div>
+
+            ${vacationHtml}
+            ${taxHtml}
+
+            <div class="action-grid-2">
+              <div class="field-group">
+                <label class="label" for="input-wizard-amount">Сумма поступления, ₽</label>
+                <input type="number" id="input-wizard-amount" class="input input-amount" min="0" step="0.01" inputmode="decimal" placeholder="0.00" value="${escapeHtml(w.amount)}" oninput="onWizardAmountInput(this.value)">
+              </div>
+              <div class="field-group">
+                <label class="label" for="input-wizard-date">Дата операции</label>
+                <input type="date" id="input-wizard-date" class="input" value="${escapeHtml(w.date)}" onchange="onWizardDateChange(this.value)">
+              </div>
+            </div>
+
+            ${sliderHtml}
+
+            <div class="callout callout-sage" data-role="wizard-live-hint">
+              ${parseAmount(w.amount) > 0 ? escapeHtml(calculateIncomeAllocation(w).note) : `Введите сумму с точностью до копеек (например, 12500.50).`}
+            </div>
+
+            <button type="button" class="btn btn-primary btn-full" data-role="btn-wizard-to-step3" ${canProceedFromStep2() ? '' : 'disabled'} onclick="goToWizardStep3()">
+              Рассчитать распределение
+            </button>
+          </section>
+        `;
+      } else {
+        var catObj = EXPENSE_CATEGORIES.find(function (x) { return x.id === w.categoryId; });
+        var catTitle = catObj ? catObj.title : '';
+        var utilitiesHint = '';
+        if (w.categoryId === 'utilities') {
+          utilitiesHint = `
+            <div class="callout">
+              <strong>Что входит в «ЖКХ, интернет и прочее»:</strong> коммунальные услуги и дом, связь и семейные подписки, содержание и мелкий ремонт жилья, общие обязательные платежи, совместная логистика вдвоём.<br>
+              <strong>Важно:</strong> траты на личный проезд не являются общими и не требуют учёта.
+            </div>
+          `;
+        }
+
+        var accountHtml = '';
+        if (w.categoryId === 'food' || w.categoryId === 'health' || w.categoryId === 'utilities') {
+          accountHtml = `
+            <div class="field-group">
+              <span class="label">Счёт списания (базовая категория)</span>
+              <div class="choice-list">
+                <button type="button" class="choice-card" data-selected="${w.account === 'shared' ? 'true' : 'false'}" onclick="setWizardExpenseAccount('shared')">
+                  <div>
+                    <span class="choice-title">Общий счёт</span>
+                    <span class="choice-desc">Прямое списание с остатка общей карты</span>
+                  </div>
+                </button>
+                <button type="button" class="choice-card" data-selected="${w.account === 'personal' ? 'true' : 'false'}" onclick="setWizardExpenseAccount('personal')">
+                  <div>
+                    <span class="choice-title">Личная карта (авто-взаимозачёт)</span>
+                    <span class="choice-desc">База +сумма, общий счёт +сумма / −сумма, личный счёт −сумма</span>
+                  </div>
+                </button>
+              </div>
+            </div>
+          `;
+        } else if (w.categoryId === 'leisure' || w.categoryId === 'other_shared') {
+          // СТРОГО ЗАПРЕЩЁН «Общий счёт» — доступны только Личный счёт (без базы) и Общая копилка
+          accountHtml = `
+            <div class="field-group">
+              <span class="label">Счёт списания (оплата с общего счёта недоступна)</span>
+              <div class="choice-list">
+                <button type="button" class="choice-card" data-selected="${w.account === 'personal' ? 'true' : 'false'}" onclick="setWizardExpenseAccount('personal')">
+                  <div>
+                    <span class="choice-title">Личный счёт</span>
+                    <span class="choice-desc">Списывается с личного счёта без авто-взаимозачёта с базой 70 000 ₽</span>
+                  </div>
+                </button>
+                <button type="button" class="choice-card" data-selected="${w.account === 'piggy' ? 'true' : 'false'}" onclick="setWizardExpenseAccount('piggy')">
+                  <div>
+                    <span class="choice-title">Общая копилка</span>
+                    <span class="choice-desc">Требуется устное согласование обеими сторонами</span>
+                  </div>
+                </button>
+              </div>
+            </div>
+          `;
+        } else {
+          accountHtml = `
+            <div class="callout callout-warn">
+              Списание производится напрямую из <strong>Общей копилки</strong>. База 70 000 ₽ и общий счёт не изменяются.
+            </div>
+          `;
+        }
+
+        var needsAgreement = (w.categoryId === 'from_piggy') ||
+          ((w.categoryId === 'leisure' || w.categoryId === 'other_shared') && w.account === 'piggy');
+        var agreementHtml = '';
+        if (needsAgreement) {
+          agreementHtml = `
+            <label class="checkbox-row">
+              <input type="checkbox" ${w.agreedBoth ? 'checked' : ''} onchange="toggleWizardAgreed(this.checked)">
+              <span><strong>Согласовано обеими сторонами (устно)</strong><br><span class="label">Подтверждаю, что трата из общей копилки обсуждена вдвоём</span></span>
+            </label>
+          `;
+        }
+
+        return `
+          <section class="panel stack-md">
+            <div>
+              <span class="label">Шаг 2 из 3 · ${escapeHtml(catTitle)}</span>
+              <h2 class="section-title" style="margin-top:4px;">Источник списания и сумма</h2>
+            </div>
+
+            ${utilitiesHint}
+            ${accountHtml}
+            ${agreementHtml}
+
+            <div class="action-grid-2">
+              <div class="field-group">
+                <label class="label" for="input-wizard-amount">Сумма траты, ₽</label>
+                <input type="number" id="input-wizard-amount" class="input input-amount" min="0" step="0.01" inputmode="decimal" placeholder="0.00" value="${escapeHtml(w.amount)}" oninput="onWizardAmountInput(this.value)">
+              </div>
+              <div class="field-group">
+                <label class="label" for="input-wizard-date">Дата операции</label>
+                <input type="date" id="input-wizard-date" class="input" value="${escapeHtml(w.date)}" onchange="onWizardDateChange(this.value)">
+              </div>
+            </div>
+
+            <div class="callout callout-sage" data-role="wizard-live-hint">
+              ${parseAmount(w.amount) > 0 ? escapeHtml(calculateExpenseAllocation(w).note) : `Введите сумму с точностью до копеек.`}
+            </div>
+
+            <button type="button" class="btn btn-primary btn-full" data-role="btn-wizard-to-step3" ${canProceedFromStep2() ? '' : 'disabled'} onclick="goToWizardStep3()">
+              Проверить списание
+            </button>
+          </section>
+        `;
+      }
+    }
+
+    function renderWizardStep3Html() {
+      var w = uiState.wizard;
+      if (w.kind === 'income') {
+        var srcObj = INCOME_SOURCES.find(function (x) { return x.id === w.sourceId; });
+        var calc = calculateIncomeAllocation(w);
+        var myPersonal = appState.profile === 'husband' ? calc.husbandPersonalDelta : calc.wifePersonalDelta;
+        var partnerPersonal = appState.profile === 'husband' ? calc.wifePersonalDelta : calc.husbandPersonalDelta;
+        var partnerName = appState.profile === 'husband' ? 'Жене' : 'Мужу';
+
+        var tiles = `
+          <div class="preview-tile" data-tone="${calc.sharedAccountDelta > 0 ? 'primary' : ''}">
+            <span class="label">Перевести на общий счёт (в базу)</span>
+            <div class="preview-val">${escapeHtml(formatRub(calc.sharedAccountDelta))}</div>
+          </div>
+          <div class="preview-tile" data-tone="${myPersonal > 0 ? 'sage' : ''}">
+            <span class="label">На свой личный счёт</span>
+            <div class="preview-val">${escapeHtml(formatRub(myPersonal))}</div>
+          </div>
+          <div class="preview-tile" data-tone="${calc.piggyDelta > 0 ? 'primary' : ''}">
+            <span class="label">Перевести в общую копилку</span>
+            <div class="preview-val">${escapeHtml(formatRub(calc.piggyDelta))}</div>
+          </div>
+          <div class="preview-tile" data-tone="${calc.taxDelta > 0 ? 'warn' : ''}">
+            <span class="label">Отложить на налог (${calc.taxRate}%)</span>
+            <div class="preview-val">${escapeHtml(formatRub(calc.taxDelta))}</div>
+          </div>
+        `;
+
+        var partnerTile = partnerPersonal > 0 ? `
+          <div class="preview-tile" data-tone="sage" style="grid-column: 1 / -1;">
+            <span class="label">Перевести на личный счёт партнёра (${partnerName})</span>
+            <div class="preview-val">${escapeHtml(formatRub(partnerPersonal))}</div>
+          </div>
+        ` : '';
+
+        return `
+          <section class="panel stack-md">
+            <div>
+              <span class="label">Шаг 3 из 3 · Предпросмотр распределения</span>
+              <h2 class="section-title" style="margin-top:4px;">${escapeHtml(srcObj ? srcObj.title : '')} · ${escapeHtml(formatRub(calc.gross))}</h2>
+              <span class="label">${escapeHtml(formatDateRu(w.date))} · ${appState.strategy === 1 ? 'Стратегия 1' : 'Стратегия 2'}</span>
+            </div>
+
+            <div class="preview-grid">
+              ${tiles}
+              ${partnerTile}
+            </div>
+
+            <div class="callout callout-sage">${escapeHtml(calc.note)}</div>
+
+            <button type="button" class="btn btn-primary btn-full" onclick="saveWizardOperation()">
+              Сохранить в бюджет
+            </button>
+          </section>
+        `;
+      } else {
+        var catObj = EXPENSE_CATEGORIES.find(function (x) { return x.id === w.categoryId; });
+        var eCalc = calculateExpenseAllocation(w);
+        var myPersOut = appState.profile === 'husband' ? eCalc.husbandPersonalDelta : eCalc.wifePersonalDelta;
+
+        return `
+          <section class="panel stack-md">
+            <div>
+              <span class="label">Шаг 3 из 3 · Подтверждение траты</span>
+              <h2 class="section-title" style="margin-top:4px;">${escapeHtml(catObj ? catObj.title : '')} · ${escapeHtml(formatRub(eCalc.amount))}</h2>
+              <span class="label">${escapeHtml(formatDateRu(w.date))}</span>
+            </div>
+
+            <div class="preview-grid">
+              <div class="preview-tile" data-tone="${eCalc.baseDelta > 0 ? 'primary' : ''}">
+                <span class="label">В счёт базы 70 000 ₽</span>
+                <div class="preview-val">${eCalc.baseDelta > 0 ? '+' + escapeHtml(formatRub(eCalc.baseDelta)) : '0 ₽'}</div>
+              </div>
+              <div class="preview-tile" data-tone="${eCalc.sharedAccountDelta < 0 ? 'warn' : ''}">
+                <span class="label">Общий счёт</span>
+                <div class="preview-val">${escapeHtml(formatRub(eCalc.sharedAccountDelta))}</div>
+              </div>
+              <div class="preview-tile" data-tone="${myPersOut < 0 ? 'sage' : ''}">
+                <span class="label">Ваш личный счёт</span>
+                <div class="preview-val">${escapeHtml(formatRub(myPersOut))}</div>
+              </div>
+              <div class="preview-tile" data-tone="${eCalc.piggyDelta < 0 ? 'warn' : ''}">
+                <span class="label">Общая копилка</span>
+                <div class="preview-val">${escapeHtml(formatRub(eCalc.piggyDelta))}</div>
+              </div>
+            </div>
+
+            <div class="callout callout-sage">${escapeHtml(eCalc.note)}</div>
+
+            <button type="button" class="btn btn-primary btn-full" onclick="saveWizardOperation()">
+              Сохранить в бюджет
+            </button>
+          </section>
+        `;
+      }
+    }
+
+    // =========================================================================
+    // РАЗДЕЛ «ЛИЧНЫЕ РАСХОДЫ (ТРАТЫ И СТАТИСТИКА)»
+    // =========================================================================
+
+    function renderPersonalHtml() {
+      var profile = appState.profile;
+      var curMonth = getCurrentMonth();
+      var snap = computeMonthSnapshot(curMonth);
+      var balance = profile === 'husband' ? snap.husbandCurrent : snap.wifeCurrent;
+      var who = profile === 'husband' ? 'Муж' : 'Жена';
+
+      var topNav = `
+        <div class="wizard-top-row">
+          <button type="button" class="icon-btn" aria-label="Назад на главную" onclick="navigateTo('operations')">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+          <div style="flex:1;">
+            <h1 class="headline">Личные <strong>расходы</strong></h1>
+            <span class="label">Приватный контур · ${who} (скрыто из общей аналитики)</span>
+          </div>
+        </div>
+      `;
+
+      var balancePanel = `
+        <section class="panel">
+          <span class="label">Доступный остаток на личном счёте (с переносом копеек)</span>
+          <div class="big-figure tabular">${escapeHtml(formatRub(balance, (Math.round(balance * 100) % 100) !== 0))}</div>
+        </section>
+      `;
+
+      var modeTabs = `
+        <div class="segmented" role="tablist">
+          <button type="button" class="seg-btn" data-active="${uiState.personalTab === 'new' ? 'true' : 'false'}" onclick="setPersonalTab('new')">Новая покупка</button>
+          <button type="button" class="seg-btn" data-active="${uiState.personalTab === 'analytics' ? 'true' : 'false'}" onclick="setPersonalTab('analytics')">Посмотреть аналитику</button>
+        </div>
+      `;
+
+      if (uiState.personalTab === 'new') {
+        var catChips = PERSONAL_CATEGORIES.map(function (c) {
+          var sel = uiState.personalForm.category === c.id;
+          return `
+            <button type="button" class="btn" style="min-height:44px; ${sel ? 'background: var(--primary-container); border-color: var(--primary); color: var(--on-primary-container);' : ''}" onclick="selectPersonalCategory('${c.id}')">
+              ${escapeHtml(c.title)}
+            </button>
+          `;
+        }).join('');
+
+        return `
+          ${topNav}
+          ${balancePanel}
+          ${modeTabs}
+          <section class="panel stack-md">
+            <div class="field-group">
+              <span class="label">Категория покупки</span>
+              <div style="display:grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-sm);">
+                ${catChips}
+              </div>
+            </div>
+            <div class="action-grid-2">
+              <div class="field-group">
+                <label class="label" for="input-personal-amount">Сумма, ₽</label>
+                <input type="number" id="input-personal-amount" class="input input-amount" min="0" step="0.01" inputmode="decimal" placeholder="0.00" value="${escapeHtml(uiState.personalForm.amount)}" oninput="onPersonalAmountInput(this.value)">
+              </div>
+              <div class="field-group">
+                <label class="label" for="input-personal-date">Дата</label>
+                <input type="date" id="input-personal-date" class="input" value="${escapeHtml(uiState.personalForm.date || getTodayDate())}" onchange="onPersonalDateChange(this.value)">
+              </div>
+            </div>
+            <div class="field-group">
+              <label class="label" for="input-personal-note">Комментарий (необязательно)</label>
+              <input type="text" id="input-personal-note" class="input" placeholder="Например: кофе, книга, подарок" value="${escapeHtml(uiState.personalForm.note)}" oninput="onPersonalNoteInput(this.value)">
+            </div>
+            <button type="button" class="btn btn-primary btn-full" data-role="btn-save-personal" ${parseAmount(uiState.personalForm.amount) > 0 ? '' : 'disabled'} onclick="savePersonalExpense()">
+              Списать с личного счёта
+            </button>
+          </section>
+        `;
+      } else {
+        return topNav + balancePanel + modeTabs + renderPersonalAnalyticsHtml();
+      }
+    }
+
+    function renderPersonalAnalyticsHtml() {
+      var profile = appState.profile;
+      var pList = appState.personalExpensesByProfile[profile] || [];
+      var periodToggle = `
+        <div class="row-between">
+          <div class="segmented" style="width: 190px;">
+            <button type="button" class="seg-btn" data-active="${uiState.personalPeriod === 'month' ? 'true' : 'false'}" onclick="setPersonalPeriod('month')">Месяц</button>
+            <button type="button" class="seg-btn" data-active="${uiState.personalPeriod === 'year' ? 'true' : 'false'}" onclick="setPersonalPeriod('year')">Год</button>
+          </div>
+          ${uiState.personalPeriod === 'month'
+            ? `<input type="month" class="input" style="width:auto; min-height:40px;" aria-label="Выбор месяца" value="${escapeHtml(uiState.personalMonth)}" onchange="setPersonalMonth(this.value)">`
+            : `<select class="input" style="width:auto; min-height:40px;" aria-label="Выбор года" onchange="setPersonalYear(this.value)">${renderYearOptions(uiState.personalYear)}</select>`
+          }
+        </div>
+      `;
+
+      if (uiState.personalPeriod === 'month') {
+        var ym = uiState.personalMonth || getCurrentMonth();
+        var snap = computeMonthSnapshot(ym);
+        var carried = profile === 'husband' ? snap.husbandCarried : snap.wifeCarried;
+        var incoming = profile === 'husband' ? snap.husbandIn : snap.wifeIn;
+        var ending = profile === 'husband' ? snap.husbandCurrent : snap.wifeCurrent;
+
+        var catTotals = {};
+        for (var ci = 0; ci < PERSONAL_CATEGORIES.length; ci++) catTotals[PERSONAL_CATEGORIES[ci].id] = 0;
+
+        var monthItems = [];
+        var privateTotal = 0;
+        for (var i = 0; i < pList.length; i++) {
+          var item = pList[i];
+          if (item && item.date && item.date.slice(0, 7) === ym) {
+            monthItems.push(item);
+            privateTotal = round2(privateTotal + (Number(item.amount) || 0));
+            if (catTotals.hasOwnProperty(item.categoryId)) {
+              catTotals[item.categoryId] = round2(catTotals[item.categoryId] + (Number(item.amount) || 0));
+            }
+          }
+        }
+
+        // Общие траты, оплаченные с личной карты в этом месяце
+        var sharedFromPersonal = 0;
+        for (var j = 0; j < appState.sharedOperations.length; j++) {
+          var op = appState.sharedOperations[j];
+          if (!op || !op.date || op.date.slice(0, 7) !== ym) continue;
+          var d = profile === 'husband' ? (Number(op.husbandPersonalDelta) || 0) : (Number(op.wifePersonalDelta) || 0);
+          if (d < 0) sharedFromPersonal = round2(sharedFromPersonal + Math.abs(d));
+        }
+
+        var barsHtml = PERSONAL_CATEGORIES.map(function (c) {
+          var val = catTotals[c.id] || 0;
+          var pct = privateTotal > 0 ? Math.round((val / privateTotal) * 100) : 0;
+          return `
+            <div class="stack-sm" style="gap:4px;">
+              <div class="row-between" style="font-size:0.875rem;">
+                <span>${escapeHtml(c.title)}</span>
+                <span class="tabular">${escapeHtml(formatRub(val))} (${pct}%)</span>
+              </div>
+              <div class="progress-track" style="height:6px;">
+                <div class="progress-fill" style="width:${pct}%;"></div>
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        var itemsHtml = monthItems.length === 0
+          ? `<div class="empty-state"><span>Личных покупок за ${escapeHtml(formatMonthLabel(ym))} пока нет.</span></div>`
+          : monthItems.map(function (it) {
+              return `
+                <div class="tx-item">
+                  <div class="tx-top">
+                    <div>
+                      <strong>${escapeHtml(it.categoryTitle || 'Покупка')}</strong>
+                      ${it.note ? `<div class="label" style="margin-top:2px;">${escapeHtml(it.note)}</div>` : ''}
+                    </div>
+                    <strong class="tabular">−${escapeHtml(formatRub(it.amount))}</strong>
+                  </div>
+                  <span class="label">${escapeHtml(formatDateRu(it.date))}</span>
+                </div>
+              `;
+            }).join('');
+
+        return `
+          <section class="panel stack-md">
+            ${periodToggle}
+            <div class="kpi-grid">
+              <div class="kpi-card">
+                <span class="label">Перенос с прошлого мес.</span>
+                <div class="kpi-value">${escapeHtml(formatRub(carried, true))}</div>
+              </div>
+              <div class="kpi-card">
+                <span class="label">Поступления за месяц</span>
+                <div class="kpi-value">${escapeHtml(formatRub(incoming))}</div>
+              </div>
+              <div class="kpi-card">
+                <span class="label">Личные покупки</span>
+                <div class="kpi-value">${escapeHtml(formatRub(privateTotal))}</div>
+              </div>
+              <div class="kpi-card">
+                <span class="label">Итоговый остаток</span>
+                <div class="kpi-value">${escapeHtml(formatRub(ending, (Math.round(ending * 100) % 100) !== 0))}</div>
+              </div>
+            </div>
+            ${sharedFromPersonal > 0 ? `<div class="caption-sage">Также оплачено общих трат с личной карты: ${escapeHtml(formatRub(sharedFromPersonal))}</div>` : ''}
+            <div class="stack-sm">
+              <h3 class="section-title">По 7 категориям за ${escapeHtml(formatMonthLabel(ym))}</h3>
+              ${barsHtml}
+            </div>
+          </section>
+          <section class="stack-sm">
+            <h3 class="section-title">Список покупок</h3>
+            ${itemsHtml}
+          </section>
+        `;
+      } else {
+        var year = uiState.personalYear || getCurrentYear();
+        var catYearTotals = {};
+        for (var cy = 0; cy < PERSONAL_CATEGORIES.length; cy++) catYearTotals[PERSONAL_CATEGORIES[cy].id] = 0;
+        var yearPrivateTotal = 0;
+        var yearInTotal = 0;
+
+        var monthRows = [];
+        for (var m = 1; m <= 12; m++) {
+          var ymStr = year + '-' + String(m).padStart(2, '0');
+          var mSnap = computeMonthSnapshot(ymStr);
+          var mIn = profile === 'husband' ? mSnap.husbandIn : mSnap.wifeIn;
+          var mEnd = profile === 'husband' ? mSnap.husbandCurrent : mSnap.wifeCurrent;
+          var mPriv = 0;
+          for (var k = 0; k < pList.length; k++) {
+            var pe = pList[k];
+            if (pe && pe.date && pe.date.slice(0, 7) === ymStr) {
+              mPriv = round2(mPriv + (Number(pe.amount) || 0));
+              if (catYearTotals.hasOwnProperty(pe.categoryId)) {
+                catYearTotals[pe.categoryId] = round2(catYearTotals[pe.categoryId] + (Number(pe.amount) || 0));
+              }
+            }
+          }
+          yearPrivateTotal = round2(yearPrivateTotal + mPriv);
+          yearInTotal = round2(yearInTotal + mIn);
+          monthRows.push({ ym: ymStr, name: MONTHS_RU[m - 1], incoming: mIn, spent: mPriv, end: mEnd });
+        }
+
+        var catYearHtml = PERSONAL_CATEGORIES.map(function (c) {
+          var val = catYearTotals[c.id] || 0;
+          var pct = yearPrivateTotal > 0 ? Math.round((val / yearPrivateTotal) * 100) : 0;
+          return `
+            <div class="row-between" style="font-size:0.875rem; padding: 4px 0; border-bottom: var(--hairline);">
+              <span>${escapeHtml(c.title)}</span>
+              <span class="tabular">${escapeHtml(formatRub(val))} (${pct}%)</span>
+            </div>
+          `;
+        }).join('');
+
+        var tableRows = monthRows.map(function (r) {
+          return `
+            <tr class="clickable-row" onclick="openPersonalMonthFromYear('${r.ym}')">
+              <td><strong>${escapeHtml(r.name)}</strong></td>
+              <td class="num">${escapeHtml(formatRub(r.incoming))}</td>
+              <td class="num">${escapeHtml(formatRub(r.spent))}</td>
+              <td class="num">${escapeHtml(formatRub(r.end, (Math.round(r.end * 100) % 100) !== 0))}</td>
+            </tr>
+          `;
+        }).join('');
+
+        return `
+          <section class="panel stack-md">
+            ${periodToggle}
+            <div class="kpi-grid">
+              <div class="kpi-card">
+                <span class="label">Поступило за ${escapeHtml(year)} г.</span>
+                <div class="kpi-value">${escapeHtml(formatRub(yearInTotal))}</div>
+              </div>
+              <div class="kpi-card">
+                <span class="label">Личные покупки за год</span>
+                <div class="kpi-value">${escapeHtml(formatRub(yearPrivateTotal))}</div>
+              </div>
+            </div>
+            <div class="stack-sm">
+              <h3 class="section-title">Итоги по 7 категориям за ${escapeHtml(year)} г.</h3>
+              ${catYearHtml}
+            </div>
+            <div class="stack-sm">
+              <h3 class="section-title">Разбивка по 12 месяцам</h3>
+              <span class="label">Нажмите на месяц, чтобы открыть детали</span>
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Месяц</th>
+                    <th class="num">Приход</th>
+                    <th class="num">Покупки</th>
+                    <th class="num">Остаток</th>
+                  </tr>
+                </thead>
+                <tbody>${tableRows}</tbody>
+              </table>
+            </div>
+          </section>
+        `;
+      }
+    }
+
+    // =========================================================================
+    // СТРАНИЦА «АНАЛИТИКА» (МЕСЯЦ | ГОД + ФИЛЬТР «ВМЕСТЕ | МУЖ | ЖЕНА»)
+    // =========================================================================
+
+    function renderYearOptions(selectedYear) {
+      var curY = parseInt(getCurrentYear(), 10);
+      var years = {};
+      years[curY] = true;
+      years[curY - 1] = true;
+      for (var i = 0; i < appState.sharedOperations.length; i++) {
+        var op = appState.sharedOperations[i];
+        if (op && op.date) years[parseInt(op.date.slice(0, 4), 10)] = true;
+      }
+      var list = Object.keys(years).filter(function (y) { return y && y !== 'NaN'; }).sort().reverse();
+      return list.map(function (y) {
+        return `<option value="${y}" ${String(y) === String(selectedYear) ? 'selected' : ''}>${y} год</option>`;
+      }).join('');
+    }
+
+    function filterOpsForAnalytics(ymOrYear, isYear) {
+      var author = uiState.analyticsAuthor;
+      return appState.sharedOperations.filter(function (op) {
+        if (!op || !op.date) return false;
+        var matchPeriod = isYear ? op.date.slice(0, 4) === ymOrYear : op.date.slice(0, 7) === ymOrYear;
+        if (!matchPeriod) return false;
+        if (author !== 'all' && op.profile !== author) return false;
+        return true;
+      });
+    }
+
+    function renderDonutSvg(segments) {
+      var total = 0;
+      for (var i = 0; i < segments.length; i++) total += segments[i].value;
+      if (total <= 0) {
+        return `<div class="empty-state" style="min-height:140px;"><span>Трат за выбранный период пока нет.</span></div>`;
+      }
+      var radius = 52;
+      var cx = 70;
+      var cy = 70;
+      var circ = 2 * Math.PI * radius;
+      var offset = 0;
+
+      var circles = segments.filter(function (s) { return s.value > 0; }).map(function (s) {
+        var frac = s.value / total;
+        var len = frac * circ;
+        var el = `<circle cx="${cx}" cy="${cy}" r="${radius}" fill="none" stroke="var(${s.colorVar})" stroke-width="18" stroke-dasharray="${len} ${circ - len}" stroke-dashoffset="${-offset}" transform="rotate(-90 ${cx} ${cy})" />`;
+        offset += len;
+        return el;
+      }).join('');
+
+      var legend = segments.map(function (s) {
+        var pct = total > 0 ? Math.round((s.value / total) * 100) : 0;
+        return `
+          <div class="legend-item">
+            <div class="legend-left">
+              <span class="legend-swatch" style="background: var(${s.colorVar});"></span>
+              <span style="overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">${escapeHtml(s.label)}</span>
+            </div>
+            <span class="tabular" style="white-space:nowrap;">${escapeHtml(formatRub(s.value))} (${pct}%)</span>
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <div class="donut-wrap">
+          <svg width="140" height="140" viewBox="0 0 140 140" aria-hidden="true">
+            <circle cx="${cx}" cy="${cy}" r="${radius}" fill="none" stroke="var(--surface-container-high)" stroke-width="18"></circle>
+            ${circles}
+            <text x="${cx}" y="${cy - 4}" text-anchor="middle" fill="var(--on-surface-variant)" font-size="10" font-family="var(--font-label)">Всего</text>
+            <text x="${cx}" y="${cy + 14}" text-anchor="middle" fill="var(--on-surface)" font-size="13" font-weight="600" font-family="var(--font-headline)">${escapeHtml(formatRub(total))}</text>
+          </svg>
+          <div class="legend-list">${legend}</div>
+        </div>
+      `;
+    }
+
+    function renderYearlyBarsSvg(monthItems) {
+      var maxVal = 1;
+      for (var i = 0; i < monthItems.length; i++) {
+        if (monthItems[i].income > maxVal) maxVal = monthItems[i].income;
+        if (monthItems[i].expense > maxVal) maxVal = monthItems[i].expense;
+      }
+      var svgW = 460;
+      var svgH = 170;
+      var plotH = 130;
+      var padLeft = 6;
+      var groupW = (svgW - padLeft * 2) / 12;
+
+      var bars = monthItems.map(function (m, idx) {
+        var x = padLeft + idx * groupW;
+        var hIn = Math.round((m.income / maxVal) * plotH);
+        var hEx = Math.round((m.expense / maxVal) * plotH);
+        var bw = Math.max(6, Math.floor(groupW * 0.34));
+        return `
+          <g>
+            <rect x="${x + 2}" y="${plotH - hIn + 10}" width="${bw}" height="${hIn}" rx="2" fill="var(--data-1)"></rect>
+            <rect x="${x + 4 + bw}" y="${plotH - hEx + 10}" width="${bw}" height="${hEx}" rx="2" fill="var(--data-3)"></rect>
+            <text x="${x + groupW * 0.45}" y="${svgH - 6}" text-anchor="middle" fill="var(--on-surface-variant)" font-size="10" font-family="var(--font-label)">${MONTHS_SHORT_RU[idx]}</text>
+          </g>
+        `;
+      }).join('');
+
+      return `
+        <div class="chart-box" style="min-height:190px;">
+          <svg viewBox="0 0 ${svgW} ${svgH}" width="100%" height="185" aria-hidden="true">
+            <line x1="0" y1="${plotH + 10}" x2="${svgW}" y2="${plotH + 10}" stroke="var(--outline-variant)" stroke-width="1"></line>
+            ${bars}
+          </svg>
+          <div class="row-between" style="justify-content:flex-start; gap:16px; margin-top:4px;">
+            <span class="label" style="display:inline-flex; align-items:center; gap:6px;"><span class="legend-swatch" style="background:var(--data-1);"></span>Доходы</span>
+            <span class="label" style="display:inline-flex; align-items:center; gap:6px;"><span class="legend-swatch" style="background:var(--data-3);"></span>Общие траты</span>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderAnalyticsHtml() {
+      var authorFilter = `
+        <div class="segmented" role="group" aria-label="Фильтр автора">
+          <button type="button" class="seg-btn" data-active="${uiState.analyticsAuthor === 'all' ? 'true' : 'false'}" onclick="setAnalyticsAuthor('all')">Вместе</button>
+          <button type="button" class="seg-btn" data-active="${uiState.analyticsAuthor === 'husband' ? 'true' : 'false'}" onclick="setAnalyticsAuthor('husband')">Муж</button>
+          <button type="button" class="seg-btn" data-active="${uiState.analyticsAuthor === 'wife' ? 'true' : 'false'}" onclick="setAnalyticsAuthor('wife')">Жена</button>
+        </div>
+      `;
+
+      var periodRow = `
+        <div class="row-between">
+          <div class="segmented" style="width: 190px;">
+            <button type="button" class="seg-btn" data-active="${uiState.analyticsPeriod === 'month' ? 'true' : 'false'}" onclick="setAnalyticsPeriod('month')">Месяц</button>
+            <button type="button" class="seg-btn" data-active="${uiState.analyticsPeriod === 'year' ? 'true' : 'false'}" onclick="setAnalyticsPeriod('year')">Год</button>
+          </div>
+          ${uiState.analyticsPeriod === 'month'
+            ? `<input type="month" class="input" style="width:auto; min-height:40px;" aria-label="Месяц аналитики" value="${escapeHtml(uiState.analyticsMonth)}" onchange="setAnalyticsMonth(this.value)">`
+            : `<select class="input" style="width:auto; min-height:40px;" aria-label="Год аналитики" onchange="setAnalyticsYear(this.value)">${renderYearOptions(uiState.analyticsYear)}</select>`
+          }
+        </div>
+      `;
+
+      if (uiState.analyticsPeriod === 'month') {
+        var ym = uiState.analyticsMonth || getCurrentMonth();
+        var snap = computeMonthSnapshot(ym);
+        var ops = filterOpsForAnalytics(ym, false);
+
+        var filtIncome = 0;
+        var filtBase = 0;
+        var filtExpense = 0;
+        var catSum = { food: 0, health: 0, utilities: 0, leisure: 0, other_shared: 0, from_piggy: 0 };
+        var incSum = { salary: 0, bonus: 0, vacation: 0, sidejob: 0, tutoring: 0 };
+
+        for (var i = 0; i < ops.length; i++) {
+          var op = ops[i];
+          filtBase = round2(filtBase + (Number(op.baseDelta) || 0));
+          if (op.kind === 'income') {
+            filtIncome = round2(filtIncome + (Number(op.amount) || 0));
+            if (op.sourceId && incSum.hasOwnProperty(op.sourceId)) {
+              incSum[op.sourceId] = round2(incSum[op.sourceId] + (Number(op.amount) || 0));
+            }
+          } else if (op.kind === 'expense') {
+            var amt = Number(op.amount) || 0;
+            filtExpense = round2(filtExpense + amt);
+            if (op.categoryId && catSum.hasOwnProperty(op.categoryId)) {
+              catSum[op.categoryId] = round2(catSum[op.categoryId] + amt);
+            }
+          }
+        }
+
+        var basePct = Math.min(100, Math.round((snap.baseCollected / BASE_TARGET) * 100));
+        var foodPct = Math.min(100, Math.round((snap.expenseByCategory.food / BENCHMARK_FOOD) * 100));
+        var healthPct = Math.min(100, Math.round((snap.expenseByCategory.health / BENCHMARK_HEALTH) * 100));
+
+        var personalBalancesCards = '';
+        if (uiState.analyticsAuthor === 'all' || uiState.analyticsAuthor === 'husband') {
+          personalBalancesCards += `
+            <div class="kpi-card">
+              <span class="label">Личный счёт: Муж</span>
+              <div class="kpi-value">${escapeHtml(formatRub(snap.husbandCurrent, (Math.round(snap.husbandCurrent * 100) % 100) !== 0))}</div>
+              <span class="label" style="margin-top:2px;">Детали трат скрыты</span>
+            </div>
+          `;
+        }
+        if (uiState.analyticsAuthor === 'all' || uiState.analyticsAuthor === 'wife') {
+          personalBalancesCards += `
+            <div class="kpi-card">
+              <span class="label">Личный счёт: Жена</span>
+              <div class="kpi-value">${escapeHtml(formatRub(snap.wifeCurrent, (Math.round(snap.wifeCurrent * 100) % 100) !== 0))}</div>
+              <span class="label" style="margin-top:2px;">Детали трат скрыты</span>
+            </div>
+          `;
+        }
+
+        var donutSegments = [
+          { label: 'Питание и быт', value: catSum.food, colorVar: '--data-1' },
+          { label: 'Лечение и медицина', value: catSum.health, colorVar: '--data-2' },
+          { label: 'ЖКХ и прочее', value: catSum.utilities, colorVar: '--data-3' },
+          { label: 'Досуг и отдых', value: catSum.leisure, colorVar: '--data-4' },
+          { label: 'Прочие общие', value: catSum.other_shared, colorVar: '--data-5' },
+          { label: 'Из копилки', value: catSum.from_piggy, colorVar: '--warning' }
+        ];
+
+        var incomeRows = INCOME_SOURCES.map(function (s) {
+          var v = incSum[s.id] || 0;
+          if (v <= 0) return '';
+          return `
+            <div class="row-between" style="font-size:0.875rem; padding: 6px 0; border-bottom: var(--hairline);">
+              <span>${escapeHtml(s.title)}</span>
+              <strong class="tabular">${escapeHtml(formatRub(v))}</strong>
+            </div>
+          `;
+        }).join('') || `<span class="label">Поступлений за этот месяц нет.</span>`;
+
+        return `
+          <div class="stack-sm">
+            <h1 class="headline">Семейная <strong>аналитика</strong></h1>
+            ${authorFilter}
+            ${periodRow}
+          </div>
+
+          <section class="panel stack-md">
+            <div>
+              <div class="row-between">
+                <span class="label">База месяца (${escapeHtml(formatMonthLabel(ym))})</span>
+                <span class="label tabular">${escapeHtml(formatRub(snap.baseCollected))} / ${escapeHtml(formatRub(BASE_TARGET))}</span>
+              </div>
+              <div class="progress-track" style="margin-top:6px;">
+                <div class="progress-fill" data-complete="${snap.baseCollected >= BASE_TARGET ? 'true' : 'false'}" style="width:${basePct}%;"></div>
+              </div>
+              ${uiState.analyticsAuthor !== 'all' ? `<div class="caption-sage">Вклад выбранного автора в базу: ${escapeHtml(formatRub(filtBase))}</div>` : ''}
+            </div>
+
+            <div class="kpi-grid">
+              <div class="kpi-card">
+                <span class="label">Общий счёт (с переносом)</span>
+                <div class="kpi-value">${escapeHtml(formatRub(snap.currentShared, (Math.round(snap.currentShared * 100) % 100) !== 0))}</div>
+                <span class="label">Перенос: ${escapeHtml(formatRub(snap.carriedShared, true))}</span>
+              </div>
+              <div class="kpi-card">
+                <span class="label">Общая копилка</span>
+                <div class="kpi-value">${escapeHtml(formatRub(snap.currentPiggy, (Math.round(snap.currentPiggy * 100) % 100) !== 0))}</div>
+                <span class="label">Налог 4%: ${escapeHtml(formatRub(snap.currentTax, true))}</span>
+              </div>
+              ${personalBalancesCards}
+            </div>
+          </section>
+
+          <section class="panel stack-sm">
+            <h2 class="section-title">Ориентиры общих расходов (${escapeHtml(formatMonthLabel(ym))})</h2>
+            <div class="stack-sm" style="gap:4px;">
+              <div class="row-between" style="font-size:0.875rem;">
+                <span>Питание и быт</span>
+                <span class="tabular">${escapeHtml(formatRub(snap.expenseByCategory.food))} / ${escapeHtml(formatRub(BENCHMARK_FOOD))}</span>
+              </div>
+              <div class="progress-track" style="height:6px;">
+                <div class="progress-fill" style="width:${foodPct}%;"></div>
+              </div>
+            </div>
+            <div class="stack-sm" style="gap:4px; margin-top:4px;">
+              <div class="row-between" style="font-size:0.875rem;">
+                <span>Лечение и медицина</span>
+                <span class="tabular">${escapeHtml(formatRub(snap.expenseByCategory.health))} / ${escapeHtml(formatRub(BENCHMARK_HEALTH))}</span>
+              </div>
+              <div class="progress-track" style="height:6px;">
+                <div class="progress-fill" style="width:${healthPct}%;"></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel stack-sm">
+            <h2 class="section-title">Структура общих трат (${escapeHtml(formatRub(filtExpense))})</h2>
+            ${renderDonutSvg(donutSegments)}
+          </section>
+
+          <section class="panel stack-sm">
+            <h2 class="section-title">Поступления (${escapeHtml(formatRub(filtIncome))})</h2>
+            ${incomeRows}
+          </section>
+        `;
+      } else {
+        var year = uiState.analyticsYear || getCurrentYear();
+        var yearOps = filterOpsForAnalytics(year, true);
+        var yIncome = 0;
+        var yExpense = 0;
+        var yPiggyDelta = 0;
+        var yTax = 0;
+
+        for (var yi = 0; yi < yearOps.length; yi++) {
+          var yop = yearOps[yi];
+          if (yop.kind === 'income') yIncome = round2(yIncome + (Number(yop.amount) || 0));
+          else if (yop.kind === 'expense') yExpense = round2(yExpense + (Number(yop.amount) || 0));
+          yPiggyDelta = round2(yPiggyDelta + (Number(yop.piggyDelta) || 0));
+          yTax = round2(yTax + (Number(yop.taxDelta) || 0));
+        }
+
+        var monthlyData = [];
+        for (var m = 1; m <= 12; m++) {
+          var ymStr = year + '-' + String(m).padStart(2, '0');
+          var mOps = filterOpsForAnalytics(ymStr, false);
+          var mInc = 0;
+          var mExp = 0;
+          var mBase = 0;
+          for (var j = 0; j < mOps.length; j++) {
+            var mop = mOps[j];
+            mBase = round2(mBase + (Number(mop.baseDelta) || 0));
+            if (mop.kind === 'income') mInc = round2(mInc + (Number(mop.amount) || 0));
+            else if (mop.kind === 'expense') mExp = round2(mExp + (Number(mop.amount) || 0));
+          }
+          var mSnap = computeMonthSnapshot(ymStr);
+          monthlyData.push({
+            ym: ymStr,
+            name: MONTHS_RU[m - 1],
+            income: mInc,
+            expense: mExp,
+            base: mBase,
+            sharedEnd: mSnap.currentShared
+          });
+        }
+
+        var mRows = monthlyData.map(function (r) {
+          return `
+            <tr class="clickable-row" onclick="openAnalyticsMonthFromYear('${r.ym}')">
+              <td><strong>${escapeHtml(r.name)}</strong></td>
+              <td class="num">${escapeHtml(formatRub(r.income))}</td>
+              <td class="num">${escapeHtml(formatRub(r.base))}</td>
+              <td class="num">${escapeHtml(formatRub(r.expense))}</td>
+            </tr>
+          `;
+        }).join('');
+
+        return `
+          <div class="stack-sm">
+            <h1 class="headline">Годовая <strong>аналитика</strong></h1>
+            ${authorFilter}
+            ${periodRow}
+          </div>
+
+          <section class="panel stack-md">
+            <div class="kpi-grid">
+              <div class="kpi-card">
+                <span class="label">Всего доходов (${escapeHtml(year)})</span>
+                <div class="kpi-value">${escapeHtml(formatRub(yIncome))}</div>
+              </div>
+              <div class="kpi-card">
+                <span class="label">Всего общих трат</span>
+                <div class="kpi-value">${escapeHtml(formatRub(yExpense))}</div>
+              </div>
+              <div class="kpi-card">
+                <span class="label">Прирост копилки</span>
+                <div class="kpi-value">${escapeHtml(formatRub(yPiggyDelta))}</div>
+              </div>
+              <div class="kpi-card">
+                <span class="label">Отложено на налог 4%</span>
+                <div class="kpi-value">${escapeHtml(formatRub(yTax))}</div>
+              </div>
+            </div>
+
+            ${renderYearlyBarsSvg(monthlyData)}
+          </section>
+
+          <section class="panel stack-sm">
+            <h2 class="section-title">Разбивка по 12 месяцам (${escapeHtml(year)} г.)</h2>
+            <span class="label">Нажмите на любой месяц, чтобы открыть его детальную аналитику</span>
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Месяц</th>
+                  <th class="num">Доход</th>
+                  <th class="num">В базу</th>
+                  <th class="num">Траты</th>
+                </tr>
+              </thead>
+              <tbody>${mRows}</tbody>
+            </table>
+          </section>
+        `;
+      }
+    }
+
+    // =========================================================================
+    // СТРАНИЦА «ИСТОРИЯ ОПЕРАЦИЙ» (ТОЛЬКО ОБЩИЕ ОПЕРАЦИИ, БЕЗ ЛИЧНЫХ ПОКУПОК)
+    // =========================================================================
+
+    function renderHistoryHtml() {
+      var monthsMap = {};
+      for (var i = 0; i < appState.sharedOperations.length; i++) {
+        var op = appState.sharedOperations[i];
+        if (op && op.date) monthsMap[op.date.slice(0, 7)] = true;
+      }
+      var monthsList = Object.keys(monthsMap).sort().reverse();
+      var monthOptions = `<option value="all" ${uiState.historyFilterMonth === 'all' ? 'selected' : ''}>Все месяцы</option>` +
+        monthsList.map(function (ym) {
+          return `<option value="${ym}" ${uiState.historyFilterMonth === ym ? 'selected' : ''}>${escapeHtml(formatMonthLabel(ym))}</option>`;
+        }).join('');
+
+      var filtered = appState.sharedOperations.filter(function (op) {
+        if (!op || !op.date) return false;
+        if (uiState.historyFilterMonth !== 'all' && op.date.slice(0, 7) !== uiState.historyFilterMonth) return false;
+        if (uiState.historyFilterAuthor !== 'all' && op.profile !== uiState.historyFilterAuthor) return false;
+        return true;
+      }).slice().sort(function (a, b) {
+        if (a.date !== b.date) return a.date < b.date ? 1 : -1;
+        return (a.createdAt || '') < (b.createdAt || '') ? 1 : -1;
+      });
+
+      var listHtml = filtered.length === 0
+        ? `
+          <div class="empty-state">
+            <span>Общих операций по выбранному фильтру пока нет.</span>
+            <button type="button" class="btn btn-primary" onclick="navigateTo('operations')">Перейти к вводу операции</button>
+          </div>
+        `
+        : filtered.map(function (op) {
+            var isInc = op.kind === 'income';
+            var authorLabel = op.profile === 'husband' ? 'Муж' : 'Жена';
+            var contours = [];
+            if (op.baseDelta) contours.push(`База: ${op.baseDelta > 0 ? '+' : ''}${formatRub(op.baseDelta)}`);
+            if (op.sharedAccountDelta) contours.push(`Общий: ${op.sharedAccountDelta > 0 ? '+' : ''}${formatRub(op.sharedAccountDelta)}`);
+            if (op.piggyDelta) contours.push(`Копилка: ${op.piggyDelta > 0 ? '+' : ''}${formatRub(op.piggyDelta)}`);
+            if (op.husbandPersonalDelta) contours.push(`Личный (М): ${op.husbandPersonalDelta > 0 ? '+' : ''}${formatRub(op.husbandPersonalDelta)}`);
+            if (op.wifePersonalDelta) contours.push(`Личный (Ж): ${op.wifePersonalDelta > 0 ? '+' : ''}${formatRub(op.wifePersonalDelta)}`);
+            if (op.taxDelta) contours.push(`Налог: ${formatRub(op.taxDelta)}`);
+
+            return `
+              <article class="tx-item">
+                <div class="tx-top">
+                  <div>
+                    <strong>${escapeHtml(op.label || '')}</strong>
+                    <div class="tx-meta" style="margin-top:4px;">
+                      <span class="tag" data-tone="${isInc ? 'primary' : ''}">${isInc ? 'Поступление' : 'Трата'}</span>
+                      <span class="tag">${authorLabel}</span>
+                      <span class="tag">Стр. ${op.strategy || 1}</span>
+                    </div>
+                  </div>
+                  <strong class="tabular" style="font-size:1.0625rem; color:${isInc ? 'var(--positive)' : 'var(--on-surface)'};">
+                    ${isInc ? '+' : '−'}${escapeHtml(formatRub(op.amount))}
+                  </strong>
+                </div>
+                <div class="label">${escapeHtml(formatDateRu(op.date))}${op.accountLabel ? ' · ' + escapeHtml(op.accountLabel) : ''}</div>
+                ${contours.length ? `<div class="label tabular" style="color:var(--on-surface-variant);">${escapeHtml(contours.join(' · '))}</div>` : ''}
+              </article>
+            `;
+          }).join('');
+
+      return `
+        <div class="stack-sm">
+          <h1 class="headline">История <strong>операций</strong></h1>
+          <span class="label">Только общие поступления и траты (личные покупки скрыты)</span>
+          <div class="action-grid-2">
+            <select class="input" aria-label="Фильтр по месяцу" onchange="setHistoryFilterMonth(this.value)">
+              ${monthOptions}
+            </select>
+            <select class="input" aria-label="Фильтр по автору" onchange="setHistoryFilterAuthor(this.value)">
+              <option value="all" ${uiState.historyFilterAuthor === 'all' ? 'selected' : ''}>Все авторы</option>
+              <option value="husband" ${uiState.historyFilterAuthor === 'husband' ? 'selected' : ''}>Муж</option>
+              <option value="wife" ${uiState.historyFilterAuthor === 'wife' ? 'selected' : ''}>Жена</option>
+            </select>
+          </div>
+        </div>
+        <div class="stack-sm">
+          ${listHtml}
+        </div>
+      `;
+    }
+
+    // Запуск неблокирующей инициализации сразу после парсинга скрипта
+    initApp();
+  </script>
+</body>
+</html>
